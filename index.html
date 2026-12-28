@@ -1,0 +1,1774 @@
+<!doctype html><html><head> <link rel="manifest" href="manifest.json" /><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>فرسان الضاد</title>
+<meta name="claude:search" content="منصة عربية تفاعلية للغة الفصحى بغرف متعددة: غرفة للتلخيص وغرفة للمناقشة وغرفة للنحو وغرفة للشعر والبلاغة وغرفة للأداء المنزلي ومكتبة وأوسمة، وغرفة ألعاب فيها ستون لعبة ثقافية. تتبع مصفوفة تحدي القراءة العربي لكل الأعمار. تشبه تطبيقات التعلم بالألعاب ومنصات تدريب اللغة. تصميم عربي من اليمين إلى اليسار بألوان زمردية وذهبية.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+/* Layout: sticky header with room chips, a dark hero with a giant Ø, then room cards; each room replaces the main area. */
+:root{--bg:#cfeeff;--surface:#fff;--ink:#1a2347;--muted:#4a5778;--line:#a9d3ee;--accent:#5a35e0;--on-accent:#fff;--gold:#b45a00;--soft:#ece6ff;--good:#17773f;--bad:#c0392b;--hero:#5a35e0;--hero2:#e0468f;--hero-ink:#fff;--hero-gold:#ffe066;--dot:rgba(90,53,224,.16);--shadow:0 1px 2px rgba(15,42,56,.08),0 8px 24px rgba(15,42,56,.06);--r:14px;--f-d:'Reem Kufi','Tajawal',sans-serif;--f-b:'Tajawal','Segoe UI',Tahoma,sans-serif;--f-v:'Amiri','Traditional Arabic',serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17163f;--surface:#23215c;--ink:#f1efff;--muted:#bab7e8;--line:#3b3890;--accent:#ffd24a;--on-accent:#2a1a00;--gold:#ffd24a;--soft:#2e2b73;--good:#5fe39a;--bad:#ff8c84;--hero:#3a2a9c;--hero2:#a02a6a;--dot:rgba(255,255,255,.07);--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.25);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17163f;--surface:#23215c;--ink:#f1efff;--muted:#bab7e8;--line:#3b3890;--accent:#ffd24a;--on-accent:#2a1a00;--gold:#ffd24a;--soft:#2e2b73;--good:#5fe39a;--bad:#ff8c84;--hero:#3a2a9c;--hero2:#a02a6a;--dot:rgba(255,255,255,.07);--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.25);color-scheme:dark}
+*{box-sizing:border-box}
+body{background:radial-gradient(circle at 1px 1px,var(--dot) 1.6px,transparent 2.2px) 0 0/26px 26px,var(--bg);color:var(--ink);font-family:var(--f-b);font-size:16px;line-height:1.7;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:30}
+.wrap{max-width:1080px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-d);line-height:1.35;margin:0;text-wrap:balance}
+h2{font-size:1.7rem}h3{font-size:1.15rem}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;padding-block:10px;min-width:0}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--f-d);font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none;flex:none}
+.brand svg{width:34px;height:34px}
+nav.chips{display:flex;gap:6px;overflow-x:auto;min-width:0;scrollbar-width:thin;padding-block:2px}
+nav.chips a{flex:none;text-decoration:none;color:var(--muted);padding:6px 13px;border-radius:99px;font-size:.92rem;border:1px solid transparent;white-space:nowrap}
+nav.chips a:hover{color:var(--ink);border-color:var(--line)}
+nav.chips a[aria-current="page"]{background:var(--accent);color:var(--on-accent);font-weight:700}
+.hero{background:var(--hero);background:linear-gradient(135deg,var(--hero),var(--hero2));color:var(--hero-ink);position:relative;overflow:hidden}
+.hero .wrap{position:relative;padding-block:44px 40px;display:grid;gap:18px}
+.hero::after{content:"ض";position:absolute;inset-inline-start:-18px;top:-70px;font-family:var(--f-d);font-weight:700;font-size:22rem;line-height:1;color:transparent;-webkit-text-stroke:2px var(--hero-gold);opacity:.28;pointer-events:none}
+.hero h1{font-size:clamp(2.4rem,7vw,4rem);color:var(--hero-ink)}
+.hero .lead{max-width:34rem;font-size:1.1rem;opacity:.9}
+.hero .slogan{font-family:var(--f-v);font-size:1.35rem;color:var(--hero-gold)}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:8px 16px;min-width:6.5rem}
+.stat b{display:block;font-family:var(--f-d);font-size:1.5rem;font-variant-numeric:tabular-nums;color:var(--hero-gold)}
+.stat span{font-size:.85rem;opacity:.85}
+main{padding-block:28px 56px}
+.room{display:grid;gap:22px}
+.room[hidden]{display:none}
+.rh{display:grid;gap:4px}
+.rh p{color:var(--muted);max-width:44rem}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:grid;gap:8px;align-content:start;min-width:0}
+a.btn{text-decoration:none;display:inline-block}
+.credit{display:inline-block;justify-self:start;background:rgba(255,255,255,.16);border:1.5px solid var(--hero-gold);color:var(--hero-gold);border-radius:99px;padding:6px 18px;font-weight:700;font-size:1.05rem}
+.story{font-family:var(--f-v);font-size:1.55rem;line-height:2.1;margin:0}
+.wel{text-align:center;justify-items:center}
+.wel svg{width:84px;height:84px}
+#chat{display:grid;gap:8px;max-height:340px;overflow-y:auto}
+.bub{padding:10px 14px;border-radius:14px;max-width:94%;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8}
+.bub.me{background:var(--soft);justify-self:start;border:1px solid var(--line)}
+.bub.bot{background:var(--surface);justify-self:end;border:1.5px solid var(--accent)}
+button.mic{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:99px;padding:8px 20px;font-weight:700;font-size:1.05rem;cursor:pointer}
+button.mic svg{width:22px;height:22px}
+button.mic[hidden]{display:none}
+button.mic[aria-pressed="true"]{background:var(--bad);border-color:var(--bad);color:#fff;animation:pulse 1.2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(224,70,143,.5)}50%{box-shadow:0 0 0 10px rgba(224,70,143,0)}}
+@media (prefers-reduced-motion:reduce){button.mic[aria-pressed="true"]{animation:none}}
+#askForm .mic,#recite .mic{flex:none}
+.rd{white-space:pre-wrap;font-family:var(--f-v);line-height:2.15;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
+.evalbox{border-color:var(--accent);gap:12px}
+.evalbox h4{margin:0;font-family:var(--f-d);font-size:1rem}
+.evalbox ul{margin:4px 0 0;padding-inline-start:20px}
+.miss{display:inline-block;padding:0 8px;border-radius:8px;background:color-mix(in srgb,var(--bad) 16%,var(--bg));border:1px solid var(--bad);margin:2px}
+#r-discuss .tab{font-size:.95rem}
+.clock.warn{color:var(--bad)}
+.stagebar{display:grid;gap:10px}
+#pLines{display:grid;gap:2px}
+.vr{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 36px;font-family:var(--f-v);font-size:1.45rem;line-height:2.1;padding-block:4px;border-bottom:1px dashed var(--line)}
+.vr:last-child{border-bottom:0}
+.hm{display:inline}
+.wd{border:0;border-bottom:3px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;font-family:inherit;font-size:inherit;padding:0 6px;border-radius:6px 6px 0 0}
+.w-ok{color:var(--good)}
+.w-miss{color:var(--bad);text-decoration:underline wavy}
+#pNotesBody h4{margin:12px 0 4px;font-family:var(--f-d);font-size:1rem}
+#pNotesBody ul{margin:0;padding-inline-start:20px;display:grid;gap:4px}
+a.rc{text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+a.rc:hover{transform:translateY(-2px);border-color:var(--accent)}
+.rc .ic{width:46px;height:46px;border-radius:50% 50% 50% 8px;background:var(--soft);color:var(--accent);display:grid;place-items:center;font-family:var(--f-d);font-weight:700;font-size:1.45rem;border:1.5px solid var(--accent)}
+.rc p{color:var(--muted);font-size:.93rem}
+.btn{border:1.5px solid var(--accent);background:var(--accent);color:var(--on-accent);border-radius:10px;padding:8px 18px;cursor:pointer;font-weight:700}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.sm{padding:4px 12px;font-size:.88rem}
+.btn:disabled{opacity:.5;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tab{border:1.5px solid var(--line);background:var(--surface);border-radius:99px;padding:5px 16px;cursor:pointer;color:var(--muted)}
+.tab[aria-pressed="true"]{background:var(--soft);border-color:var(--accent);color:var(--ink);font-weight:700}
+label{display:grid;gap:4px;font-size:.92rem;font-weight:500;min-width:0}
+input,select,textarea{background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;width:100%;min-width:0}
+textarea{min-height:76px;resize:vertical}
+.form{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.form .full{grid-column:1/-1}
+.tag{display:inline-block;font-size:.78rem;padding:1px 10px;border-radius:99px;background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.tag.g{color:var(--gold);border-color:var(--gold);background:transparent}
+.verse{font-family:var(--f-v);font-size:1.55rem;line-height:1.9;text-align:center;text-wrap:balance}
+.muted{color:var(--muted)}
+.small{font-size:.88rem}
+.stars{color:var(--gold);letter-spacing:2px;font-size:1.05rem;min-height:1.6em}
+.game{cursor:pointer;text-align:start;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:grid;gap:6px;min-width:0;align-content:start}
+.game:hover{border-color:var(--accent)}
+.game h3{font-size:1.02rem}
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{padding:10px 14px;text-align:start;border-bottom:1px solid var(--line);font-size:.95rem}
+th{background:var(--soft);font-family:var(--f-d);font-weight:700}
+tr:last-child td{border-bottom:0}
+details.card summary{cursor:pointer;font-family:var(--f-d);font-weight:700;font-size:1.05rem}
+details.card[open] summary{margin-bottom:6px}
+details.card ul{margin:6px 0 0;padding-inline-start:20px}
+.bar-track{height:12px;border-radius:99px;background:var(--soft);overflow:hidden;border:1px solid var(--line)}
+.bar-fill{height:100%;background:var(--accent);width:0;transition:width .3s}
+.badge{opacity:.45;filter:grayscale(1)}
+.badge.on{opacity:1;filter:none;border-color:var(--gold)}
+.badge .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--gold);font-family:var(--f-d);font-weight:700;font-size:1.3rem;border:1.5px solid var(--gold)}
+.item{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.item.done .t{text-decoration:line-through;color:var(--muted)}
+.item .t{flex:1;min-width:0;overflow-wrap:anywhere}
+.item input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:var(--accent)}
+.out{white-space:pre-wrap;background:var(--bg);border:1.5px dashed var(--line);border-radius:12px;padding:14px;min-height:80px;overflow-wrap:anywhere}
+.overlay{position:fixed;inset:0;background:rgba(4,14,19,.65);display:grid;place-items:center;z-index:50;padding:max(14px,env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) max(14px,env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px))}
+.overlay[hidden]{display:none}
+.sheet{background:var(--surface);border:1px solid var(--line);border-radius:18px;width:100%;max-width:580px;max-height:100%;overflow:auto;padding:20px;display:grid;gap:14px;box-shadow:var(--shadow)}
+.sheet .top{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.qtext{font-size:1.25rem;font-weight:700;line-height:1.7}
+.opts{display:grid;gap:8px}
+.opt{text-align:start;border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 14px;cursor:pointer;font-size:1.02rem}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.ok{border-color:var(--good);background:color-mix(in srgb,var(--good) 18%,var(--bg))}
+.opt.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 16%,var(--bg))}
+.opt:disabled{cursor:default}
+.fb{min-height:1.6em;font-weight:700}
+.fb.ok{color:var(--good)}.fb.no{color:var(--bad)}
+.timer{height:8px;border-radius:99px;background:var(--soft);overflow:hidden}
+.timer i{display:block;height:100%;background:var(--gold);width:100%}
+.big{font-family:var(--f-d);font-size:2.4rem;text-align:center;font-variant-numeric:tabular-nums}
+footer{border-top:1px solid var(--line);padding-block:18px;color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:560px){.hero::after{font-size:15rem;top:-40px}.brand span{display:none}}
+</style>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home" aria-label="فرسان الضاد، الرئيسية">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 8v12c0 9-6.5 15.5-16 18C10.500 35.500 4 29 4 20V8z" fill="var(--accent)"/><text x="20" y="26" text-anchor="middle" font-family="Reem Kufi,Tajawal,sans-serif" font-weight="700" font-size="19" fill="var(--on-accent)">ض</text></svg>
+      <span>فرسان الضاد</span>
+    </a>
+    <nav class="chips" id="nav" aria-label="غرف البرنامج"></nav>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="wrap">
+    <h1>فرسان الضاد</h1>
+    <p class="lead">منصّة عربية خالصة نقرأ فيها، ونلخّص الكتب، ونناقشها، ونتدرّب على النحو والشعر والبلاغة، ونلعب ستين لعبة ثقافية بالفصحى.</p>
+    <p class="slogan">لغتُنا ميدانٌ، وكلُّ قارئٍ فارس.</p>
+    <p class="credit">من عمل وإعداد البطلتين رهف وفريدة محمد</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</section>
+
+<main class="wrap">
+
+<!-- الرئيسية -->
+<section class="room" id="r-home">
+  <div class="rh"><h2>اختر غرفتك</h2><p>كل غرفة تعمل بالعربية فقط، وتتبع مسارات تحدي القراءة العربي والمشروع الوطني للقراءة وجائزة الدولة للمبدع الصغير.</p></div>
+  <div class="card" id="ask">
+    <h3>اسأل فارس الضاد</h3>
+    <p class="small muted">اسألني عن كتاب، أو إعراب جملة، أو بيت شعر، أو طريقة التلخيص، وأجيبك بالعربية.</p>
+    <div id="chat" aria-live="polite"></div>
+    <form class="row" id="askForm"><button class="mic" id="askMic" type="button" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4zm6-4a1 1 0 1 0-2 0 4 4 0 0 1-8 0 1 1 0 1 0-2 0 6 6 0 0 0 5 5.9V19H9a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2h-2v-2.100A6 6 0 0 0 18 11z"/></svg><span id="askMicT">تحدّث</span></button><input id="askQ" placeholder="تحدّث أو اكتب سؤالك هنا…" style="flex:1;min-width:200px" aria-label="سؤالك" autocomplete="off"><button class="btn" id="askGo" type="submit">اسأل</button><button class="btn ghost" id="askStop" type="button" hidden>أوقف</button></form>
+    <div class="row" id="askChips"></div>
+    <p class="small muted" id="askNote" role="status"></p>
+  </div>
+  <div class="grid" id="roomCards"></div>
+</section>
+
+<!-- التحدي -->
+<section class="room" id="r-challenge" hidden>
+  <div class="rh"><h2>التحدي والمشاريع</h2><p>اختر المسابقة لتعرف شروطها ومعايير تحكيمها، ثم تدرّب عليها وقيّم نفسك.</p></div>
+  <div class="tabs" id="chProg" role="group" aria-label="المسار"></div>
+  <div class="tabs" id="chLvl" role="group" aria-label="الفئة العمرية"></div>
+  <div id="chOut" class="grid"></div>
+  <p class="muted small" id="chNote"></p>
+</section>
+
+<!-- التلخيص -->
+<section class="room" id="r-summary" hidden>
+  <div class="rh"><h2>غرفة التلخيص</h2><p>املأ الخانات بترتيب القراءة الفعّالة، وسيجمعها لك البرنامج في ملخص منظّم لا يزيد عن ثلث الأصل.</p></div>
+  <div class="card">
+    <div class="form">
+      <label>عنوان الكتاب<input id="sTitle" placeholder="مثال: الأيام"></label>
+      <label>المؤلف<input id="sAuthor" placeholder="مثال: طه حسين"></label>
+      <label>الفئة العمرية<select id="sLevel"><option value="0">6–9 سنوات</option><option value="1">10–13 سنة</option><option value="2" selected>14–18 سنة</option><option value="3">18 سنة فأكثر</option></select></label>
+      <label>عدد كلمات الأصل (اختياري)<input id="sSrc" type="number" min="0" inputmode="numeric" placeholder="مثال: 3000"></label>
+      <label class="full">الفكرة المركزية<textarea id="sCore"></textarea></label>
+      <label class="full" id="lChars">الشخصيات أو المحاور<textarea id="sChars"></textarea></label>
+      <label class="full">المكان والزمان<input id="sPlace"></label>
+      <label class="full">الركيزة الأولى<input id="sP1"></label>
+      <label class="full">الركيزة الثانية<input id="sP2"></label>
+      <label class="full">الركيزة الثالثة<input id="sP3"></label>
+      <label class="full">اقتباس قصير (أقل من 15 كلمة)<input id="sQuote"></label>
+      <label class="full">تعليقي الشخصي (منفصل عن الاقتباس)<textarea id="sComment"></textarea></label>
+    </div>
+  </div>
+  <div class="card">
+    <h3>ملخصك</h3>
+    <div class="out" id="sOut">ابدأ بتعبئة الخانات…</div>
+    <div class="row"><span class="tag" id="sCount">0 كلمة</span><span class="tag g" id="sRatio" hidden></span></div>
+    <div class="row"><button class="btn" id="sSave">احفظ الملخص</button><button class="btn ghost" id="sCopy">انسخ النص</button><button class="btn ghost" id="sClear">امسح الخانات</button></div>
+    <p class="muted small" id="sMsg" role="status"></p>
+    <label>شدّة التحكيم<select class="strictSel"><option value="soft">لطيف: يشجّع ويرفق</option><option value="mid">متوازن: عادل</option><option value="hard">صارم: كمحكّم مسابقة</option></select></label>
+    <div class="row"><button class="btn" id="sJudge" type="button">قيّم ملخصي</button><span class="muted small">يقرأ المساعد ملخصك ويحكّمه بمعايير فئتك العمرية.</span></div>
+    <div id="sEval" aria-live="polite"></div>
+  </div>
+  <div class="card"><h3>قائمة التحقق قبل التسليم</h3>
+    <ul class="small" style="margin:0;padding-inline-start:20px">
+      <li>بدأتُ بقراءة استطلاعية: العنوان والمقدمة والخاتمة والعناوين الفرعية.</li>
+      <li>فصلتُ الاقتباس عن تعليقي ووضعتُ كلًّا في موضعه.</li>
+      <li>استخرجتُ العمود الفقري: فكرة مركزية تسندها ثلاث ركائز.</li>
+      <li>كتبتُ بلغتي لا بنسخ الأصل، وراجعتُ الهمزات والتاءات.</li>
+      <li>جاء الملخص في ثلث الأصل أو أقل.</li>
+    </ul>
+  </div>
+  <div id="sList" class="grid"></div>
+</section>
+
+<!-- المناقشة -->
+<section class="room" id="r-discuss" hidden>
+  <div class="rh"><h2>غرفة المناقشة</h2><p>اكتب اسم كتابك لأضع لك أسئلة محددة عنه. ثم تقف على المسرح ثلاث دقائق تجيب فيها بصوتك، وتحكّمك لجنة في النهاية.</p></div>
+  <div class="card">
+    <div class="form">
+      <label>اسم الكتاب<input id="dBook" list="bkList" placeholder="مثال: الأيام" autocomplete="off"></label>
+      <label>المؤلف (اختياري)<input id="dAuthor" autocomplete="off"></label>
+    </div>
+    <datalist id="bkList"></datalist>
+    <div class="tabs" id="dLvl" role="group" aria-label="الفئة العمرية"></div>
+    <div class="tabs" id="dStage" role="group" aria-label="مرحلة القراءة"></div>
+    <label>شدّة التحكيم<select class="strictSel"><option value="soft">لطيف: يشجّع ويرفق</option><option value="mid">متوازن: عادل</option><option value="hard">صارم: كمحكّم مسابقة</option></select></label>
+    <div class="row"><button class="btn" id="dGen" type="button">اقترح أسئلة محددة</button></div>
+    <p class="small muted" id="dMsg" role="status"></p>
+  </div>
+  <div class="card" id="dQs" hidden>
+    <h3>أسئلة اللجنة</h3>
+    <ul id="dList" style="margin:0;padding-inline-start:20px;display:grid;gap:8px"></ul>
+    <p class="small muted" id="dNote"></p>
+    <div class="row"><button class="btn" id="dGo" type="button">اصعد إلى المسرح (3 دقائق)</button><button class="btn ghost" id="dMore" type="button">أسئلة أخرى</button></div>
+  </div>
+  <div class="card"><h3>آداب الحوار</h3>
+    <ul class="small" style="margin:0;padding-inline-start:20px"><li>أنصتُ حتى ينتهي زميلي، ثم أرد.</li><li>أسند رأيي إلى سطر أو مشهد من الكتاب.</li><li>أخالف الفكرة ولا أجرّح صاحبها.</li><li>أتكلم بالفصحى قدر استطاعتي، وأصحّح بلطف.</li></ul>
+  </div>
+</section>
+
+<!-- النحو -->
+<section class="room" id="r-grammar" hidden>
+  <div class="rh"><h2>غرفة النحو والصرف</h2><p>دروس قصيرة ثم تدريب مختلط من أسئلة الألعاب.</p></div>
+  <div class="row"><button class="btn" id="gTrain">تدريب النحو والصرف (8 أسئلة)</button></div>
+  <div class="card" id="parse">
+    <h3>اسأل المعرِب</h3>
+    <p class="small muted">اضغط «تحدّث» وانطق جملة، فيُعربها لك المساعد كلمة كلمة. ويمكنك تعديل ما كُتب قبل الإعراب.</p>
+    <label>فئتي العمرية<select id="gmLvl"><option value="0">6–9 سنوات</option><option value="1" selected>10–13 سنة</option><option value="2">14–18 سنة</option><option value="3">18 سنة فأكثر</option></select></label>
+    <div class="row"><button class="mic" id="gmMic" type="button" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4zm6-4a1 1 0 1 0-2 0 4 4 0 0 1-8 0 1 1 0 1 0-2 0 6 6 0 0 0 5 5.9V19H9a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2h-2v-2.100A6 6 0 0 0 18 11z"/></svg><span>تحدّث</span></button><span class="muted small" id="gmNote" role="status"></span></div>
+    <textarea id="gmText" placeholder="تحدّث أو اكتب جملة، مثل: كتبَ الطالبُ الدرسَ" aria-label="الجملة"></textarea>
+    <div class="row" id="gmChips"></div>
+    <div class="row"><button class="btn" id="gmGo" type="button">أعرِب لي</button><button class="btn ghost" id="gmStop" type="button" hidden>أوقف</button><button class="btn ghost" id="gmClear" type="button">امسح</button></div>
+    <div class="out" id="gmOut" aria-live="polite" style="display:none"></div>
+  </div>
+  <div id="gLessons" class="grid" style="grid-template-columns:1fr"></div>
+</section>
+
+<!-- الشعر والبلاغة -->
+<section class="room" id="r-poetry" hidden>
+  <div class="rh"><h2>الشعر والبلاغة</h2><p>اختر القصيدة التي تحب، أو ألقِ أي شعر تريد. استمع إليها، واحفظها، وألقِها، وحلّلها، أو ألّف أبياتك أنت.</p></div>
+  <div class="card">
+    <h3>اختر قصيدتك</h3>
+    <div class="tabs" id="pLvl" role="group" aria-label="الفئة العمرية"></div>
+    <input id="pSearch" type="search" placeholder="ابحث باسم الشاعر أو القصيدة…" aria-label="بحث في القصائد">
+    <div class="grid" id="pGrid"></div>
+    <details class="card" id="pOwn"><summary>قصيدتي التي أحب: ألصق نصها</summary>
+      <div class="form">
+        <label>العنوان<input id="pOwnT"></label>
+        <label>الشاعر (اختياري)<input id="pOwnP"></label>
+        <label class="full">الأبيات (بيت في كل سطر، وبين الشطرين علامة |)<textarea id="pOwnX" style="min-height:110px"></textarea></label>
+        <div class="full row"><button class="btn" id="pOwnGo" type="button">استخدم هذا النص</button><span class="muted small" id="pOwnMsg" role="status"></span></div>
+      </div></details>
+  </div>
+  <div class="card" id="pCur">
+    <div class="row" style="justify-content:space-between"><h3 id="pT"></h3><span class="tag g" id="pB"></span></div>
+    <p class="muted small" id="pInfo"></p>
+    <div id="pLines"></div>
+    <div class="row"><button class="btn ghost" id="pHear" type="button">استمع</button><label class="small" style="display:flex;gap:6px;align-items:center">الصوت <select id="pVoice"><option value="">تلقائي: أفصح صوت عربي</option></select></label><span class="muted small" id="pNote" role="status"></span></div>
+    <details class="card" id="pNotes"><summary>المعنى والمفردات والبلاغة</summary><div id="pNotesBody"></div></details>
+  </div>
+  <div class="card" id="recite">
+    <h3>مرحلة التدريب</h3>
+    <label>فئتي العمرية<select id="rcLvl"><option value="0">6–9 سنوات</option><option value="1">10–13 سنة</option><option value="2" selected>14–18 سنة</option><option value="3">18 سنة فأكثر</option></select></label>
+    <label>شدّة التحكيم<select class="strictSel"><option value="soft">لطيف: يشجّع ويرفق</option><option value="mid">متوازن: عادل</option><option value="hard">صارم: كمحكّم مسابقة</option></select></label>
+    <div class="tabs" id="rcTabs" role="group" aria-label="نوع التدريب"><button class="tab" type="button" data-m="mem" aria-pressed="false">أحفظ</button><button class="tab" type="button" data-m="rec" aria-pressed="true">أُلقي</button><button class="tab" type="button" data-m="ana" aria-pressed="false">أحلّل</button><button class="tab" type="button" data-m="cmp" aria-pressed="false">أؤلّف</button></div>
+    <p class="small muted" id="rcHelp"></p>
+    <div id="rcMem" hidden>
+      <div class="row"><button class="btn" id="memMore" type="button">أخفِ كلمات أكثر</button><button class="btn ghost" id="memLess" type="button">أظهر قليلًا</button><button class="btn ghost" id="memAll" type="button">أظهر الكل</button><span class="tag" id="memLvT"></span></div>
+      <div id="memT"></div>
+    </div>
+    <div id="rcIO">
+      <label id="rcHintL">اسم القصيدة أو الشاعر (اختياري، يساعد اللجنة)<input id="rcHint" autocomplete="off"></label>
+      <label id="rcVerseInL" hidden>البيت الذي تحلّله (اتركه فارغًا لتحليل القصيدة المعروضة)<textarea id="rcVerseIn" style="min-height:70px"></textarea></label>
+      <div class="row" id="rcTopics" hidden></div>
+      <div class="row"><button class="mic" id="rcMic" type="button" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4zm6-4a1 1 0 1 0-2 0 4 4 0 0 1-8 0 1 1 0 1 0-2 0 6 6 0 0 0 5 5.9V19H9a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2h-2v-2.100A6 6 0 0 0 18 11z"/></svg><span>تحدّث</span></button><span class="muted small" id="rcNote" role="status"></span></div>
+      <textarea id="rcText" aria-label="نصي"></textarea>
+      <div class="row"><button class="btn" id="rcJudge" type="button">حكّم عملي</button><button class="btn ghost" id="rcClear" type="button">امسح</button></div>
+    </div>
+    <div id="rcOut" aria-live="polite"></div>
+  </div>
+  <div class="row"><button class="btn" id="pTrain">تدريب الشعر (8 أسئلة)</button><button class="btn" id="bTrain">تدريب البلاغة (8 أسئلة)</button></div>
+  <h3>بحور الشعر الشائعة</h3>
+  <div class="table-scroll"><table><thead><tr><th>البحر</th><th>التفعيلات</th><th>مثال</th></tr></thead><tbody id="bTable"></tbody></table></div>
+  <div class="card"><h3>كيف أحلّل بيتًا؟</h3>
+    <ol class="small" style="margin:0;padding-inline-start:20px"><li>أقرأ البيت بصوت مسموع، وأفهم معناه العام.</li><li>أحدّد الغرض: مدح أم رثاء أم فخر أم وصف…</li><li>أستخرج الصورة البيانية: تشبيه أو استعارة أو كناية.</li><li>ألتقط المحسّن البديعي: طباق أو جناس أو سجع.</li><li>أنظر في الإيقاع والبحر، وأختم بأثر البيت في نفسي.</li></ol></div>
+</section>
+
+<!-- الألعاب -->
+<section class="room" id="r-games" hidden>
+  <div class="rh"><h2>غرفة الألعاب</h2><p>ستون لعبة ثقافية بثلاثة أنماط: اختيار من متعدد، وسباق الوقت، وصحّ أم خطأ. أكمل الثلاثة صحيحة لتنال ثلاث نجوم.</p></div>
+  <div class="row"><input id="gSearch" type="search" placeholder="ابحث عن لعبة…" style="max-width:280px" aria-label="بحث"><span class="muted small" id="gCount"></span></div>
+  <div class="tabs" id="gCats" role="group" aria-label="الفئة"></div>
+  <div class="grid" id="gGrid"></div>
+</section>
+
+<!-- الأداء المنزلي -->
+<section class="room" id="r-homework" hidden>
+  <div class="rh"><h2>غرفة الأداء المنزلي</h2><p>سجّل واجباتك وقراءتك اليومية، وتابع تقدّمك نحو هدفك.</p></div>
+  <div class="card"><h3>واجب جديد</h3>
+    <form class="form" id="hwForm">
+      <label>الواجب<input id="hwT" required placeholder="مثال: حلّ تمارين الهمزة"></label>
+      <label>المادة<select id="hwS"><option>النحو</option><option>الإملاء</option><option>القراءة</option><option>التعبير</option><option>الحفظ</option><option>أخرى</option></select></label>
+      <label>موعد التسليم<input id="hwD" type="date"></label>
+      <div class="full"><button class="btn" type="submit">أضف الواجب</button></div>
+    </form></div>
+  <div class="card"><h3>واجباتي</h3><div class="bar-track"><div class="bar-fill" id="hwBar"></div></div><p class="small muted" id="hwSum"></p><div style="display:grid;gap:8px" id="hwList"></div></div>
+  <div class="card"><h3>سجل القراءة</h3>
+    <form class="form" id="lgForm">
+      <label>الكتاب<input id="lgB" required></label>
+      <label>الصفحات المقروءة<input id="lgP" type="number" min="1" required inputmode="numeric"></label>
+      <label>هدفي الكلي (صفحات)<input id="lgG" type="number" min="1" inputmode="numeric"></label>
+      <div class="full"><button class="btn" type="submit">سجّل القراءة</button></div>
+    </form>
+    <div class="bar-track"><div class="bar-fill" id="lgBar"></div></div><p class="small muted" id="lgSum"></p>
+    <div style="display:grid;gap:8px" id="lgList"></div></div>
+</section>
+
+<!-- المكتبة -->
+<section class="room" id="r-library" hidden>
+  <div class="rh"><h2>المكتبة</h2><p>اقتراحات تناسب كل فئة، وقائمتك الخاصة للقراءة القادمة.</p></div>
+  <div class="tabs" id="lbLvl" role="group" aria-label="الفئة العمرية"></div>
+  <div class="grid" id="lbOut"></div>
+  <div class="card" id="reader"><h3>اقرأ كتابًا كاملًا</h3>
+    <p class="small muted">حمّل كتابك من ملف نصي (txt) أو الصق نصه، وسأفتحه لك صفحة صفحة مع حفظ موضعك. وبعد أن تنهيه تلخّصه ويقيّمك المساعد. ابحث عن النصوص المفتوحة في «ويكي مصدر» ثم احفظها بصيغة txt.</p>
+    <div class="form">
+      <label>اسم الكتاب<input id="rdName" placeholder="مثال: كليلة ودمنة"></label>
+      <label>ملف نصي (txt)<input id="rdFile" type="file" accept=".txt,text/plain"></label>
+      <label class="full">أو الصق النص هنا<textarea id="rdPaste" style="min-height:90px"></textarea></label>
+    </div>
+    <div class="row"><button class="btn" id="rdOpen" type="button">افتح القارئ</button><button class="btn ghost" id="rdMu" type="button">اقرأ: أبيات من معلقة امرئ القيس</button></div>
+    <p class="small muted" id="rdMsg" role="status"></p></div>
+  <div class="card"><h3>قائمتي للقراءة</h3>
+    <form class="row" id="shForm"><input id="shT" placeholder="أضف كتابًا" style="flex:1;min-width:180px" aria-label="اسم الكتاب" required><button class="btn" type="submit">أضف</button></form>
+    <div style="display:grid;gap:8px" id="shList"></div></div>
+</section>
+
+<!-- الأوسمة -->
+<section class="room" id="r-badges" hidden>
+  <div class="rh"><h2>الأوسمة</h2><p>تُفتح الأوسمة وأنت تلعب وتقرأ وتلخّص.</p></div>
+  <div class="grid" id="bgOut"></div>
+</section>
+
+</main>
+<footer><div class="wrap">فرسان الضاد، من عمل وإعداد البطلتين رهف وفريدة محمد. تُحفظ بياناتك في متصفحك هذا فقط.</div></footer>
+
+<div class="overlay" id="welcome"><div class="sheet wel" role="dialog" aria-modal="true" aria-labelledby="wT">
+  <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 8v12c0 9-6.5 15.5-16 18C10.500 35.500 4 29 4 20V8z" fill="var(--accent)"/><text x="20" y="26" text-anchor="middle" font-family="Reem Kufi,Tajawal,sans-serif" font-weight="700" font-size="19" fill="var(--on-accent)">ض</text></svg>
+  <h2 id="wT">مرحبًا بك!</h2>
+  <p class="qtext">أنا تطبيق «فرسان الضاد»</p>
+  <p class="credit" style="justify-self:center;color:var(--gold);border-color:var(--gold);background:var(--soft)">من عمل وإعداد البطلتين رهف وفريدة محمد</p>
+  <button class="btn" id="wGo">هيا نبدأ</button>
+</div></div>
+<div class="overlay" id="quiz" hidden><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="qTitle" id="qSheet"></div></div>
+
+<script>
+document.documentElement.dir='rtl';document.documentElement.lang='ar';
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const n=x=>Number(x).toLocaleString('ar-EG');
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+let S={scores:{},hw:[],log:[],goal:100,plays:0,sums:[],shelf:[]};
+try{Object.assign(S,JSON.parse(localStorage.getItem('fd-v1')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('fd-v1',JSON.stringify(S))}catch(e){}};
+const today=()=>new Date().toISOString().slice(0,10);
+
+/* ===== الألعاب: سطر العنوان ثم ثلاثة أسئلة: سؤال~الصواب~خطأ~خطأ ===== */
+const RAW=`
+لمن هذا البيت؟~الشعر
+«على قدرِ أهلِ العزمِ تأتي العزائمُ» لمن؟~المتنبي~أبو تمام~البحتري
+«قفا نبكِ من ذكرى حبيبٍ ومنزلِ» لمن؟~امرؤ القيس~عنترة بن شداد~زهير بن أبي سلمى
+«إذا الشعبُ يومًا أرادَ الحياةَ» لمن؟~أبو القاسم الشابي~حافظ إبراهيم~أحمد شوقي
+
+ألقاب الشعراء~الشعر
+من لُقّب بأمير الشعراء؟~أحمد شوقي~حافظ إبراهيم~محمود سامي البارودي
+من لُقّب بشاعر النيل؟~حافظ إبراهيم~أحمد شوقي~علي الجارم
+من رائد مدرسة الإحياء والبعث في الشعر الحديث؟~محمود سامي البارودي~بدر شاكر السياب~نزار قباني
+
+المعلقات~الشعر
+كم يبلغ عدد المعلقات في الرواية الأشهر؟~سبع~ثلاث~اثنتا عشرة
+صاحب معلقة «ألا هبّي بصحنك فاصبحينا»؟~عمرو بن كلثوم~طرفة بن العبد~لبيد بن ربيعة
+صاحب معلقة «عفتِ الديارُ محلُّها فمقامُها»؟~لبيد بن ربيعة~الحارث بن حلزة~زهير بن أبي سلمى
+
+العروض والأوزان~الشعر
+واضع علم العروض؟~الخليل بن أحمد الفراهيدي~سيبويه~الأخفش
+تفعيلة بحر المتقارب؟~فعولن~فاعلن~مستفعلن
+تفعيلة بحر الرجز؟~مستفعلن~فاعلاتن~متفاعلن
+
+أغراض الشعر~الشعر
+شعر يُقال في بكاء الميت وتعداد مناقبه؟~الرثاء~الهجاء~الفخر
+اعتزاز الشاعر بنفسه وقومه يسمى؟~الفخر~الهجاء~الاعتذار
+اشتهر أبو فراس الحمداني بقصائده المسماة~الروميات~النقائض~الزهديات
+
+شعراء التجديد~الشعر
+أسّس جماعة أبولو الشعرية؟~أحمد زكي أبو شادي~عباس العقاد~إبراهيم المازني
+صاحب ديوان «الجداول»؟~إيليا أبو ماضي~جبران خليل جبران~أبو القاسم الشابي
+من رواد الشعر الحر في العراق؟~بدر شاكر السياب~نزار قباني~محمود درويش
+
+أدب المهجر~الشعر
+أشهر رابطة أدبية في المهجر الشمالي؟~الرابطة القلمية~العصبة الأندلسية~جماعة أبولو
+العصبة الأندلسية قامت في~أمريكا الجنوبية~أمريكا الشمالية~أوروبا
+مؤلف كتاب «النبي»؟~جبران خليل جبران~ميخائيل نعيمة~أمين الريحاني
+
+شعراء الأمس~الشعر
+شاعر الرسول ﷺ هو~حسان بن ثابت~النابغة الذبياني~زهير بن أبي سلمى
+صاحب قصيدة «بانت سعاد»؟~كعب بن زهير~حسان بن ثابت~الخنساء
+اشتهرت الخنساء برثاء~أخويها صخر ومعاوية~أبيها~زوجها
+
+الإعراب~النحو والصرف
+علامة رفع الفاعل؟~الضمة~الفتحة~الكسرة
+علامة نصب جمع المؤنث السالم؟~الكسرة~الفتحة~الياء
+علامة جرّ الأسماء الخمسة؟~الياء~الواو~الألف
+
+الأفعال~النحو والصرف
+الفعل الماضي المبني على الفتح؟~كتبَ~يكتبُ~اكتبْ
+فعل الأمر «اكتبْ» مبني على~السكون~الفتح~الضم
+ينصب الفعل المضارع الحرف~أن~لم~لمّا
+
+الأسماء الخمسة~النحو والصرف
+من الأسماء الخمسة~أخو~صديق~جار
+جاء ___ (أب + كاف الخطاب)~أبوك~أباك~أبيك
+سلّمتُ على ___ (أخ + كاف الخطاب)~أخيك~أخاك~أخوك
+
+كان وإنّ~النحو والصرف
+«إنّ» تنصب المبتدأ وترفع~الخبر~الفاعل~المفعول به
+«كان» ترفع المبتدأ وتنصب~الخبر~الفاعل~المفعول به
+من أخوات «كان»~أصبح~ظنّ~علم
+
+المثنى والجمع~النحو والصرف
+علامة رفع المثنى؟~الألف~الواو~الياء
+علامة رفع جمع المذكر السالم؟~الواو~الألف~الضمة
+جاء المعلّم___ (جمع مذكر سالم) وفعل مرفوع~ون~ين~ان
+
+الميزان الصرفي~النحو والصرف
+وزن كلمة «كَتَبَ»~فَعَلَ~فاعل~فعيل
+وزن كلمة «مكتوب»~مفعول~فاعل~مفعال
+اسم الفاعل من «درس»~دارس~مدروس~درّاس
+
+الهمزة~النحو والصرف
+تُكتب الهمزة في «سُئل» على~نبرة~ألف~واو
+تُكتب الهمزة في «قرأ» على~ألف~واو~نبرة
+تُكتب الهمزة في «مسؤول» على~واو~ألف~نبرة
+
+الضاد والظاء~النحو والصرف
+تسمى العربية لغة~الضاد~الظاء~الطاء
+أي الكلمات تُكتب بالظاء؟~ظرف~ضرب~ضوء
+أي الكلمات تُكتب بالضاد؟~ضيف~ظلّ~ظفر
+
+التشبيه~البلاغة
+«العلم نور» تشبيه~بليغ~مرسل~مجمل
+أداة التشبيه في «كالأسد»~الكاف~الألف واللام~السين
+التشبيه المحذوف الأداة ووجه الشبه يسمى~بليغًا~مرسلًا~تمثيلًا
+
+الاستعارة~البلاغة
+«رأيتُ أسدًا يخطب» استعارة~تصريحية~مكنية~تبعية
+«ابتسم الصباح» استعارة~مكنية~تصريحية~تبعية
+التشبيه الذي حُذف أحد طرفيه يسمى~استعارة~كناية~طباقًا
+
+المحسنات البديعية~البلاغة
+الجمع بين الشيء وضده~الطباق~الجناس~السجع
+اتفاق الفاصلتين في الحرف الأخير في النثر~السجع~الجناس~المقابلة
+تشابه لفظين مع اختلاف معناهما~الجناس~الطباق~التورية
+
+الكناية~البلاغة
+«فلان كثير الرماد» كناية عن~الكرم~الفقر~الشجاعة
+«طويل النجاد» كناية عن~طول القامة~الغنى~الكرم
+«نؤوم الضحى» كناية عن~الترف~الفقر~الشجاعة
+
+الأساليب~البلاغة
+أداة النداء~يا~هل~لم
+«ليتَ الشبابَ يعودُ» أسلوب~تمنٍّ~ترجٍّ~نداء
+أداة الاستفهام~هل~سوف~لن
+
+علوم البلاغة~البلاغة
+علوم البلاغة الثلاثة~المعاني والبيان والبديع~النحو والصرف والعروض~الإملاء والخط والقراءة
+مؤلف «دلائل الإعجاز»~عبد القاهر الجرجاني~الجاحظ~سيبويه
+مؤلف «البيان والتبيين»~الجاحظ~ابن المقفع~الأصمعي
+
+نوبل والأدب~الأدب
+أول عربي نال جائزة نوبل في الأدب~نجيب محفوظ~طه حسين~توفيق الحكيم
+نال نجيب محفوظ نوبل سنة~1988~1978~1998
+صاحب كتاب «الأيام»؟~طه حسين~عباس العقاد~المنفلوطي
+
+الروائيون~الأدب
+«ثلاثية القاهرة» لـ~نجيب محفوظ~يوسف إدريس~إحسان عبد القدوس
+«عودة الروح» لـ~توفيق الحكيم~طه حسين~محمود تيمور
+«موسم الهجرة إلى الشمال» لـ~الطيب صالح~غسان كنفاني~عبد الرحمن منيف
+
+روايات عربية~الأدب
+«رجال في الشمس» لـ~غسان كنفاني~جبرا إبراهيم جبرا~حنا مينه
+«زقاق المدق» لـ~نجيب محفوظ~الطيب صالح~علاء الأسواني
+«مدن الملح» لـ~عبد الرحمن منيف~الطيب صالح~غسان كنفاني
+
+النثر القديم~الأدب
+ترجم «كليلة ودمنة» إلى العربية~ابن المقفع~الجاحظ~ابن خلدون
+مؤلف «المقامات» المشهور~بديع الزمان الهمذاني~ابن المقفع~ابن قتيبة
+«رسالة الغفران» لـ~أبي العلاء المعري~الجاحظ~ابن زيدون
+
+المؤرخون والرحالة~الأدب
+«المقدمة» لـ~ابن خلدون~ابن بطوطة~الطبري
+ابن بطوطة من مدينة~طنجة~تونس~غرناطة
+«تاريخ الرسل والملوك» لـ~الطبري~ابن كثير~المسعودي
+
+المعاجم~الأدب
+أول معجم عربي~العين~لسان العرب~الصحاح
+«لسان العرب» لـ~ابن منظور~الفيروزآبادي~الجوهري
+«الصحاح» لـ~الجوهري~ابن فارس~الزبيدي
+
+الأدب الحديث~الأدب
+«في الشعر الجاهلي» لـ~طه حسين~عباس العقاد~أحمد أمين
+«النظرات» لـ~مصطفى لطفي المنفلوطي~طه حسين~جبران
+«الأجنحة المتكسرة» لـ~جبران خليل جبران~ميخائيل نعيمة~إيليا أبو ماضي
+
+أديبات وكاتبات~الأدب
+«ذاكرة الجسد» لـ~أحلام مستغانمي~ليلى بعلبكي~رضوى عاشور
+«ثلاثية غرناطة» لـ~رضوى عاشور~نوال السعداوي~أحلام مستغانمي
+الشاعرة المخضرمة المشهورة برثاء أخويها~الخنساء~ليلى الأخيلية~ولادة بنت المستكفي
+
+الخلفاء والسيرة~التاريخ
+أول الخلفاء الراشدين~أبو بكر الصديق~عمر بن الخطاب~علي بن أبي طالب
+لقب «الفاروق» لـ~عمر بن الخطاب~عثمان بن عفان~علي بن أبي طالب
+فتح مكة كان سنة~8 هـ~6 هـ~10 هـ
+
+الدول الإسلامية~التاريخ
+عاصمة الدولة الأموية~دمشق~بغداد~القاهرة
+عاصمة الدولة العباسية~بغداد~دمشق~قرطبة
+مؤسس الدولة الأموية~معاوية بن أبي سفيان~أبو العباس السفاح~عبد الرحمن الداخل
+
+الأندلس~التاريخ
+فتح الأندلس بقيادة~طارق بن زياد~عقبة بن نافع~خالد بن الوليد
+مدينة الزهراء قرب~قرطبة~إشبيلية~غرناطة
+قصر الحمراء في~غرناطة~قرطبة~طليطلة
+
+المعارك الكبرى~التاريخ
+معركة بدر كانت سنة~2 هـ~3 هـ~5 هـ
+معركة حطين بقيادة~صلاح الدين الأيوبي~قطز~نور الدين زنكي
+في معركة عين جالوت هُزم~المغول~الصليبيون~الفرس
+
+مراكز العلم~التاريخ
+بيت الحكمة في~بغداد~دمشق~القاهرة
+جامعة القرويين في~فاس~القاهرة~تونس
+الأزهر الشريف في~القاهرة~دمشق~القيروان
+
+التاريخ الحديث~التاريخ
+حرب أكتوبر كانت سنة~1973~1967~1956
+افتُتحت قناة السويس للملاحة سنة~1869~1914~1956
+تأسست الجامعة المصرية الأهلية سنة~1908~1882~1952
+
+عواصم عربية~الجغرافيا
+عاصمة سلطنة عُمان~مسقط~صنعاء~الدوحة
+عاصمة المغرب~الرباط~تونس~الجزائر
+عاصمة السودان~الخرطوم~جوبا~أسمرة
+
+عواصم أخرى~الجغرافيا
+عاصمة موريتانيا~نواكشوط~داكار~طرابلس
+عاصمة ليبيا~طرابلس~بنغازي~تونس
+عاصمة الأردن~عمّان~دمشق~بيروت
+
+الأنهار والبحار~الجغرافيا
+أطول نهر في إفريقيا~النيل~الكونغو~النيجر
+نهرا العراق~دجلة والفرات~النيل والأردن~بردى والليطاني
+يصب نهر الأردن في~البحر الميت~البحر الأحمر~البحر المتوسط
+
+معالم عربية~الجغرافيا
+سد مأرب في~اليمن~العراق~السودان
+مدينة البتراء الأثرية في~الأردن~سوريا~لبنان
+مدينة تدمر الأثرية في~سوريا~العراق~الأردن
+
+أرقام جغرافية~الجغرافيا
+أعلى قمة في مصر~جبل كاترين~جبل الطور~جبل موسى الأحمر
+أكبر دولة عربية مساحة~الجزائر~السعودية~السودان
+البحر الذي يفصل السعودية عن إفريقيا~الأحمر~المتوسط~العربي
+
+مدن وألقاب~الجغرافيا
+أسّس الإسكندرية~الإسكندر الأكبر~قمبيز~بطليموس
+«مدينة الألف مئذنة»~القاهرة~بغداد~دمشق
+«عروس البحر الأحمر»~جدة~الدمام~ينبع
+
+سور القرآن~القرآن والأمثال
+أطول سورة في القرآن~البقرة~آل عمران~النساء
+أقصر سورة في القرآن~الكوثر~الإخلاص~العصر
+عدد سور القرآن الكريم~114~110~120
+
+القرآن الكريم~القرآن والأمثال
+تسمى سورة الفاتحة~أم الكتاب~قلب القرآن~سيدة السور
+عدد أجزاء القرآن الكريم~30~20~40
+سورة «تبّت يدا أبي لهبٍ وتبّ»~المسد~الكافرون~الفيل
+
+رواة الحديث~القرآن والأمثال
+صاحب «الجامع الصحيح»~البخاري~مسلم~الترمذي
+صاحب «صحيح مسلم»~مسلم بن الحجاج~أبو داود~النسائي
+أكثر الصحابة رواية للحديث~أبو هريرة~ابن عمر~عائشة
+
+أمثال عربية~القرآن والأمثال
+«الصيفَ ضيّعتِ اللبن» يُقال لمن~فرّط في الأمر ثم طلبه~أحسن العمل~نسي موعدًا
+«رُبّ ضارّةٍ نافعة» معناه~قد يأتي الخير من الشر~الضرر دائم~النفع ضار
+«من جدّ وجد» يحثّ على~الاجتهاد~الراحة~الانتظار
+
+حكم وأمثال~القرآن والأمثال
+«إذا كان الكلام من فضة فالسكوت من»~ذهب~حديد~نحاس
+«العلم في الصغر كـ»~النقش على الحجر~الكتابة على الماء~الزرع في الرمل
+«يداك أوكتا وفوك نفخ» يُقال لمن~يتحمّل نتيجة فعله~يُظلم~يُمدح
+
+علوم القرآن~القرآن والأمثال
+جُمع القرآن في صحف لأول مرة في عهد~أبي بكر~عمر~عثمان
+نُسخت المصاحف وأُرسلت إلى الأمصار في عهد~عثمان~أبي بكر~علي
+من وضع نقط الإعراب في المصحف~أبو الأسود الدؤلي~الخليل~سيبويه
+
+الحروف والكلمات~اللغة
+عدد حروف الهجاء العربية~28~29~26
+أي الحروف يُعدّ شمسيًا؟~الشين~الباء~الكاف
+أي الكلمات فيها لام شمسية؟~الشمس~القمر~الكتاب
+
+المترادفات~اللغة
+مرادف «الأسد»~الليث~الذئب~الفهد
+مرادف «السيف»~الحسام~الرمح~القوس
+مرادف «الدار»~المنزل~الطريق~الجبل
+
+الأضداد~اللغة
+ضد «الكرم»~البخل~الشجاعة~الصدق
+ضد «الصدق»~الكذب~الخوف~الحياء
+ضد «ارتفع»~انخفض~ازداد~ركض
+
+جموع التكسير~اللغة
+جمع «كتاب»~كتب~كتابات~كاتبون
+جمع «رجل»~رجال~رجلات~رجلون
+جمع «قلب»~قلوب~قلبات~قلبون
+
+معاني الكلمات~اللغة
+معنى «الهجير»~شدة الحر~البرد~المطر
+معنى «الغيث»~المطر~الريح~الجبل
+معنى «الفؤاد»~القلب~العين~الرأس
+
+مفردات وجموع~اللغة
+جمع «يوم»~أيام~يومات~يومون
+جاء المعلّم___ (مثنى)~ان~ين~ون
+مفرد «أولياء»~وليّ~ولاء~وليّون
+
+علماء العرب~العلوم
+اشتهر ابن الهيثم في علم~البصريات~الجبر~الطب
+الخوارزمي هو واضع علم~الجبر~الجغرافيا~الطب
+«القانون في الطب» لـ~ابن سينا~الرازي~ابن النفيس
+
+أطباء العرب~العلوم
+اكتشف الدورة الدموية الصغرى~ابن النفيس~ابن سينا~الزهراوي
+يُلقّب بأبي الجراحة~الزهراوي~الرازي~ابن رشد
+«الحاوي» كتاب في الطب لـ~الرازي~ابن سينا~ابن البيطار
+
+الفلك~العلوم
+أقرب كواكب المجموعة الشمسية إلى الشمس~عطارد~الزهرة~المريخ
+الكوكب الأحمر~المريخ~المشتري~زحل
+عدد كواكب المجموعة الشمسية~8~9~7
+
+جسم الإنسان~العلوم
+أكبر عضو في جسم الإنسان~الجلد~الكبد~الرئتان
+الغاز اللازم للتنفس~الأكسجين~الهيدروجين~النيتروجين
+عدد عظام الإنسان البالغ~206~300~150
+
+عالم الحيوان~العلوم
+سفينة الصحراء~الجمل~الحصان~الفيل
+أسرع حيوان بري~الفهد~الأسد~الغزال
+أكبر حيوان على وجه الأرض~الحوت الأزرق~الفيل~الزرافة
+
+اختراعات~العلوم
+اشتُهر بتطوير المصباح الكهربائي~توماس إديسون~إسحاق نيوتن~نيكولا تسلا
+حاول عباس بن فرناس~الطيران~الغوص~الطباعة
+انتقلت صناعة الورق إلى العرب من~الصين~الهند~الروم
+`;
+const MODES=['اختيار من متعدد','سباق الوقت','صحّ أم خطأ'];
+const GAMES=RAW.trim().split(/\n\s*\n/).map((b,i)=>{const L=b.trim().split('\n');const[name,cat]=L[0].split('~');return{id:i,name,cat,mode:i%3,qs:L.slice(1).map(l=>{const p=l.split('~');return{q:p[0],a:p[1],w:p.slice(2)}})}});
+const CATS=[...new Set(GAMES.map(g=>g.cat))];
+
+/* ===== محرك الأسئلة ===== */
+const quiz=$('#quiz'),sheet=$('#qSheet');let tmr=null,lastFocus=null;
+function closeQuiz(){clearInterval(tmr);if(window.__ab){window.__ab.abort();window.__ab=null}if(window.__stage){window.__stage.stop();window.__stage=null}quiz.hidden=true;sheet.style.maxWidth='';if(lastFocus)lastFocus.focus();refresh()}
+quiz.addEventListener('click',e=>{if(e.target===quiz)closeQuiz()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!quiz.hidden)closeQuiz()});
+function runQuiz({title,qs,mode,gid}){
+  lastFocus=document.activeElement;quiz.hidden=false;let i=0,score=0;
+  const total=qs.length;
+  function show(){
+    clearInterval(tmr);const q=qs[i];let answered=false;
+    let cand=null,isTrue=false,opts=[];
+    if(mode===2){isTrue=Math.random()<.5;cand=isTrue?q.a:pick(q.w)}else opts=shuffle([q.a,...q.w]);
+    sheet.innerHTML=`<div class="top"><h3 id="qTitle">${esc(title)}</h3><button class="btn ghost sm" id="qx">إغلاق</button></div>
+      <div class="row"><span class="tag">${MODES[mode]}</span><span class="tag">السؤال ${n(i+1)} من ${n(total)}</span><span class="tag g">الدرجة ${n(score)}</span></div>
+      ${mode===1?'<div class="timer"><i id="tbar"></i></div>':''}
+      <p class="qtext">${esc(q.q)}${mode===2?`<br><span style="color:var(--accent)">هل الإجابة: ${esc(cand)}؟</span>`:''}</p>
+      <div class="opts" id="opts">${mode===2?`<button class="opt" data-v="1">صحّ</button><button class="opt" data-v="0">خطأ</button>`:opts.map(o=>`<button class="opt" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>
+      <p class="fb" id="fb" role="status"></p><div class="row"><button class="btn" id="qn" hidden>${i+1<total?'التالي':'النتيجة'}</button></div>`;
+    $('#qx').onclick=closeQuiz;
+    const fin=(ok,timeout)=>{
+      if(answered)return;answered=true;clearInterval(tmr);if(ok)score++;
+      $$('.opt',sheet).forEach(b=>{b.disabled=true;const v=b.dataset.v;const right=mode===2?((v==='1')===isTrue):v===q.a;if(right)b.classList.add('ok')});
+      const fb=$('#fb');fb.className='fb '+(ok?'ok':'no');
+      fb.textContent=ok?'أحسنتَ، إجابة صحيحة.':(timeout?'انتهى الوقت. ':'')+'الإجابة الصحيحة: '+q.a;
+      const nb=$('#qn');nb.hidden=false;nb.focus();nb.onclick=()=>{i++;i<total?show():result()};
+    };
+    $$('.opt',sheet).forEach(b=>b.onclick=()=>{const v=b.dataset.v;const ok=mode===2?((v==='1')===isTrue):v===q.a;if(!ok)b.classList.add('no');fin(ok)});
+    if(mode===1){const T=15000,t0=Date.now();tmr=setInterval(()=>{const r=Math.max(0,1-(Date.now()-t0)/T);const b=$('#tbar');if(b)b.style.width=(r*100)+'%';if(r<=0)fin(false,true)},100)}
+    const f=$('.opt',sheet);if(f)f.focus();
+  }
+  function result(){
+    const r=score/total,st=r>=.9?3:r>=.6?2:score>0?1:0;
+    S.plays++;if(gid!=null&&st>(S.scores[gid]||0))S.scores[gid]=st;save();
+    sheet.innerHTML=`<div class="top"><h3 id="qTitle">${esc(title)}</h3><button class="btn ghost sm" id="qx">إغلاق</button></div>
+      <p class="big">${n(score)} / ${n(total)}</p><p class="stars" style="text-align:center;font-size:2rem">${'★'.repeat(st)}${'☆'.repeat(3-st)}</p>
+      <p style="text-align:center">${st===3?'فارس بلا منازع!':st===2?'أداء رائع، قريبٌ من الكمال.':st===1?'بداية جيدة، أعد المحاولة.':'لا بأس، الفرسان يتعلمون من كل جولة.'}</p>
+      <div class="row" style="justify-content:center"><button class="btn" id="qa">العب مرة أخرى</button><button class="btn ghost" id="qc">إغلاق</button></div>`;
+    $('#qx').onclick=closeQuiz;$('#qc').onclick=closeQuiz;$('#qa').onclick=()=>{i=0;score=0;qs=shuffle(qs);show()};
+  }
+  qs=shuffle(qs);show();
+}
+const playGame=id=>{const g=GAMES[id];runQuiz({title:g.name,qs:g.qs,mode:g.mode,gid:id})};
+const mixed=(cats,t)=>runQuiz({title:t,mode:0,qs:shuffle(GAMES.filter(g=>cats.includes(g.cat)).flatMap(g=>g.qs)).slice(0,8)});
+
+/* ===== الغرف والتنقل ===== */
+const ROOMS=[
+ ['home','الرئيسية','ف',''],
+ ['challenge','التحدي والمشاريع','ت','مصفوفة تحدي القراءة العربي والمشروع الوطني للقراءة وجائزة الدولة للمبدع الصغير.'],
+ ['summary','غرفة التلخيص','ل','املأ خانات القراءة الفعّالة واحصل على ملخص منظّم.'],
+ ['discuss','غرفة المناقشة','م','أسئلة قبل القراءة وأثناءها وبعدها، ومؤقّت للحوار.'],
+ ['grammar','غرفة النحو','ن','دروس قصيرة وتدريب على الإعراب والصرف والهمزة.'],
+ ['poetry','الشعر والبلاغة','ش','بيت اليوم وبحور الشعر وتحليل الأبيات.'],
+ ['games','غرفة الألعاب','ع','ستون لعبة ثقافية بثلاثة أنماط.'],
+ ['homework','الأداء المنزلي','د','واجباتك وسجل قراءتك وهدفك.'],
+ ['library','المكتبة','ك','كتب مقترحة لكل فئة وقائمتك الخاصة.'],
+ ['badges','الأوسمة','و','أوسمة تُفتح بالإنجاز.']
+];
+$('#nav').innerHTML=ROOMS.map(r=>`<a href="#${r[0]}" data-r="${r[0]}">${r[1]}</a>`).join('');
+$('#roomCards').innerHTML=ROOMS.slice(1).map(r=>`<a class="card rc" href="#${r[0]}"><span class="ic">${r[2]}</span><h3>${r[1]}</h3><p>${r[3]}</p></a>`).join('');
+function route(){
+  let h=location.hash.slice(1);if(!ROOMS.some(r=>r[0]===h))h='home';
+  $$('.room').forEach(s=>s.hidden=s.id!=='r-'+h);
+  $$('#nav a').forEach(a=>a.getAttribute('data-r')===h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  $('#hero').hidden=h!=='home';
+  const c=$('#nav a[aria-current]');if(c)c.scrollIntoView({inline:'center',block:'nearest'});
+  window.scrollTo(0,0);refresh();
+}
+window.addEventListener('hashchange',route);
+
+/* ===== الإحصاءات والأوسمة ===== */
+const stars=()=>Object.values(S.scores).reduce((a,b)=>a+b,0);
+const pages=()=>S.log.reduce((a,l)=>a+l.p,0);
+function refresh(){
+  $('#stats').innerHTML=[[S.plays,'جولة ملعوبة'],[stars(),'نجمة'],[S.hw.filter(h=>h.done).length,'واجب منجز'],[pages(),'صفحة مقروءة']].map(s=>`<div class="stat"><b>${n(s[0])}</b><span>${s[1]}</span></div>`).join('');
+  if(!$('#r-badges').hidden)renderBadges();
+  if(!$('#r-games').hidden)renderGames();
+}
+const BADGES=[
+ ['فارس مبتدئ','ف','العب جولة واحدة',()=>S.plays>=1],
+ ['جامع النجوم','ج','اجمع 10 نجوم',()=>stars()>=10],
+ ['سيد الميدان','س','اجمع 50 نجمة',()=>stars()>=50],
+ ['ثلاثي النجوم','ث','أكمل ثلاث ألعاب بثلاث نجوم',()=>Object.values(S.scores).filter(v=>v===3).length>=3],
+ ['قارئ نشيط','ق','اقرأ 100 صفحة',()=>pages()>=100],
+ ['منجِز','م','أنجز 5 واجبات',()=>S.hw.filter(h=>h.done).length>=5],
+ ['ملخِّص','ل','احفظ ملخصًا',()=>S.sums.length>=1],
+ ['صاحب مكتبة','ك','أضف 3 كتب إلى قائمتك',()=>S.shelf.length>=3],
+ ['صاحب عمل محكَّم','ح','احصل على تقييم لعمل واحد',()=>(S.judged||0)>=1]
+];
+function renderBadges(){$('#bgOut').innerHTML=BADGES.map(b=>{const on=b[3]();return`<div class="card badge ${on?'on':''}"><span class="ic">${b[1]}</span><h3>${b[0]}</h3><p class="small muted">${b[2]}</p><span class="tag ${on?'g':''}">${on?'مفتوح':'مغلق'}</span></div>`}).join('')}
+
+/* ===== الألعاب ===== */
+let gCat='الكل',gQ='';
+function renderGames(){
+  $('#gCats').innerHTML=['الكل',...CATS].map(c=>`<button class="tab" aria-pressed="${c===gCat}" data-c="${c}">${c}</button>`).join('');
+  $$('#gCats .tab').forEach(b=>b.onclick=()=>{gCat=b.dataset.c;renderGames()});
+  const list=GAMES.filter(g=>(gCat==='الكل'||g.cat===gCat)&&(!gQ||g.name.includes(gQ)||g.cat.includes(gQ)));
+  $('#gCount').textContent=n(list.length)+' من '+n(GAMES.length)+' لعبة';
+  $('#gGrid').innerHTML=list.map(g=>{const s=S.scores[g.id]||0;return`<button class="game" data-g="${g.id}"><span class="row"><span class="tag">${g.cat}</span><span class="tag g">${MODES[g.mode]}</span></span><h3>${n(g.id+1)}. ${esc(g.name)}</h3><span class="stars" aria-label="${s} نجوم">${'★'.repeat(s)}${'☆'.repeat(3-s)}</span></button>`}).join('')||'<p class="muted">لا توجد ألعاب مطابقة.</p>';
+  $$('#gGrid .game').forEach(b=>b.onclick=()=>playGame(+b.dataset.g));
+}
+$('#gSearch').oninput=e=>{gQ=e.target.value.trim();renderGames()};
+
+/* ===== التحدي والمشاريع ===== */
+const LV=['الطفولة المبكرة (6–9)','الناشئة (10–13)','الشباب (14–18)','الكبار والباحثون (18+)'];
+const PROG=['تحدي القراءة العربي','المشروع الوطني للقراءة','جائزة الدولة للمبدع الصغير'];
+const MX=[
+ {f:'ربط الفصحى بالصورة',read:'قصص مصورة فصيحة',do:'جمل وصفية ومشهد مفتاح من كل قصة'},
+ {f:'الجملة السردية',read:'روايات يافعين',do:'تلخيص منظم: الشخصيات والمكان والفكرة المركزية'},
+ {f:'الحس النقدي',read:'أدب المهجر والروايات والمختارات الشعرية',do:'قراءة نقدية وربط بالواقع'},
+ {f:'التراث والفلسفة والنقد والمقارنة',read:'نصوص من التراث والفلسفة والنقد',do:'أطروحة تحليلية ومقارنة بين نصين أو مدرستين'}
+];
+const CHEER=[
+ 'يا فارس الصغار، مكتبتك فيها حكايات تنتظرك! اختر كتابًا من القائمة، واقرأه، ثم احكِ لنا مشهدك المفضل.',
+ 'رحلتك مع الروايات تبدأ الآن! اختر كتابًا من القائمة، ثم لخّصه في غرفة التلخيص، وستجد أنك صرتَ أمهر.',
+ 'قراءتك الناقدة تصنع رأيك! اقرأ كتابًا من القائمة ثم اسأل نفسك: هل أقتنع؟ وبماذا أربطه من واقعي؟',
+ 'الباحث الجاد يقارن ويحلّل! اقرأ نصين من القائمة، ثم اكتب أطروحتك في مقارنة بينهما.'
+];
+const FOCUS=['وصف المشهد المفتاح بجمل فصيحة وصفية','الجملة السردية والتلخيص المنظم: الشخصيات والمكان والفكرة المركزية','الحس النقدي وربط النص بالواقع مع رأي معلّل','الأطروحة التحليلية المحددة والمقارنة بين نصين أو مدرستين'];
+const FLBL=['الوصف بجمل فصيحة','السرد والتنظيم','الحس النقدي','الأطروحة والمقارنة'];
+const SRCS={
+ arc:[['دليل المشاركين في تحدي القراءة العربي (وزارة التعليم الليبية)','https://moe.gov.ly/wp-content/uploads/2023/12/دليل-المشاركين-في-الوطن-العربي.pdf'],['سيدتي: شروط الدورة السابعة','https://www.sayidaty.net/node/1593781']],
+ np:[['مصراوي: انطلاق التصفيات النهائية للموسم الخامس (أغسطس 2026)','https://www.masrawy.com/news/news_egypt/details/2026/8/4/3027984/انطلاق-التصفيات-النهائية-للموسم-الخامس-من-المشروع-الوطني-للقراءة'],['مصراوي: تفاصيل مسابقة مشروع القراءة الوطني (2020)','https://www.masrawy.com/news/education-schooleducation/details/2020/3/19/1745860/للطالب-والمعلم-تفاصيل-مسابقة-مشروع-القراءة-الوطني-شروط-التقديم-']],
+ sa:[['إعلان الجائزة الرسمي (وزارة التربية والتعليم)','https://moe.gov.eg/media/rrjfvy3h/little_creator_2026.pdf'],['بوابة الجائزة','https://www.ckp.eg']]
+};
+const OFFICIAL_NOTE=['لم تنشر الجهة المنظمة درجات تفصيلية علنًا. المنشور أن الاختيار يتم بمعايير موحدة دقيقة، وأن تفاصيلها في دليل خاص بالمحكّمين.','لم يُنشر نظام درجات للتحكيم. المنشور أن اللجان تقيّم شغف المتسابق بالقراءة وثقته في عرض أفكاره ومناقشتها.','لم يذكر إعلان الجائزة معايير أو درجات، وقال إن التقييم حق أصيل للجنة التحكيم. المراحل: فرز الأعمال، ثم مقابلة شخصية لمناقشة العمل في المجلس الأعلى للثقافة.'];
+const ARC_COND=[
+ 'يشارك طلاب الصف الأول الابتدائي حتى الصف الثاني عشر، ويمتد الموسم من سبتمبر إلى أبريل.',
+ 'يقرأ المشارك خمسين كتابًا: خمس مراحل في كل مرحلة عشرة كتب.',
+ 'يُسجَّل كل كتاب في «جواز التحدي»: خمسة جوازات صغيرة، في كل جواز عشر تأشيرات، وتحت كل تأشيرة ملخص الكتاب مع اسمه ومؤلفه وعدد صفحاته ودار نشره.',
+ 'الكتاب عربي أو مترجم إلى العربية، ومن خارج المنهج الدراسي، وتُقبل الكتب الإلكترونية.',
+ 'لا تُقبل الصحف والمجلات ولا قصص المناهج ولا المراجع والمصادر ولا دواوين الشعر.',
+ 'عدد صفحات الكتاب إرشادي بحسب الصف: من الأول إلى الثالث 5–20 صفحة، من الرابع إلى السادس 21–30، من السابع إلى التاسع 31–50، من العاشر إلى الثاني عشر 51–100.',
+ 'أصحاب الهمم فئة لها شرط أخف (25 كتابًا بحسب ما نُشر عن الدورة السابعة).',
+ 'التصفيات: المدرسة، ثم المنطقة أو المحافظة (العشرة الأوائل)، ثم الدولة، ثم النهائي في دبي.'
+];
+const ARC_CRIT=[
+ {k:'grasp',label:'فهم الكتاب وصحة ما ذكرتَه عنه'},
+ {k:'sum',label:'تلخيص منظّم: فكرة مركزية وركائز'},
+ {k:'view',label:'الرأي المعلَّل وربط الكتاب بالواقع'},
+ {k:'fluent',label:'الطلاقة وتماسك الكلام وثقته'},
+ {k:'fusha',label:'سلامة الفصحى'}
+];
+const DIMS=[
+ {n:'الطالب المثقف',who:'طلاب المدارس والمعاهد الأزهرية',c:['من الصف الأول الابتدائي حتى الثالث الثانوي.','قراءة 30 كتابًا في مجالين إلى خمسة مجالات معرفية، وعدد صفحات الكتاب بين 15 و85 صفحة.','تلخيص كل كتاب في «مدونتي الإنجاز» على الموقع.','التسجيل عن طريق المدرسة أو المعهد، وتبدأ المسابقة في فبراير، وتُقام النهائيات في الصيف.']},
+ {n:'الجامعي (المدونة الماسية)',who:'طلاب الجامعات',c:['التسجيل باستمارة إلكترونية.','قراءة 30 كتابًا في خمسة مجالات معرفية أساسية وتلخيصها على الموقع.','التصفيات: على مستوى الكلية (يُرشَّح 10% من المشاركين)، ثم الجامعة (العشرة الأوائل ثم ثلاثة للنهائيات)، ثم الترتيب على مستوى الجمهورية.']},
+ {n:'المعلم المثقف',who:'المعلمون',c:['التسجيل باستمارة إلكترونية.','قراءة 30 كتابًا وتلخيصها على الموقع، في خمسة مجالات على الأقل.','منها خمسة كتب على الأقل في الجانب المهني، و25 كتابًا في الثقافة العامة والمعارف.']},
+ {n:'المؤسسة التنويرية',who:'المؤسسات المجتمعية',c:['مسابقة مخصصة للمؤسسات المجتمعية.','لم أجد في المصادر المنشورة تفاصيل شروطها، فراجع الجهة المنظمة.']}
+];
+const NP_CRIT=[
+ {k:'clar',label:'وضوح التلخيص (مدونتي الإنجاز)'},
+ {k:'gain',label:'ما استفدتَه من الكتاب وربطه بحياتك'},
+ {k:'pass',label:'الشغف بالقراءة'},
+ {k:'conf',label:'الثقة في عرض الفكرة ومناقشتها'},
+ {k:'fusha',label:'سلامة الفصحى'}
+];
+const FLD=['العلوم','التاريخ','الأدب','الدين','الثقافة العامة','التنمية الذاتية','الفنون','المهنة (للمعلمين)'];
+const SA_COMMON=[
+ 'مصري الجنسية، حسن السيرة والسمعة.',
+ 'ألا يتجاوز عمره ثماني عشرة سنة في أول يوم لفتح باب التقديم.',
+ 'ألا يكون فاز بالجائزة نفسها في الفئة العمرية ذاتها، وألا يكون العمل فاز بجائزة أخرى.',
+ 'التقديم في فرع واحد فقط، وبالعربية فقط، وعبر الموقع الإلكتروني www.ckp.eg وحده.',
+ 'العمل أصيل وبقلمك، والانتحال يُستبعد. وللجائزة ضوابط خاصة لاستخدام أدوات الذكاء الاصطناعي، فاقرأها في الإعلان الرسمي قبل أن تُقدِّم.',
+ 'الجائزة: 40 ألف جنيه ودرع وشهادة تقدير، لفائزين اثنين في كل فئة عمرية في كل فرع.'
+];
+const SA_AGES=['5–12 سنة','فوق 12 حتى 18 سنة'];
+const SA_BR=[
+ {g:'الآداب',k:'story',n:'القصة',kind:'lit',w:[[100,500],[1000,1500]],r:['ثلاث حواديت، والحدوتة الواحدة نحو 100 إلى 500 كلمة.','ثلاث قصص قصيرة، والقصة الواحدة نحو 1000 إلى 1500 كلمة.'],extra:'تُكتب على الكمبيوتر بصيغة Word، ولا تُقبل الأعمال المكتوبة بخط اليد.',crit:[{k:'orig',label:'الأصالة وصدق التعبير'},{k:'idea',label:'الفكرة وجِدّتها'},{k:'plot',label:'البناء: بداية وعقدة ونهاية'},{k:'lang',label:'سلامة اللغة وجمال الأسلوب'},{k:'fit',label:'الملاءمة للفئة العمرية'}],lib:'اقرأ قصصًا في المكتبة لتتعلم البناء، ثم اكتب قصتك الخاصة.'},
+ {g:'الآداب',k:'poem',n:'الشعر',kind:'lit',r:['ثلاث أغانٍ أو أناشيد.','خمس قصائد، فصحى أو عامية.'],extra:'تُكتب على الكمبيوتر بصيغة Word، ولا تُقبل الأعمال المكتوبة بخط اليد.',crit:[{k:'orig',label:'الأصالة وصدق العاطفة'},{k:'img',label:'الصورة الفنية والخيال'},{k:'mus',label:'الوزن والإيقاع والقافية'},{k:'lang',label:'سلامة اللغة'},{k:'fit',label:'الملاءمة للفئة العمرية'}],lib:'جرّب غرفة الشعر والبلاغة ثم اختر «أؤلّف» لتدرّب مهارة كتابة الأبيات.'},
+ {g:'الآداب',k:'play',n:'التأليف المسرحي',kind:'lit',r:['مسرحية من فصل واحد على الأقل (صياغة النص في الإعلان غير واضحة تمامًا، فراجعه).','مسرحية قصيرة من فصل واحد.'],extra:'تُكتب على الكمبيوتر بصيغة Word، ولا تُقبل الأعمال المكتوبة بخط اليد.',crit:[{k:'orig',label:'الأصالة'},{k:'idea',label:'الفكرة والصراع'},{k:'dlg',label:'الحوار وبناء الشخصيات'},{k:'lang',label:'سلامة اللغة'},{k:'fit',label:'الملاءمة للفئة العمرية'}],lib:'اقرأ مسرحيات من المكتبة وتأمل كيف يبني الكاتب الحوار.'},
+ {g:'الفنون',k:'draw',n:'الرسم',kind:'oral',r:['لوحة ملونة واحدة، مقاسها من 50×35 إلى 70×50 سم، ولا يُقبل البورتريه، وتُرسل صورة JPG لا اللوحة نفسها.','لوحة ملونة واحدة بالمواصفات نفسها.'],extra:'هذا الفرع فني خارج نطاق التطبيق، لكن التطبيق يدرّبك على مقابلة اللجنة.'},
+ {g:'الفنون',k:'music',n:'العزف',kind:'oral',r:['العزف على الكمان أو البيانو بأداء عملين أو ثلاثة بحسب الفئة.','العزف على الكمان أو البيانو بأداء عملين أو ثلاثة بحسب الفئة.'],extra:'فيديو للعازف واقفًا بصوت مباشر غير مسجل. هذا الفرع خارج نطاق التطبيق، لكن التطبيق يدرّبك على مقابلة اللجنة.'},
+ {g:'الفنون',k:'sing',n:'الغناء',kind:'oral',r:['أغنيتان من التراث وأغنية وطنية.','أغنيتان من التراث وأغنية وطنية.'],extra:'لا تزيد كل أغنية على 4 دقائق، في فيديو منفصل لكل أغنية. هذا الفرع خارج نطاق التطبيق، لكن التطبيق يدرّبك على مقابلة اللجنة.'},
+ {g:'الإبداع والابتكار',k:'apps',n:'التطبيقات والمواقع',kind:'oral',r:['تطبيق أو موقع أو لعبة إلكترونية تخدم مجالًا مثل التعليم أو الثقافة المصرية أو الذكاء الاصطناعي أو ترشيد الطاقة أو مساعدة ذوي الهمم.','تطبيق أو موقع أو لعبة إلكترونية تخدم أحد هذه المجالات.'],extra:'يُرسل رابط العمل داخل ملف Word مع فيديو توضيحي لا يزيد على 3 دقائق ولا على 100 ميجا بلا كلمة سر. يُشترط وجود وظائف للمستخدم ومدير للنظام، ويفضَّل ربطه بقاعدة بيانات. والعمل الجماعي مسموح بثلاثة أشخاص على الأكثر بموافقة كتابية.'},
+ {g:'الإبداع والابتكار',k:'sci',n:'الابتكارات العلمية',kind:'oral',r:['ابتكار يحل مشكلة أو يطوّر أداءً قائمًا، ويستعين قدر الإمكان بالذكاء الاصطناعي أو إنترنت الأشياء أو الواقع الافتراضي.','ابتكار يحل مشكلة أو يطوّر أداءً قائمًا، ويستعين قدر الإمكان بالذكاء الاصطناعي أو إنترنت الأشياء أو الواقع الافتراضي.'],extra:'يُشترط تقديم دراسة جدوى مبسطة لاقتصاديات الابتكار، مع فيديو توضيحي لا يزيد على 3 دقائق ولا على 100 ميجا. والعمل الجماعي مسموح بثلاثة أشخاص على الأكثر.'}
+];
+const SA_ORAL=[{k:'idea',label:'وضوح الفكرة وما يميّز عملك'},{k:'val',label:'القيمة: لمن يفيد وما المشكلة التي يحلها'},{k:'how',label:'شرح طريقة العمل أو الأداء'},{k:'talk',label:'الثقة والطلاقة في مناقشة اللجنة'},{k:'fusha',label:'سلامة الفصحى'}];
+let chP=0,chL=1,chA=1,chBr=0,chD=0,chReady;
+function goBook(L,i){lbL=L;renderLib();location.hash='#library';setTimeout(()=>openBook(L,i),250)}
+const ul=a=>`<ul class="small" style="margin:0;padding-inline-start:20px;display:grid;gap:6px">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+const critList=c=>`<ul class="small" style="margin:0;padding-inline-start:20px;display:grid;gap:4px">${c.map(x=>`<li>${esc(x.label)} <span class="muted">(10 درجات)</span></li>`).join('')}</ul>`;
+function pracCfg(){
+  if(chP===0)return{title:'تدرّب على مناقشة كتابك',hint:'اكتب اسم كتاب قرأتَه ثم تحدّث عنه أو اكتب: ما فكرته المركزية؟ ما ركائزه؟ ما رأيك وكيف تربطه بواقعك؟',crit:ARC_CRIT.concat([{k:'lvl',label:'معيار فئتك: '+FLBL[chL]}]),fields:'<label>اسم الكتاب<input id="chBt" type="text"></label>'};
+  if(chP===1)return{title:'تدرّب على «مدونتي الإنجاز»',hint:'لخّص الكتاب كما تكتبه في مدونتك، ثم قل ما استفدتَه، ثم اعرض فكرتك كأنك أمام اللجنة.',crit:NP_CRIT,fields:'<div class="row" style="align-items:end"><label style="flex:2 1 200px">اسم الكتاب<input id="chBt" type="text"></label><label style="flex:1 1 100px">عدد صفحاته<input id="chPg" type="number" min="1"></label><label style="flex:1 1 140px">المجال<select id="chFl">'+FLD.map(f=>`<option>${f}</option>`).join('')+'</select></label></div>'};
+  const b=SA_BR[chBr];
+  if(b.kind==='lit')return{title:'جرّب عملك في فرع '+b.n,hint:'الصق عملًا واحدًا من أعمالك لتقيّمه اللجنة التجريبية. العمل يجب أن يكون من تأليفك أنت.',crit:b.crit,fields:''};
+  return{title:'تدرّب على مقابلة اللجنة',hint:'في المرحلة الثانية تناقشك اللجنة في عملك. اشرح عملك في فرع «'+b.n+'» كأنك أمامهم: ما فكرته، وما يميّزه، وكيف أنجزته؟',crit:SA_ORAL,fields:''};
+}
+function renderChallenge(){
+  $('#chProg').innerHTML=PROG.map((p,i)=>`<button class="tab" aria-pressed="${i===chP}" data-i="${i}">${p}</button>`).join('');
+  $$('#chProg .tab').forEach(b=>b.onclick=()=>{chP=+b.dataset.i;renderChallenge()});
+  $('#chLvl').innerHTML=chP===0?LV.map((p,i)=>`<button class="tab" aria-pressed="${i===chL}" data-i="${i}">${p}</button>`).join(''):chP===2?SA_AGES.map((p,i)=>`<button class="tab" aria-pressed="${i===chA}" data-i="${i}">${p}</button>`).join(''):'';
+  $('#chLvl').hidden=chP===1;
+  $('#chLvl').setAttribute('aria-label',chP===2?'الفئة العمرية للجائزة':'الفئة العمرية');
+  $$('#chLvl .tab').forEach(b=>b.onclick=()=>{if(chP===0)chL=+b.dataset.i;else chA=+b.dataset.i;renderChallenge()});
+  let top='',cond='',off='';
+  if(chP===0){
+    const m=MX[chL],bk=BOOKS[chL].slice(0,3);
+    top=`<div class="card" style="grid-column:1/-1;border-color:var(--accent)"><span class="tag g">${LV[chL]}</span><h3>محورك في المصفوفة: ${m.f}</h3><p class="small"><b>اقرأ:</b> ${m.read}. <b>أنجز:</b> ${m.do}.</p><p class="small">${CHEER[chL]}</p>
+      <p class="small">ابدأ من المكتبة: ${bk.map((b,i)=>`<a href="#library" data-g="${i}">«${esc(b[0])}»</a>`).join('، ')}.</p></div>`;
+    cond=`<h3>شروط المشاركة</h3>${ul(ARC_COND)}`;
+  }else if(chP===1){
+    const d=DIMS[chD];
+    top=`<div class="card" style="grid-column:1/-1"><h3>اختر البُعد الذي ينطبق عليك</h3><div class="tabs" id="chDim" role="group" aria-label="بُعد المشروع">${DIMS.map((x,i)=>`<button class="tab" aria-pressed="${i===chD}" data-i="${i}">${x.n}</button>`).join('')}</div>
+      <p class="small muted">المشروع الوطني للقراءة له أربعة أبعاد. التفاصيل أدناه نُشرت عام 2020، وقد تتغير من موسم إلى آخر، فراجع الجهة المنظمة قبل التسجيل.</p></div>`;
+    cond=`<h3>شروط ${esc(d.n)} <span class="tag">${esc(d.who)}</span></h3>${ul(d.c)}
+      <p class="small"><b>الموسم الخامس (2026):</b> بلغ التصفيات النهائية نحو 1200 متسابق، وأُقيمت من 4 إلى 6 أغسطس 2026 في العاصمة الإدارية، وفاز 40 متسابقًا بجوائز قيمتها 20 مليون جنيه، ولصاحب المركز الأول في كل بُعد مليون جنيه وكأس المشروع.</p>`;
+  }else{
+    const b=SA_BR[chBr],gs=[...new Set(SA_BR.map(x=>x.g))];
+    top=`<div class="card" style="grid-column:1/-1;border-color:var(--accent)"><h3>اختر الفرع الذي يناسبك</h3><p class="small muted">اختر فئتك العمرية بالأعلى، ثم الفرع. لكل فرع مواصفات أعمال مختلفة.</p>
+      ${gs.map(g=>`<h4 style="margin:10px 0 6px">${g}</h4><div class="tabs" role="group" aria-label="${g}">${SA_BR.map((x,i)=>x.g===g?`<button class="tab chBr" aria-pressed="${i===chBr}" data-i="${i}">${x.n}</button>`:'').join('')}</div>`).join('')}</div>`;
+    cond=`<h3>شروط فرع «${b.n}» للفئة ${SA_AGES[chA]}</h3>${ul([b.r[chA],b.extra].filter(Boolean))}<h4 style="margin:12px 0 6px">شروط عامة لكل الفروع</h4>${ul(SA_COMMON)}
+      <p class="small muted">آخر موعد منشور للتقديم هو 31 ديسمبر، فتأكد من الدورة المفتوحة على www.ckp.eg.</p>`;
+  }
+  const pc=pracCfg();
+  const crit=chP===2&&SA_BR[chBr].kind==='lit'?SA_BR[chBr].crit:pc.crit;
+  off=`<h3>معايير التحكيم</h3><p class="small"><b>ما نُشر رسميًا:</b> ${OFFICIAL_NOTE[chP]}</p><p class="small"><b>معايير التدريب في التطبيق</b> (من وضعي لأجل التدريب، وليست درجات رسمية):</p>${critList(crit)}`;
+  const lib=chP===2&&SA_BR[chBr].lib?`<p class="small">${SA_BR[chBr].lib} <a href="#library">المكتبة</a></p>`:'';
+  $('#chOut').innerHTML=top+`<div class="card">${cond}</div><div class="card">${off}${lib}</div>
+    <div class="card" style="grid-column:1/-1" id="chPrac"><h3>${pc.title}</h3><p class="small muted">${pc.hint}</p>
+      ${pc.fields}
+      <label>نصّك<textarea id="chText" rows="7" placeholder="اكتب هنا أو اضغط «تحدّث»"></textarea></label>
+      <div class="row"><button class="mic" id="chMic" type="button" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4zm6-4a1 1 0 1 0-2 0 4 4 0 0 1-8 0 1 1 0 1 0-2 0 6 6 0 0 0 5 5.9V19H9a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2h-2v-2.100A6 6 0 0 0 18 11z"/></svg><span>تحدّث</span></button><span class="muted small" id="chMicNote" role="status"></span></div>
+      <label>شدّة التحكيم<select class="strictSel"><option value="soft">لطيف: يشجّع ويرفق</option><option value="mid">متوازن: عادل</option><option value="hard">صارم: كمحكّم مسابقة</option></select></label>
+      <div class="row"><button class="btn" id="chGo" type="button">قيّم تدريبي</button></div><div id="chEval" aria-live="polite"></div></div>`;
+  $('#chNote').innerHTML='المصادر: '+SRCS[['arc','np','sa'][chP]].map(x=>`<a href="${x[1]}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(' · ')+'. الشروط قد تتغير، والمرجع النهائي هو الجهة المنظمة.';
+  $$('#chOut [data-g]').forEach(b=>b.onclick=e=>{e.preventDefault();goBook(chL,+b.dataset.g)});
+  $$('#chOut .chBr').forEach(b=>b.onclick=()=>{chBr=+b.dataset.i;renderChallenge()});
+  $$('#chDim .tab').forEach(b=>b.onclick=()=>{chD=+b.dataset.i;renderChallenge()});
+  if(chReady)wireChallenge();
+}
+function wireChallenge(){
+  const ss=$('#chPrac .strictSel');if(ss){ss.value=S.strict||'mid';ss.onchange=()=>{S.strict=ss.value;save();$$('.strictSel').forEach(x=>x.value=ss.value)}}
+  attachMic($('#chMic'),$('#chText'),{append:true,long:true,note:t=>{$('#chMicNote').textContent=t}});
+  $('#chGo').onclick=()=>{
+    const out=$('#chEval'),text=$('#chText').value.trim(),pc=pracCfg();
+    if(text.split(/\s+/).filter(Boolean).length<12){out.innerHTML='<p class="muted">اكتب أو قل ما لا يقل عن اثنتي عشرة كلمة ثم اطلب التقييم.</p>';return}
+    const w=text.split(/\s+/).filter(Boolean).length,v=id=>{const e=$('#'+id);return e?e.value.trim():''};
+    let head='',ctx='';
+    if(chP===0){head=`أنت عضو لجنة تحكيم في تصفيات «تحدي القراءة العربي». يناقشك الطالب (فئة «${LV[chL]}») في كتاب قرأه.`;ctx=`الكتاب: ${v('chBt')||'غير مذكور'}. معيار الفئة: ${FOCUS[chL]}. لا يمكنك الاطلاع على الكتاب، فحكّم تماسك الكلام وإقناعه وسلامة لغته، ولا تحكم بمطابقته للأصل. معيار lvl هو: ${FOCUS[chL]}.`}
+    else if(chP===1){const pg=+v('chPg');head=`أنت عضو لجنة تحكيم في «المشروع الوطني للقراءة» (بُعد ${DIMS[chD].n}). تقيّم تلخيص متسابق وعرضه.`;ctx=`الكتاب: ${v('chBt')||'غير مذكور'}، المجال: ${v('chFl')}، عدد الصفحات: ${pg||'غير مذكور'}${pg&&(pg<15||pg>85)?' (خارج المدى المنشور للطالب: 15 إلى 85 صفحة، فنبّه إلى ذلك في improve)':''}. لا يمكنك الاطلاع على الكتاب.`}
+    else{const b=SA_BR[chBr];if(b.kind==='lit'){const r=b.w?b.w[chA]:null;head=`أنت عضو لجنة تحكيم في «جائزة الدولة للمبدع الصغير»، فرع الآداب: ${b.n}، للفئة العمرية ${SA_AGES[chA]}. حكّم العمل المقدم بإنصاف.`;ctx=`عدد كلمات النص: ${w}.${r?` المطلوب للعمل الواحد نحو ${r[0]} إلى ${r[1]} كلمة، فنبّه في improve إن خرج عنه.`:''} تحقق من أن النص يبدو لطفل أو مراهق في هذه الفئة، ولا تكشف أو تتهم بالاستعانة بالذكاء الاصطناعي، لكن نبّه إلى تقليد أو لغة جاهزة إن وُجد.`}
+      else{head=`أنت عضو لجنة تحكيم في «جائزة الدولة للمبدع الصغير» تجري المقابلة الشخصية (المرحلة الثانية) في فرع «${b.n}» لفئة ${SA_AGES[chA]}.`;ctx='يشرح الطالب عمله للجنة. لا يمكنك رؤية العمل نفسه، فحكّم وضوح الشرح وإقناعه ولغته.'}}
+    const shape='{"scores":{'+pc.crit.map(c=>`"${c.k}":0`).join(',')+'},"strengths":["..."],"improve":["..."],"followup":"سؤال واحد تسأله اللجنة بعد هذا العرض"}';
+    const crit=(chP===2&&SA_BR[chBr].kind==='lit')?SA_BR[chBr].crit:pc.crit;
+    const prompt=`${head}\n${ctx}\nالمعايير (كل مفتاح درجته من 0 إلى 10): ${crit.map(c=>c.k+' = '+c.label).join('؛ ')}.\nالنص:\n"""\n${text.slice(0,7000)}\n"""\n${jsonNote()}\nالشكل: ${shape}`;
+    runJudge($('#chGo'),out,prompt,crit,'تقييم تدريبك');
+  };
+}
+function initChallenge(){chReady=true;wireChallenge()}
+
+/* ===== التلخيص ===== */
+const PH=[
+ {core:'ما أهم ما حدث في القصة؟',chars:'من أبطال القصة؟'},
+ {core:'ما الفكرة التي تدور حولها الرواية؟',chars:'الشخصيات الرئيسة وصفاتها'},
+ {core:'ما الفكرة المركزية؟ وما موقفك منها؟',chars:'الشخصيات أو المحاور الكبرى'},
+ {core:'ما الأطروحة التي يدافع عنها النص؟',chars:'المحاور والمدارس أو الأطراف المتقابلة'}
+];
+const SF=['sTitle','sAuthor','sSrc','sCore','sChars','sPlace','sP1','sP2','sP3','sQuote','sComment'];
+function buildSummary(){
+  const v=id=>$('#'+id).value.trim(),L=+$('#sLevel').value;
+  $('#sCore').placeholder=PH[L].core;$('#sChars').placeholder=PH[L].chars;
+  const out=[];
+  if(v('sTitle')||v('sAuthor'))out.push(`«${v('sTitle')||'—'}»${v('sAuthor')?' — '+v('sAuthor'):''}`);
+  if(v('sCore'))out.push('الفكرة المركزية: '+v('sCore'));
+  if(v('sChars'))out.push('الشخصيات والمحاور: '+v('sChars'));
+  if(v('sPlace'))out.push('المكان والزمان: '+v('sPlace'));
+  const ps=['sP1','sP2','sP3'].map(v).filter(Boolean);
+  if(ps.length)out.push('الركائز:\n'+ps.map((p,i)=>`  ${i+1}. ${p}`).join('\n'));
+  if(v('sQuote'))out.push(`اقتباس: «${v('sQuote')}»`);
+  if(v('sComment'))out.push('تعليقي: '+v('sComment'));
+  const t=out.join('\n\n');
+  $('#sOut').textContent=t||'ابدأ بتعبئة الخانات…';
+  const w=t?t.split(/\s+/).filter(Boolean).length:0;
+  $('#sCount').textContent=n(w)+' كلمة';
+  const src=+v('sSrc'),r=$('#sRatio');
+  if(src>0&&w){const lim=Math.floor(src/3);r.hidden=false;r.textContent=w<=lim?`ضمن الحد: أقل من ثلث الأصل (${n(lim)} كلمة)`:`تجاوزتَ ثلث الأصل (${n(lim)} كلمة)، اختصر`}else r.hidden=true;
+  return t;
+}
+SF.concat('sLevel').forEach(id=>$('#'+id).addEventListener('input',buildSummary));
+$('#sSave').onclick=()=>{const t=buildSummary(),m=$('#sMsg');if(!t){m.textContent='اكتب شيئًا أولًا.';return}S.sums.unshift({t:$('#sTitle').value.trim()||'بدون عنوان',x:t,d:today()});S.sums=S.sums.slice(0,20);save();m.textContent='حُفظ الملخص.';renderSums()};
+$('#sCopy').onclick=async()=>{const t=buildSummary(),m=$('#sMsg');if(!t)return;try{await navigator.clipboard.writeText(t);m.textContent='نُسخ النص.'}catch(e){const r=document.createRange();r.selectNodeContents($('#sOut'));const s=getSelection();s.removeAllRanges();s.addRange(r);m.textContent='حدّدتُ النص، انسخه يدويًا.'}};
+$('#sClear').onclick=()=>{SF.forEach(id=>$('#'+id).value='');buildSummary();$('#sMsg').textContent=''};
+function renderSums(){
+  $('#sList').innerHTML=S.sums.map((s,i)=>`<details class="card"><summary>${esc(s.t)} <span class="muted small">${s.d}</span></summary><div class="out">${esc(s.x)}</div><div><button class="btn ghost sm" data-d="${i}">احذف</button></div></details>`).join('');
+  $$('#sList [data-d]').forEach(b=>b.onclick=()=>{S.sums.splice(+b.dataset.d,1);save();renderSums()});
+}
+
+/* ===== المناقشة ===== */
+const STG={before:'قبل القراءة',during:'أثناء القراءة',after:'بعد القراءة'};
+const FALL={
+ before:[
+  ['ماذا ترى في غلاف «{T}»؟ وماذا تظن أن الحكاية ستقول؟','من تتمنى أن يكون بطل «{T}»؟ ولماذا؟','ما أول كلمة تخطر ببالك حين تسمع اسم «{T}»؟'],
+  ['ماذا يوحي لك عنوان «{T}»؟ وما النوع الأدبي الذي تتوقعه؟','ما الذي دفعك إلى اختيار «{T}» من بين كتب كثيرة؟','اكتب توقعًا في جملة عن نهاية «{T}» لنقارنه بعد القراءة.'],
+  ['ما الفكرة التي تتوقع أن يعالجها «{T}» من عنوانه؟','ماذا تعرف عن المؤلف وعصره؟ وكيف قد يؤثر ذلك في قراءتك؟','ما السؤال الذي تتمنى أن يجيب عنه الكتاب؟'],
+  ['ما المنهج أو المدرسة التي تتوقع أن ينتمي إليها «{T}»؟ وما افتراضاتك قبل القراءة؟','ما الإشكالية التي تفترض أن الكتاب يعالجها؟ وما القراءات السابقة التي تعرفها حولها؟','ما معيارك لتحكم لاحقًا على نجاح الكتاب في عرض فكرته؟']],
+ during:[
+  ['من أحببتَ من شخصيات «{T}» حتى الآن؟ ولماذا؟','ما أجمل مشهد قرأته إلى الآن؟ صفه بجملتين.','ماذا تظن أنه سيحدث في الصفحات القادمة؟'],
+  ['ما أصعب كلمة قابلتك في «{T}»؟ وكيف فهمتَ معناها؟','ما الموقف الذي غيّر رأيك في إحدى الشخصيات؟','كيف تتوقع أن يتصرف البطل في الفصل القادم؟ ولماذا؟'],
+  ['هل ما قرأته حتى الآن يطابق ما توقعته من عنوان «{T}»؟ وأين اختلف؟','ما موقف الكاتب من الشخصية الرئيسة؟ وما دليلك من النص؟','ما الأسلوب اللغوي الذي لفت نظرك في الصفحات الماضية؟'],
+  ['ما الحجة المحورية التي بناها المؤلف حتى الآن؟ وهل أسانيدها كافية؟','أين تلاحظ افتراضًا غير معلن في «{T}»؟','كيف يتقاطع ما قرأته حتى الآن مع نص آخر قرأته؟']],
+ after:[
+  ['ما أحب جزء في «{T}» إلى قلبك؟ ولماذا؟','لو كنتَ بطل القصة فماذا كنت ستفعل؟','ما الدرس الذي تعلمته من «{T}»؟'],
+  ['لخّص «{T}» في ثلاث جمل: البداية والعقدة والنهاية.','هل كانت نهاية «{T}» مقنعة؟ علّل رأيك.','ما الفكرة الرئيسة؟ وكيف أسهم المكان والزمان في إبرازها؟'],
+  ['ما القضية الكبرى في «{T}»؟ وهل تتفق مع معالجة المؤلف لها؟','أين ترى قوة الكتاب وأين ترى ضعفه؟ استشهد بموقف.','كيف تنطبق فكرة الكتاب على واقعنا اليوم؟'],
+  ['ما أطروحة «{T}»؟ وما أقوى دليلين ساقهما المؤلف؟','قارن «{T}» بعمل آخر في نقطتين على الأقل.','ما حدود المنهج الذي اتبعه الكتاب؟ وما الذي كان سيغيّر استنتاجه؟']]
+};
+let dL=1,dS='after',dQs=[],dCtx=null;
+function renderDiscuss(){
+  $('#dLvl').innerHTML=LV.map((p,i)=>`<button class="tab" type="button" aria-pressed="${i===dL}" data-i="${i}">${p}</button>`).join('');
+  $('#dStage').innerHTML=Object.keys(STG).map(k=>`<button class="tab" type="button" aria-pressed="${k===dS}" data-k="${k}">${STG[k]}</button>`).join('');
+  $$('#dLvl .tab').forEach(b=>b.onclick=()=>{dL=+b.dataset.i;$('#dQs').hidden=true;renderDiscuss()});
+  $$('#dStage .tab').forEach(b=>b.onclick=()=>{dS=b.dataset.k;$('#dQs').hidden=true;renderDiscuss()});
+  const names=[...new Set(BOOKS.flat().map(x=>x[0].split(/\s[(—]/)[0]).concat(S.shelf||[]))];
+  $('#bkList').innerHTML=names.map(x=>`<option value="${esc(x)}">`).join('');
+}
+async function genQs(more){
+  const t=$('#dBook').value.trim(),a=$('#dAuthor').value.trim(),msg=$('#dMsg');
+  if(!t){msg.textContent='اكتب اسم الكتاب أولًا.';$('#dBook').focus();return}
+  msg.textContent='';$('#dGen').disabled=true;$('#dMore').disabled=true;
+  let qs=null,conf=true,fb=false;
+  if(smp){
+    msg.textContent='اللجنة تضع أسئلتها…';
+    const prompt=`أنت عضو لجنة مناقشة كتب في برنامج «فرسان الضاد». ضع ثلاثة أسئلة محددة لمناقشة كتاب «${t}»${a?` لـ${a}`:''} مع طالب من فئة «${LV[dL]}» في مرحلة «${STG[dS]}».
+قواعد: كل سؤال يخص هذا الكتاب تحديدًا ولا يصلح لكتاب آخر. في مرحلة «قبل القراءة» اعتمد على العنوان والمؤلف والنوع الأدبي دون كشف الأحداث. وفي «أثناء القراءة» اسأل عن موقف أو شخصية أو فكرة في وسط الكتاب وعن التوقع لما يأتي. وفي «بعد القراءة» اسأل عن الحبكة والنهاية والشخصيات والرسالة وربطها بالحياة.
+اجعل الأسئلة مختلفة النوع: سؤال فهم، وسؤال تعليل، وسؤال رأي. مستوى الصعوبة يناسب الفئة: ${FOCUS[dL]}. كل سؤال جملة أو جملتان بالفصحى المبسطة.
+إن لم تعرف الكتاب معرفة جيدة فاجعل confident false واكتب أسئلة عن تجربة الطالب مع نصه، ولا تدّعِ تفاصيل لا تعرفها.
+${more&&dQs.length?'لا تكرر هذه الأسئلة السابقة: '+dQs.join(' | '):''}
+أجب بكائن JSON واحد فقط: {"confident":true,"questions":["...","...","..."]}`;
+    try{
+      const r=await smp.json(prompt,{cache:false});
+      if(r&&Array.isArray(r.questions)&&r.questions.length){qs=r.questions.map(String).slice(0,3);conf=r.confident!==false}
+    }catch(e){msg.textContent=ERR[e&&e.code]||'تعذّر وضع الأسئلة الخاصة بالكتاب، فعرضتُ أسئلة عامة.'}
+  }
+  if(!qs){fb=true;qs=FALL[dS][dL].map(q=>q.split('{T}').join(t))}
+  else msg.textContent='';
+  dQs=qs;dCtx={t,a,L:dL,stage:dS};
+  $('#dList').innerHTML=qs.map(q=>`<li class="qtext" style="font-size:1.1rem">${esc(q)}</li>`).join('');
+  $('#dNote').textContent=fb?'هذه أسئلة عامة مبنية على اسم الكتاب، لأن المساعد غير متاح الآن.':(!conf?'لا أعرف هذا الكتاب جيدًا، فالأسئلة تعتمد على تجربتك مع نصه.':'');
+  $('#dQs').hidden=false;$('#dGen').disabled=false;$('#dMore').disabled=false;$('#dGo').focus();
+}
+$('#dGen').onclick=()=>genQs(false);
+$('#dMore').onclick=()=>genQs(true);
+$('#dGo').onclick=()=>openStage(dQs,dCtx);
+$$('.strictSel').forEach(s=>{s.value=S.strict||'mid';s.onchange=()=>{S.strict=s.value;save();$$('.strictSel').forEach(x=>x.value=s.value)}});
+
+function openStage(qs,ctx){
+  if(window.__stage){window.__stage.stop();window.__stage=null}
+  lastFocus=document.activeElement;quiz.hidden=false;sheet.style.maxWidth='760px';
+  let left=180,tick=null,state='ready',t0=0;
+  sheet.innerHTML=`<div class="top"><h3 id="qTitle">غرفة المناقشة</h3><button class="btn ghost sm" id="qx">إغلاق</button></div>
+    <div class="row"><span class="tag" id="stA"></span><span class="tag g">${STG[ctx.stage]}</span><span class="tag">${LV[ctx.L]}</span></div>
+    <div class="big clock" id="stClock">03:00</div><div class="timer"><i id="stBar"></i></div>
+    <div class="card"><b>أسئلة لجنة التحكيم</b><ul id="stQ" style="margin:6px 0 0;padding-inline-start:20px;display:grid;gap:6px"></ul></div>
+    <p class="muted" id="stHint">لديك ثلاث دقائق. اضغط «ابدأ» وتحدّث كأنك على المسرح وأمامك لجنة تحكيم.</p>
+    <div class="row"><button class="mic" id="stMic" type="button" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4zm6-4a1 1 0 1 0-2 0 4 4 0 0 1-8 0 1 1 0 1 0-2 0 6 6 0 0 0 5 5.9V19H9a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2h-2v-2.100A6 6 0 0 0 18 11z"/></svg><span>تحدّث</span></button><span class="muted small" id="stNote" role="status"></span></div>
+    <textarea id="stText" style="min-height:110px" placeholder="يظهر كلامك هنا وأنت تتحدث، ويمكنك الكتابة إن لم يتوفر الميكروفون." aria-label="كلامي"></textarea>
+    <div class="row"><button class="btn" id="stGo" type="button">ابدأ</button><button class="btn ghost" id="stEnd" type="button" hidden>انتهيت</button></div>
+    <div id="stOut" aria-live="polite"></div>`;
+  $('#stA').textContent=ctx.t;
+  $('#stQ').innerHTML=qs.map(q=>`<li>${esc(q)}</li>`).join('');
+  $('#qx').onclick=closeQuiz;
+  const mic=attachMic($('#stMic'),$('#stText'),{append:true,long:true,note:t=>{$('#stNote').textContent=t}});
+  const fmtc=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+  const draw=()=>{const c=$('#stClock');if(!c)return;c.textContent=fmtc(Math.max(0,left));c.classList.toggle('warn',left<=30);$('#stBar').style.width=Math.max(0,left/180*100)+'%'};
+  draw();
+  const end=()=>{
+    if(state!=='run')return;state='end';clearInterval(tick);mic.stop();
+    $('#stEnd').hidden=true;$('#stHint').textContent='انتهى وقتك. اللجنة تتشاور…';
+    setTimeout(judgeStage,900);
+  };
+  window.__stage={stop(){clearInterval(tick);state='end';mic.stop()}};
+  $('#stGo').onclick=()=>{
+    state='run';t0=Date.now();$('#stGo').hidden=true;$('#stEnd').hidden=false;$('#stHint').textContent='أنت على المسرح الآن. تحدّث!';
+    if(!$('#stMic').hidden&&!mic.on)$('#stMic').click();
+    tick=setInterval(()=>{left--;draw();if(left<=0)end()},1000);
+  };
+  $('#stEnd').onclick=end;
+  async function judgeStage(){
+    const out=$('#stOut');if(!out)return;
+    const text=$('#stText').value.trim(),words=text.split(/\s+/).filter(Boolean).length,el=Math.min(180,Math.round((Date.now()-t0)/1000));
+    const again=()=>{out.insertAdjacentHTML('beforeend','<div class="row"><button class="btn" id="stAgain" type="button">مناقشة جديدة</button><button class="btn ghost" id="stClose" type="button">إغلاق</button></div>');$('#stAgain').onclick=()=>openStage(qs,ctx);$('#stClose').onclick=closeQuiz};
+    if(words<12){out.innerHTML='<p class="muted">لم أسمع ما يكفي لأحكّم عليه. حاول مرة أخرى وتحدّث بصوت أوضح، أو اكتب إجابتك.</p>';again();return}
+    const ev=ctx.stage==='before'?'التوقع المعلّل من العنوان والمؤلف':ctx.stage==='during'?'الاستشهاد بما قرأه حتى الآن':'الاستشهاد بالكتاب وبمواقف منه';
+    const prompt=`أنت عضو لجنة تحكيم تستمع إلى طالب من فئة «${LV[ctx.L]}» يناقش كتاب «${ctx.t}»${ctx.a?` لـ${ctx.a}`:''} في مرحلة «${STG[ctx.stage]}»، وهو واقف على مسرح لمدة ثلاث دقائق.
+الأسئلة التي طُرحت عليه:
+${qs.map((q,i)=>`${i+1}. ${q}`).join('\n')}
+معيار الفئة: ${FOCUS[ctx.L]}.
+تحدّث ${el} ثانية من 180، وبلغ كلامه ${words} كلمة. المعتاد في ثلاث دقائق نحو 250 إلى 400 كلمة، فقلة الكلام تُنقص درجتي الإجابة والتنظيم.
+كلامه بالنص كما التقطه التعرّف الآلي، وقد فيه أخطاء ناتجة عن التسجيل، فلا تحاسبه على الإملاء أو التشكيل، وحاسبه على التراكيب والمفردات والفكرة. لا يمكنك الحكم على صوته ولا نبرته.
+لا تستطيع الاطلاع على الكتاب، فإن ذكر تفاصيل لا تتحقق منها فلا تعدّها خطأ ولا تؤكدها، بل اطلب منه الاستشهاد بموضع محدد.
+المعايير: answer الإجابة عن الأسئلة المطروحة، evidence ${ev}، depth عمق التعليل والفكرة، fusha سلامة الفصحى، flow التنظيم وحسن العرض.
+كلامه:
+"""
+${text.slice(0,5000)}
+"""
+${jsonNote()}
+الشكل: {"scores":{"answer":0,"evidence":0,"depth":0,"fusha":0,"flow":0},"strengths":["..."],"improve":["..."],"rewrite":"جملة قالها أعدتَ صياغتها بفصحى أفضل","followup":"سؤال واحد تطرحه عليه اللجنة لتختبر فهمه"}`;
+    await runJudge($('#stGo'),out,prompt,[{k:'answer',label:'الإجابة عن الأسئلة'},{k:'evidence',label:ev},{k:'depth',label:'عمق التعليل والفكرة'},{k:'fusha',label:'سلامة الفصحى'},{k:'flow',label:'التنظيم وحسن العرض'}],'تحكيم المسرح');
+    $('#stHint').textContent='انتهت المناقشة.';again();
+  }
+}
+
+/* ===== النحو ===== */
+const LESSONS=[
+ ['المرفوعات','الفاعل ونائب الفاعل والمبتدأ والخبر واسم كان وخبر إنّ مرفوعة. علامتها الأصلية الضمة. مثال: «كتبَ الطالبُ الدرسَ» فـ«الطالبُ» فاعل مرفوع.'],
+ ['المنصوبات','المفعول به وخبر كان واسم إنّ والحال والتمييز منصوبة. علامتها الأصلية الفتحة، ويُنصب جمع المؤنث السالم بالكسرة. مثال: «قرأتُ الكتابَ».'],
+ ['المجرورات','يُجرّ الاسم بعد حرف الجر أو بالإضافة، وعلامته الأصلية الكسرة. مثال: «ذهبتُ إلى المكتبةِ».'],
+ ['الأسماء الخمسة','أبو، أخو، حمو، فو، ذو (بمعنى صاحب). ترفع بالواو، وتنصب بالألف، وتجرّ بالياء، بشرط أن تُضاف لغير ياء المتكلم. مثال: «جاء أبوك، رأيتُ أباك، سلّمتُ على أبيك».'],
+ ['المثنى وجمع المذكر السالم','المثنى يرفع بالألف ويُنصب ويُجرّ بالياء: «جاء المعلمان، رأيتُ المعلمين». وجمع المذكر السالم يرفع بالواو ويُنصب ويُجرّ بالياء: «جاء المعلمون، رأيتُ المعلمين».'],
+ ['كان وإنّ وأخواتهما','«كان» وأخواتها ترفع المبتدأ اسمًا لها وتنصب الخبر. «إنّ» وأخواتها تنصب المبتدأ اسمًا لها وترفع الخبر. مثال: «كان الجوُّ جميلًا» و«إنّ العلمَ نورٌ».'],
+ ['قاعدة الهمزة','نكتب الهمزة المتوسطة على حرف يناسب أقوى الحركتين حولها بترتيب: الكسرة ثم الضمة ثم الفتحة ثم السكون. فالكسرة تعطي نبرة (سُئل)، والضمة واوًا (مسؤول)، والفتحة ألفًا (قرأ).'],
+ ['الضاد والظاء','بالظاء: ظلّ، ظهر، ظفر، نظر، عظيم، حفظ. بالضاد: ضوء، ضيف، ضحك، ضرب، مرض، أرض. وسُمّيت العربية لغة الضاد لأن هذا الحرف اشتهرت به.']
+];
+$('#gLessons').innerHTML=LESSONS.map((l,i)=>`<details class="card"${i===0?' open':''}><summary>${n(i+1)}. ${l[0]}</summary><p>${l[1]}</p></details>`).join('');
+$('#gTrain').onclick=()=>mixed(['النحو والصرف'],'تدريب النحو والصرف');
+
+/* ===== الشعر ===== */
+const POEMS=[
+ {id:'mut1',t:'على قدر أهل العزم',p:'المتنبي',era:'العصر العباسي',b:'الطويل',lv:[1,3],lines:['على قدرِ أهلِ العزمِ تأتي العزائمُ|وتأتي على قدرِ الكرامِ المكارمُ','وتعظُمُ في عينِ الصغيرِ صغارُها|وتصغُرُ في عينِ العظيمِ العظائمُ'],mean:'عظمة الأعمال على قدر عزائم أصحابها، فما يراه الصغير كبيرًا يراه العظيم صغيرًا.',gl:[['العزائم','ما عزمت عليه النفس من الأمور الكبيرة'],['الكرام','الأجواد أصحاب الأخلاق العالية'],['المكارم','الأفعال الكريمة']],rh:[['جناس اشتقاقي','بين «العزم» و«العزائم»، يقوّي الإيقاع ويؤكد المعنى.'],['طباق','بين «تعظم» و«تصغر»، وبين «الصغير» و«العظيم».']]},
+ {id:'mut2',t:'الخيل والليل والبيداء',p:'المتنبي',era:'العصر العباسي',b:'البسيط',lv:[2,3],lines:['الخيلُ والليلُ والبيداءُ تعرفُني|والسيفُ والرمحُ والقرطاسُ والقلمُ','صحبتُ في الفلواتِ الوحشَ منفردًا|حتى تعجّبَ مني القُورُ والأكمُ'],mean:'فخر بالشجاعة والفروسية والأدب، حتى إن الصحراء تعرفه وتتعجب من صحبته للوحوش.',gl:[['البيداء','الصحراء'],['القرطاس','الورق'],['الفلوات','الصحارى'],['القور والأكم','الجبال الصغيرة والتلال']],rh:[['استعارة مكنية','«الخيل والليل والبيداء تعرفني» و«تعجّب مني القور والأكم»: شبّه غير العاقل بإنسان يعرف ويتعجب.'],['تعداد','تعداد الخيل والسيف والرمح ثم القلم يرسم صورة الفارس الأديب.']]},
+ {id:'mut3',t:'ما كل ما يتمنى المرء',p:'المتنبي',era:'العصر العباسي',b:'البسيط',lv:[1,3],lines:['ما كلُّ ما يتمنّى المرءُ يدركُهُ|تجري الرياحُ بما لا تشتهي السفنُ'],mean:'لا ينال الإنسان كل ما يتمنى، فالأقدار تجري كثيرًا بغير ما يريد.',gl:[['يدركه','ينالُه'],['تشتهي','تتمنى']],rh:[['تشبيه تمثيلي ضمني','حال الإنسان مع أمانيه كحال السفن مع الرياح التي لا تطيعها.'],['استعارة مكنية','«السفن تشتهي»: شبّه السفن بإنسان له رغبات.']]},
+ {id:'sh1',t:'وإنما الأمم الأخلاق',p:'أحمد شوقي',era:'العصر الحديث',b:'البسيط',lv:[1,3],lines:['وإنما الأممُ الأخلاقُ ما بقيَتْ|فإنْ همُ ذهبَتْ أخلاقُهمْ ذهبوا'],mean:'الأمم تبقى ببقاء أخلاقها، فإذا زالت الأخلاق زالت الأمة.',gl:[['الأمم','الشعوب'],['ما بقيت','مدة بقائها']],rh:[['أسلوب قصر','«إنما» تحصر بقاء الأمم في أخلاقها.'],['طباق','بين «بقيت» و«ذهبت».']]},
+ {id:'sh2',t:'قم للمعلم',p:'أحمد شوقي',era:'العصر الحديث',b:'الكامل',lv:[0,2],lines:['قمْ للمعلمِ وفِّهِ التبجيلا|كادَ المعلمُ أنْ يكونَ رسولا','أعلمتَ أشرفَ أو أجلَّ من الذي|يبني وينشئُ أنفسًا وعقولا'],mean:'يدعو إلى تعظيم المعلم لأنه يبني الأنفس والعقول حتى كاد يكون رسولًا.',gl:[['وفِّه','أعطه حقه كاملًا'],['التبجيل','التعظيم'],['ينشئ','يُنمّي ويُربّي']],rh:[['أسلوب أمر','«قم» أمر غرضه التعظيم والتوقير.'],['استفهام إنكاري','«أعلمتَ أشرف أو أجلَّ…؟» ينفي أن يوجد من هو أشرف من المعلم.'],['استعارة مكنية','«يبني أنفسًا وعقولًا»: شبّه النفوس والعقول بالبنيان.']]},
+ {id:'sh3',t:'وما نيل المطالب بالتمني',p:'أحمد شوقي',era:'العصر الحديث',b:'الوافر',lv:[1,3],lines:['وما نيلُ المطالبِ بالتمنّي|ولكنْ تؤخذُ الدنيا غِلابا','وما استعصى على قومٍ منالٌ|إذا الإقدامُ كانَ لهمُ رِكابا'],mean:'لا تُنال المطالب بالأماني بل بالمغالبة والجد، والإقدام يذلّل كل صعب.',gl:[['غِلابًا','مغالبة وكفاحًا'],['استعصى','صَعُب'],['المنال','الوصول'],['الركاب','ما يُركب من الإبل']],rh:[['نفي واستدراك','«ما نيل… ولكن…» ينفي طريق التمني ويثبت طريق الجد.'],['تشبيه بليغ','«الإقدامُ ركابًا»: شبّه الإقدام بالمطية التي توصل صاحبها.']]},
+ {id:'sh4',t:'وطني لو شغلت بالخلد',p:'أحمد شوقي',era:'العصر الحديث',b:'الخفيف',lv:[0,3],lines:['وطني لو شُغلتُ بالخلدِ عنهُ|نازعتني إليهِ في الخلدِ نفسي'],mean:'حب الوطن لا يُنسى حتى لو كان صاحبه في الجنة.',gl:[['الخلد','الجنة'],['نازعتني','جذبتني وغالبتني']],rh:[['مبالغة','تصوير حب الوطن بأنه يغلب نعيم الجنة.'],['استعارة مكنية','«نازعتني نفسي»: تشخيص النفس كأنها تجذبه نحو وطنه.'],['أسلوب شرط','«لو شُغلتُ… نازعتني…».']]},
+ {id:'shabi',t:'إذا الشعب يومًا أراد الحياة',p:'أبو القاسم الشابي',era:'العصر الحديث',b:'المتقارب',lv:[1,3],lines:['إذا الشعبُ يومًا أرادَ الحياةَ|فلا بدَّ أن يستجيبَ القدرْ','ولا بدَّ لليلِ أن ينجلي|ولا بدَّ للقيدِ أن ينكسرْ'],mean:'إرادة الشعوب تصنع الحرية، ولا بد أن ينتهي الظلم وتنكسر القيود.',gl:[['ينجلي','ينكشف ويزول'],['القدر','ما يقدّره الله، وهنا يستجيب لإرادة الشعب']],rh:[['أسلوب شرط','«إذا الشعب أراد…» وجوابه «فلا بد أن يستجيب القدر».'],['تكرار','تكرار «لا بد» يؤكد حتمية النصر.'],['رمز','«الليل» رمز الظلم، و«القيد» رمز الاستعباد.']]},
+ {id:'haf1',t:'اللغة العربية تتحدث عن نفسها',p:'حافظ إبراهيم',era:'العصر الحديث',b:'الطويل',lv:[2,3],lines:['رموني بعقمٍ في الشبابِ وليتني|عقمتُ فلم أجزعْ لقولِ عُداتي','وسعتُ كتابَ اللهِ لفظًا وغايةً|وما ضقتُ عن آيٍ به وعظاتِ','فكيفَ أضيقُ اليومَ عن وصفِ آلةٍ|وتنسيقِ أسماءٍ لمخترعاتِ','أنا البحرُ في أحشائهِ الدرُّ كامنٌ|فهلْ ساءلوا الغواصَ عن صدفاتي'],mean:'تتكلم اللغة العربية بلسانها وتدافع عن نفسها: وسعت كتاب الله، فكيف تضيق عن مخترعات العصر؟',gl:[['عُقم','عدم القدرة على الإنجاب، ويقصد عجزها عن مواكبة العصر'],['عُداتي','أعدائي'],['وسعت','استوعبت'],['الغواص','من ينزل البحر ليستخرج الدرّ'],['صدفاتي','أصدافي']],rh:[['تشخيص','جعل اللغة إنسانة تتكلم: «رموني… وسعتُ… أنا البحر».'],['تشبيه بليغ','«أنا البحر»: شبّه اللغة بالبحر في سعته وكنوزه.'],['استعارة','«الدرّ كامن في أحشائه»: المعاني والألفاظ كاللؤلؤ المخبوء.'],['استفهام','«فهل ساءلوا الغواص؟» للتحدي واللوم.']]},
+ {id:'haf2',t:'الأم مدرسة',p:'حافظ إبراهيم',era:'العصر الحديث',b:'الكامل',lv:[0,2],lines:['الأمُّ مدرسةٌ إذا أعددتَها|أعددتَ شعبًا طيبَ الأعراقِ','الأمُّ روضٌ إنْ تعهّدَهُ الحَيا|بالرِّيِّ أورقَ أيَّما إيراقِ'],mean:'إذا أحسنّا إعداد الأم نشأ شعبٌ طيب الأخلاق.',gl:[['أعددتها','هيّأتها وأحسنت تربيتها'],['الأعراق','الأصول'],['تعهّده','رعاه'],['الحيا','المطر'],['أورق','أخرج الورق وأثمر']],rh:[['تشبيه بليغ','«الأمُّ مدرسةٌ» و«الأمُّ روضٌ»: بلا أداة ولا وجه شبه.'],['أسلوب شرط','«إذا أعددتَها أعددتَ شعبًا».']]},
+ {id:'abm',t:'أيها الشاكي وما بك داء',p:'إيليا أبو ماضي',era:'العصر الحديث',b:'الخفيف',lv:[0,2],lines:['أيُّها الشاكي وما بكَ داءٌ|كُنْ جميلًا ترَ الوجودَ جميلا'],mean:'السعادة نظرة داخلية؛ فمن كان جميل النفس رأى الدنيا جميلة.',gl:[['الشاكي','الذي يكثر الشكوى'],['الوجود','الحياة والكون']],rh:[['نداء','«أيها الشاكي» ينبّه المخاطَب.'],['أسلوب أمر','«كن جميلًا» للنصح والإرشاد.'],['تكرار','تكرار الجمال يؤكد الفكرة.']]},
+ {id:'imru',t:'قفا نبك',p:'امرؤ القيس',era:'العصر الجاهلي',b:'الطويل',lv:[2,3],lines:['قِفا نَبكِ مِن ذِكرى حَبيبٍ وَمَنزِلِ|بِسِقطِ اللِّوى بَينَ الدَّخولِ فَحَومَلِ','فَتوضِحَ فَالمِقراةِ لَم يَعفُ رَسمُها|لِما نَسَجَتها مِن جَنوبٍ وَشَمأَلِ','تَرى بَعَرَ الآرامِ في عَرَصاتِها|وَقيعانِها كَأَنَّهُ حَبُّ فُلفُلِ','كَأَنّي غَداةَ البَينِ يَومَ تَحَمَّلوا|لَدى سَمُراتِ الحَيِّ ناقِفُ حَنظَلِ','وُقوفًا بِها صَحبي عَلَيَّ مَطِيَّهُم|يَقولونَ لا تَهلِك أَسًى وَتَجَمَّلِ','وَإِنَّ شِفائي عَبرَةٌ مُهراقَةٌ|فَهَل عِندَ رَسمٍ دارِسٍ مِن مُعَوَّلِ'],mean:'يقف الشاعر وصحبه على أطلال الحبيبة فيبكي ويتذكر.',gl:[['سقط اللوى','منقطع الرمل'],['الدخول وحومل','موضعان'],['الرسم','أثر الديار'],['ناقف حنظل','من يشقّ الحنظل فتدمع عيناه']],rh:[['أسلوب أمر','«قفا» أمر لاثنين من الصحبة، وهو افتتاح مشهور.'],['تشبيه','«بعر الآرام… كأنه حب فلفل» وصف للأطلال الخالية.'],['تشبيه تمثيلي','«كأني… ناقف حنظل»: دموعه كدموع من يشق الحنظل.']]},
+ {id:'ant',t:'ولقد ذكرتك والرماح نواهل',p:'عنترة بن شداد',era:'العصر الجاهلي',b:'الكامل',lv:[2,3],lines:['ولقد ذكرتُكِ والرماحُ نواهلٌ|منّي وبيضُ الهندِ تقطرُ من دمي','فوددتُ تقبيلَ السيوفِ لأنّها|لمعتْ كبارقِ ثغرِكِ المتبسّمِ'],mean:'يتذكر محبوبته في المعركة حتى إن بريق السيوف يذكّره بابتسامتها.',gl:[['نواهل','عطشى ارتوت من الدم'],['بيض الهند','السيوف الهندية'],['بارق','لامع']],rh:[['تشبيه','لمعان السيوف كبريق ثغرها المتبسم.'],['مفارقة','الجمع بين صورة الحرب وصورة الحب.']]},
+ {id:'tar',t:'ستبدي لك الأيام',p:'طرفة بن العبد',era:'العصر الجاهلي',b:'الطويل',lv:[1,3],lines:['ستُبدي لكَ الأيامُ ما كنتَ جاهلًا|ويأتيكَ بالأخبارِ مَن لم تزوِّدِ'],mean:'الأيام تكشف لك ما كنت تجهله، وتأتيك الأخبار ممن لم تكلفه.',gl:[['تبدي','تُظهر'],['تزوّد','تعطه زادًا، أي لم ترسله']],rh:[['استعارة مكنية','«الأيام تبدي»: شبّه الأيام بإنسان يكشف الأسرار.'],['شعر حكمة','يلخّص تجربة الحياة في بيت واحد.']]},
+ {id:'zuh',t:'ومهما تكن عند امرئ من خليقة',p:'زهير بن أبي سلمى',era:'العصر الجاهلي',b:'الطويل',lv:[2,3],lines:['ومهما تكنْ عندَ امرئٍ من خليقةٍ|وإنْ خالَها تخفى على الناسِ تُعلَمِ'],mean:'مهما أخفى الإنسان من خُلق فسيظهر للناس.',gl:[['خليقة','طبع وخُلق'],['خالها','ظنّها']],rh:[['أسلوب شرط','«مهما تكن… تُعلم».'],['طباق','بين «تخفى» و«تُعلم».']]},
+ {id:'lab',t:'ألا كل شيء ما خلا الله باطل',p:'لبيد بن ربيعة',era:'العصر الجاهلي والمخضرمون',b:'الطويل',lv:[2,3],lines:['ألا كلُّ شيءٍ ما خلا اللهَ باطلُ|وكلُّ نعيمٍ لا محالةَ زائلُ'],mean:'كل شيء زائل سوى الله، وكل نعيم زائل لا محالة.',gl:[['خلا','عدا'],['لا محالة','لا بد'],['باطل','زائل لا بقاء له']],rh:[['أسلوب استثناء','«ما خلا الله» يستثني الله من الزوال.'],['حكمة','يلخّص فلسفة الفناء في كلمات قليلة.']]},
+ {id:'khan',t:'يذكرني طلوع الشمس صخرًا',p:'الخنساء',era:'العصر الجاهلي والمخضرمون',b:'الوافر',lv:[2,3],lines:['يذكّرُني طلوعُ الشمسِ صخرًا|وأذكرُهُ لكلِّ غروبِ شمسِ'],mean:'تتذكر أخاها صخرًا عند كل شروق وكل غروب.',gl:[['صخر','أخو الخنساء']],rh:[['طباق','بين «طلوع» و«غروب».'],['جناس اشتقاقي','بين «يذكّرني» و«أذكره».']]},
+ {id:'abf',t:'أراك عصي الدمع',p:'أبو فراس الحمداني',era:'العصر العباسي',b:'الطويل',lv:[2,3],lines:['أراكَ عصيَّ الدمعِ شيمتُكَ الصبرُ|أما للهوى نهيٌ عليكَ ولا أمرُ'],mean:'خطاب فيه دهشة من صبر الشاعر مع ما في قلبه من الحب.',gl:[['عصيّ الدمع','يمنع دمعه ولا يستجيب له'],['شيمتك','خُلقك وعادتك'],['الهوى','الحب']],rh:[['استفهام للتعجب','«أما للهوى نهيٌ عليك ولا أمرُ؟»'],['طباق','بين «نهي» و«أمر».'],['استعارة مكنية','الهوى له نهيٌ وأمر كأنه أمير.']]},
+ {id:'abt',t:'السيف أصدق إنباء',p:'أبو تمام',era:'العصر العباسي',b:'البسيط',lv:[2,3],lines:['السيفُ أصدقُ إنباءً من الكتبِ|في حدِّهِ الحدُّ بينَ الجِدِّ واللعبِ'],mean:'السيف أصدق من الكتب في حسم الأمور؛ ففي حدّه الفاصل بين الجد واللعب.',gl:[['إنباء','إخبار'],['حدّه','شفرته']],rh:[['جناس تام','بين «حدّه» (شفرته) و«الحدّ» (الفاصل).'],['طباق','بين «الجد» و«اللعب».'],['جناس ناقص','بين «الجدّ» و«الحدّ».']]},
+ {id:'shaf',t:'دع الأيام تفعل ما تشاء',p:'الإمام الشافعي',era:'العصر العباسي',b:'الوافر',lv:[1,3],lines:['دعِ الأيامَ تفعلُ ما تشاءُ|وطِبْ نفسًا إذا حكمَ القضاءُ','ولا تجزعْ لحادثةِ الليالي|فما لحوادثِ الدنيا بقاءُ'],mean:'دع الأيام تجري كما تشاء واطمئن، فلا تجزع لحوادث الدنيا فهي لا تدوم.',gl:[['طب نفسًا','اطمئن'],['القضاء','ما قدّره الله'],['لا تجزع','لا تحزن حزنًا شديدًا']],rh:[['أمر ونهي','«دعِ… طِبْ… لا تجزعْ» توجيه ونصح.'],['استعارة مكنية','«الأيام تفعل ما تشاء»: تشخيص الأيام.']]},
+ {id:'maa',t:'غير مجد في ملتي واعتقادي',p:'أبو العلاء المعري',era:'العصر العباسي',b:'الخفيف',lv:[3,3],lines:['غيرُ مجدٍ في ملّتي واعتقادي|نوحُ باكٍ ولا ترنّمُ شادِ'],mean:'يرى أن البكاء والغناء لا فائدة منهما.',gl:[['مجدٍ','نافع'],['ملتي','مذهبي'],['شاد','مغنٍّ']],rh:[['مقابلة','بين «نوح باكٍ» و«ترنم شادٍ».'],['أسلوب نفي','«غير مجدٍ» ينفي الفائدة عن الحالتين.']]}
+];
+let cur=null,pLv=-1,pQ='';
+function parseLines(c){let i=0;return c.lines.map(l=>l.split('|').map(hm=>hm.trim().split(/\s+/).filter(Boolean).map(w=>{const nn=norm(w);return{w,n:nn,i:nn?i++:-1}})))}
+const vrHTML=(P,fn)=>P.map(v=>`<div class="vr">${v.map(hm=>`<span class="hm">${hm.map(fn).join(' ')}</span>`).join('')}</div>`).join('');
+function renderPoemGrid(){
+  $('#pLvl').innerHTML=['الكل',...LV].map((x,i)=>`<button class="tab" type="button" aria-pressed="${i-1===pLv}" data-l="${i-1}">${x}</button>`).join('');
+  $$('#pLvl .tab').forEach(b=>b.onclick=()=>{pLv=+b.dataset.l;renderPoemGrid()});
+  const list=POEMS.filter(x=>(pLv<0||(x.lv[0]<=pLv&&pLv<=x.lv[1]))&&(!pQ||(x.t+' '+x.p).includes(pQ)));
+  $('#pGrid').innerHTML=list.map(x=>`<button class="game" type="button" data-p="${x.id}" style="${cur&&cur.id===x.id?'border-color:var(--accent);border-width:2px':''}"><span class="row"><span class="tag">${esc(x.p)}</span><span class="tag g">${esc(x.b)}</span></span><h3>${esc(x.t)}</h3><span class="small muted">${esc(x.era)}</span></button>`).join('')||'<p class="muted">لا توجد قصائد مطابقة. يمكنك لصق قصيدتك في الأسفل.</p>';
+  $$('#pGrid [data-p]').forEach(b=>b.onclick=()=>{selectPoem(POEMS.find(x=>x.id===b.dataset.p));$('#pCur').scrollIntoView({block:'nearest'})});
+}
+function selectPoem(c,keep){
+  cur=c;stopSpeak();memLv=0;memShown=new Set();memOrder=null;
+  if(!keep){$('#rcText').value='';$('#rcOut').innerHTML='';$('#rcNote').textContent=''}
+  renderCur();renderPoemGrid();
+}
+function renderCur(){
+  const c=cur;$('#pT').textContent=c.t;$('#pB').textContent=c.b?('من بحر '+c.b):'';$('#pB').hidden=!c.b;
+  $('#pInfo').textContent=[c.p,c.era].filter(Boolean).join(' — ');
+  $('#pLines').innerHTML=vrHTML(parseLines(c),t=>esc(t.w));
+  $('#pNotesBody').innerHTML=c.mean?`<p><b>المعنى:</b> ${esc(c.mean)}</p><h4>المفردات</h4><ul>${c.gl.map(g=>`<li><b>${esc(g[0])}:</b> ${esc(g[1])}</li>`).join('')}</ul><h4>البلاغة</h4><ul>${c.rh.map(g=>`<li><b>${esc(g[0])}:</b> ${esc(g[1])}</li>`).join('')}</ul>`:'<p class="muted">لا شرح لهذا النص لأنك أضفته بنفسك. يمكنك أن تحلّله في تدريب «أحلّل».</p>';
+  renderMem();
+  stopSpeak();addExplainHear();
+}
+/* السماع بالفصحى */
+let spkTok=0;
+const hasTTS=()=>{try{return 'speechSynthesis' in window&&typeof SpeechSynthesisUtterance!=='undefined'}catch(e){return false}};
+function arVoices(){try{return speechSynthesis.getVoices().filter(v=>/^ar/i.test(v.lang))}catch(e){return[]}}
+function bestVoice(){
+  const sc=v=>{const l=v.lang.toLowerCase().replace('_','-'),nm=v.name.toLowerCase();let x=0;
+    if(l==='ar-sa')x+=6;else if(l==='ar'||l==='ar-ae'||l==='ar-qa'||l==='ar-kw')x+=3;else if(l==='ar-eg')x-=2;
+    if(/google|majed|maged|tarik|laila|hamed|naayf|zariyah|microsoft|neural|natural/.test(nm))x+=3;
+    if(/compact/.test(nm))x-=1;if(v.localService===false)x+=1;return x};
+  let pick='';try{pick=localStorage.getItem('fd-voice')||''}catch(e){}
+  const vs=arVoices();const chosen=pick&&vs.find(v=>v.name===pick);
+  if(chosen)return chosen;
+  return vs.sort((a,b)=>sc(b)-sc(a))[0]||null;
+}
+function fillVoices(){
+  const sel=$('#pVoice');if(!sel)return;const vs=arVoices();let pick='';try{pick=localStorage.getItem('fd-voice')||''}catch(e){}
+  sel.innerHTML='<option value="">تلقائي: أفصح صوت عربي</option>'+vs.map(v=>`<option value="${esc(v.name)}">${esc(v.name)} (${esc(v.lang)})</option>`).join('');
+  sel.value=vs.some(v=>v.name===pick)?pick:'';
+}
+$('#pVoice').onchange=e=>{try{localStorage.setItem('fd-voice',e.target.value)}catch(x){}stopSpeak();$('#pNote').textContent=e.target.value?'تم اختيار الصوت. اضغط «استمع».':''};
+try{speechSynthesis.addEventListener('voiceschanged',fillVoices)}catch(e){}
+setTimeout(fillVoices,300);
+function voicesReady(){return new Promise(res=>{if(arVoices().length)return res();let d=false;const f=()=>{if(d)return;d=true;res()};try{speechSynthesis.addEventListener('voiceschanged',f,{once:true})}catch(e){}setTimeout(f,1200)})}
+/* تنظيف النص ليُنطق فصيحًا: بلا رموز، وبوقفات عند علامات الترقيم */
+function cleanAr(t){return String(t).replace(/[ـ«»"()\[\]{}…*_#\/\\|]/g,' ').replace(/[-—–]+/g,'،').replace(/\s+/g,' ').trim()}
+function sentences(t){return cleanAr(t).split(/(?<=[.،؛:!؟?])\s+/).map(x=>x.replace(/[.،؛:!؟?]+$/,'').trim()).filter(Boolean)}
+function stopSpeak(){spkTok++;try{if(hasTTS())speechSynthesis.cancel()}catch(e){}$$('.hearBtn').forEach(b=>{b.textContent=b.dataset.l;b.dataset.on=''})}
+/* chunks: [{t,rate,pause}] */
+async function speakAr(chunks,btn,note){
+  if(btn.dataset.on){stopSpeak();return}
+  stopSpeak();
+  if(!hasTTS()){note.textContent='جهازك لا يدعم القراءة بالصوت.';return}
+  note.textContent='جارٍ تجهيز الصوت…';
+  await voicesReady();
+  const v=bestVoice();
+  const tok=++spkTok;btn.dataset.on='1';btn.textContent='أوقف الاستماع';fillVoices();
+  note.textContent=v?'الصوت: '+v.name:'لا يظهر في جهازك صوت عربي مسمّى، فجرّبتُ الصوت العربي الافتراضي. لأفضل نطق ثبّت «العربية - السعودية» من إعدادات الصوت.';
+  const finish=()=>{if(tok!==spkTok)return;btn.textContent=btn.dataset.l;btn.dataset.on=''};
+  let i=0;
+  const next=()=>{
+    if(tok!==spkTok)return;
+    if(i>=chunks.length){finish();return}
+    const c=chunks[i++];
+    try{
+      const u=new SpeechSynthesisUtterance(c.t);if(v){u.voice=v;u.lang=v.lang}else u.lang='ar-SA';u.rate=c.rate||.8;u.pitch=1;u.volume=1;
+      let moved=false;const go=()=>{if(moved)return;moved=true;setTimeout(next,c.pause==null?350:c.pause)};
+      u.onend=go;u.onerror=go;speechSynthesis.speak(u);
+    }catch(e){note.textContent='تعذّر تشغيل الصوت على هذا الجهاز.';finish()}
+  };
+  next();
+}
+function hearBtn(label){const b=document.createElement('button');b.type='button';b.className='btn ghost sm hearBtn';b.dataset.l=label;b.textContent=label;return b}
+$('#pHear').classList.add('hearBtn');$('#pHear').dataset.l='استمع';
+$('#pHear').onclick=()=>{
+  if(!cur)return;
+  const ch=[];
+  cur.lines.forEach(l=>{const hs=l.split('|').map(x=>cleanAr(x)).filter(Boolean);hs.forEach((h,j)=>ch.push({t:h,rate:.72,pause:j<hs.length-1?650:1300}))});
+  speakAr(ch,$('#pHear'),$('#pNote'));
+};
+/* قراءة الشرح */
+function addExplainHear(){
+  const c=cur;if(!c||!c.mean)return;
+  const box=$('#pNotesBody'),b=hearBtn('استمع للشرح'),note=document.createElement('span');note.className='muted small';note.setAttribute('role','status');
+  const row=document.createElement('div');row.className='row';row.append(b,note);box.prepend(row);
+  b.onclick=()=>{
+    const ch=[];
+    const add=(t,r,p)=>sentences(t).forEach((x,i,a)=>ch.push({t:x,rate:r||.82,pause:i===a.length-1?(p==null?900:p):450}));
+    add('المعنى. '+c.mean);
+    if(c.gl.length){add('المفردات.',.82,500);c.gl.forEach(g=>add(g[0]+'، '+g[1],.8,700))}
+    if(c.rh.length){add('البلاغة.',.82,500);c.rh.forEach(g=>add(g[0]+'، '+g[1],.82,800))}
+    speakAr(ch,b,note);
+  };
+}
+/* قراءة التحليل والتقييم في غرفة الشعر */
+(function(){
+  const out=$('#rcOut');if(!out||typeof MutationObserver==='undefined')return;
+  new MutationObserver(()=>{
+    const ev=out.querySelector('.evalbox');if(!ev||ev.querySelector('.hearBtn'))return;
+    const b=hearBtn('استمع إلى التحليل'),note=document.createElement('span');note.className='muted small';note.setAttribute('role','status');
+    const row=document.createElement('div');row.className='row';row.append(b,note);
+    const dis=ev.querySelector('p.muted.small');dis?ev.insertBefore(row,dis):ev.append(row);
+    b.onclick=()=>{
+      const parts=[];
+      const h=ev.querySelector('h3');if(h)parts.push(h.textContent);
+      ev.querySelectorAll(':scope > p:not(.muted)').forEach(p=>parts.push(p.textContent));
+      ev.querySelectorAll('h4').forEach(h4=>{parts.push(h4.textContent+'.');const u=h4.nextElementSibling;if(u&&u.tagName==='UL')u.querySelectorAll('li').forEach(li=>parts.push(li.textContent));else if(u)parts.push(u.textContent)});
+      const ch=[];parts.forEach(t=>sentences(t).forEach((x,i,a)=>ch.push({t:x,rate:.82,pause:i===a.length-1?800:450})));
+      speakAr(ch,b,note);
+    };
+  }).observe(out,{childList:true});
+})();
+/* الحفظ */
+let memLv=0,memShown=new Set(),memOrder=null;
+function renderMem(){
+  if(!cur)return;
+  const P=parseLines(cur),N=P.flat(2).filter(t=>t.i>=0).length;
+  if(!memOrder||memOrder.length!==N){let s=N*7919+13;const a=[...Array(N).keys()];for(let i=N-1;i>0;i--){s=(s*1103515245+12345)&0x7fffffff;const j=s%(i+1);[a[i],a[j]]=[a[j],a[i]]}memOrder=a}
+  const hide=new Set(memOrder.slice(0,Math.round(N*memLv/4)));memShown.forEach(i=>hide.delete(i));
+  $('#memT').innerHTML=vrHTML(P,t=>t.i>=0&&hide.has(t.i)?`<button class="wd" type="button" data-i="${t.i}" aria-label="كلمة مخفية، اضغط لإظهارها">${'＿'.repeat(Math.min(5,Math.max(2,Math.ceil(t.w.replace(/[\u064B-\u065F\u0670]/g,'').length/2))))}</button>`:esc(t.w));
+  $$('#memT .wd').forEach(b=>b.onclick=()=>{memShown.add(+b.dataset.i);renderMem()});
+  $('#memLvT').textContent=memLv===0?'كل الكلمات ظاهرة':'مخفي نحو '+n(memLv*25)+'٪ من الكلمات';
+}
+$('#memMore').onclick=()=>{memLv=Math.min(4,memLv+1);memShown=new Set();renderMem()};
+$('#memLess').onclick=()=>{memLv=Math.max(0,memLv-1);memShown=new Set();renderMem()};
+$('#memAll').onclick=()=>{memLv=0;memShown=new Set();renderMem()};
+/* بحثي وقصيدتي */
+$('#pSearch').oninput=e=>{pQ=e.target.value.trim();renderPoemGrid()};
+$('#pOwnGo').onclick=()=>{
+  const x=$('#pOwnX').value.trim(),m=$('#pOwnMsg');
+  if(x.length<10){m.textContent='ألصق بيتًا واحدًا على الأقل.';return}
+  const lines=x.split(/\n+/).map(s=>s.trim()).filter(Boolean).map(s=>s.replace(/\s*\*{3}\s*/g,'|'));
+  m.textContent='تمّ. اختر ما تريد من التدريب بالأسفل.';
+  selectPoem({id:'custom',custom:true,t:$('#pOwnT').value.trim()||'قصيدتي',p:$('#pOwnP').value.trim(),era:'',b:'',lines});
+};
+const BAHR=[['الطويل','فعولن مفاعيلن فعولن مفاعلن','على قدرِ أهلِ العزمِ تأتي العزائمُ'],['البسيط','مستفعلن فاعلن مستفعلن فعلن','الخيلُ والليلُ والبيداءُ تعرفُني'],['الكامل','متفاعلن متفاعلن متفاعلن','قمْ للمعلمِ وفِّهِ التبجيلا'],['الوافر','مفاعلتن مفاعلتن فعولن','وما نيلُ المطالبِ بالتمنّي'],['الرجز','مستفعلن مستفعلن مستفعلن','—'],['الرمل','فاعلاتن فاعلاتن فاعلاتن','—'],['المتقارب','فعولن فعولن فعولن فعولن','إذا الشعبُ يومًا أرادَ الحياةَ'],['الخفيف','فاعلاتن مستفعلن فاعلاتن','وطني لو شُغلتُ بالخلدِ عنهُ']];
+$('#bTable').innerHTML=BAHR.map(b=>`<tr><td><b>${b[0]}</b></td><td>${b[1]}</td><td style="font-family:var(--f-v);font-size:1.1rem">${b[2]}</td></tr>`).join('');
+$('#pTrain').onclick=()=>mixed(['الشعر'],'تدريب الشعر');
+$('#bTrain').onclick=()=>mixed(['البلاغة'],'تدريب البلاغة');
+function initPoetry(){renderPoemGrid();selectPoem(POEMS[Math.floor(Math.random()*POEMS.length)]);rcSet('rec')}
+
+/* ===== الأداء المنزلي ===== */
+$('#hwD').value=today();
+$('#hwForm').onsubmit=e=>{e.preventDefault();S.hw.unshift({t:$('#hwT').value.trim(),s:$('#hwS').value,d:$('#hwD').value,done:false});save();$('#hwT').value='';renderHW();refresh()};
+function renderHW(){
+  const done=S.hw.filter(h=>h.done).length,tot=S.hw.length;
+  $('#hwBar').style.width=(tot?done/tot*100:0)+'%';
+  $('#hwSum').textContent=tot?`أنجزتَ ${n(done)} من ${n(tot)} واجبًا.`:'لا توجد واجبات بعد، أضف أول واجب.';
+  $('#hwList').innerHTML=S.hw.map((h,i)=>`<div class="item ${h.done?'done':''}"><input type="checkbox" data-c="${i}" ${h.done?'checked':''} aria-label="أنجزت"><span class="t">${esc(h.t)} <span class="tag">${esc(h.s)}</span> <span class="muted small">${h.d||''}</span></span><button class="btn ghost sm" data-x="${i}">احذف</button></div>`).join('');
+  $$('#hwList [data-c]').forEach(c=>c.onchange=()=>{S.hw[+c.dataset.c].done=c.checked;save();renderHW();refresh()});
+  $$('#hwList [data-x]').forEach(b=>b.onclick=()=>{S.hw.splice(+b.dataset.x,1);save();renderHW();refresh()});
+}
+$('#lgG').value=S.goal;
+$('#lgForm').onsubmit=e=>{e.preventDefault();const g=+$('#lgG').value;if(g>0)S.goal=g;S.log.unshift({b:$('#lgB').value.trim(),p:+$('#lgP').value,d:today()});save();$('#lgP').value='';renderLog();refresh()};
+function renderLog(){
+  const p=pages();$('#lgBar').style.width=Math.min(100,p/S.goal*100)+'%';
+  $('#lgSum').textContent=`قرأتَ ${n(p)} من ${n(S.goal)} صفحة.`;
+  $('#lgList').innerHTML=S.log.slice(0,8).map((l,i)=>`<div class="item"><span class="t">${esc(l.b)} — ${n(l.p)} صفحة <span class="muted small">${l.d}</span></span><button class="btn ghost sm" data-l="${i}">احذف</button></div>`).join('');
+  $$('#lgList [data-l]').forEach(b=>b.onclick=()=>{S.log.splice(+b.dataset.l,1);save();renderLog();refresh()});
+}
+
+/* ===== المكتبة ===== */
+const BOOKS=[
+ [['قصص كامل كيلاني المبسطة','كامل كيلاني','قصص من التراث والعالم مكتوبة للأطفال بفصحى سهلة وممتعة.','أي قصة سمعتَها من قبل تتمنى أن تقرأها بالفصحى؟'],
+  ['كليلة ودمنة (طبعة للأطفال)','ابن المقفع','حكايات على ألسنة الحيوان تحمل حكمة جميلة في كل حكاية.','لماذا يتكلم الحيوان في الحكايات برأيك؟'],
+  ['حكايات جحا','تراث شعبي','نوادر قصيرة مضحكة فيها ذكاء ودرس خفيف.','ما أطرف نادرة تعرفها؟'],
+  ['مغامرات السندباد البحري','حكاية من ألف ليلة وليلة','رحلات بحرية مليئة بالمغامرة والعجائب.','لو ركبتَ سفينة السندباد فإلى أين تذهب؟'],
+  ['حكايات أحمد شوقي الشعرية للأطفال','أحمد شوقي','حكايات شعرية قصيرة عن الحيوان والطيور، سهلة الحفظ.','أي حيوان تحب أن يحكي لك قصة؟'],
+  ['قصص الحيوان من التراث العربي','تراث عربي','حكايات الأسد والثعلب والغراب بأسلوب مبسّط.','من الحيوان الأذكى في الحكاية؟']],
+ [['الأمير الصغير (ترجمة عربية)','أنطوان دو سانت إكزوبيري','رواية رمزية قصيرة عن الصداقة والخيال وما لا تراه العيون.','ما الشيء الذي لا يُرى بالعين لكنه مهم عندك؟'],
+  ['ألف ليلة وليلة (طبعة للناشئة)','تراث عربي','حكايات متداخلة تحكيها شهرزاد لتنجو.','لماذا كانت الحكاية سلاح شهرزاد؟'],
+  ['حيّ بن يقظان (نسخة مبسطة)','ابن طفيل','فتى ينشأ وحيدًا في جزيرة ويصل إلى الحقيقة بعقله.','كيف يتعلم إنسان بلا معلّم؟'],
+  ['رحلات جليفر (ترجمة)','جوناثان سويفت','مغامرات خيالية في بلاد الأقزام والعمالقة.','كيف ترى العالم لو كنتَ بحجم صغير جدًا؟'],
+  ['مغامرات روبنسون كروزو (ترجمة)','دانيال ديفو','رجل ينجو وحده في جزيرة ويصنع حياته بيديه.','ما أول ثلاثة أشياء تفعلها في جزيرة مهجورة؟'],
+  ['رحلة ابن بطوطة (طبعة مبسطة)','ابن بطوطة','أشهر رحلة عربية جابت آسيا وإفريقيا وأوروبا.','أي بلد تتمنى أن تزوره وتكتب عنه؟'],
+  ['المعلقات (مختارات مشروحة)','شعراء الجاهلية','أبيات مختارة من أشهر قصائد العرب مع شرح الكلمات.','أي بيت جذبك وأعجبك؟']],
+ [['الأيام','طه حسين','سيرة ذاتية بأسلوب سردي بديع عن الطفولة والعلم.','كيف تغلّب صاحب السيرة على الصعاب؟'],
+  ['النبي','جبران خليل جبران','نثر شعري عن الحب والعمل والحرية من أدب المهجر.','أي موضوع في الحياة تتمنى أن يحدّثك عنه حكيم؟'],
+  ['الأجنحة المتكسرة','جبران خليل جبران','رواية قصيرة عن الحب والمجتمع والقيود.','هل للتقاليد حدود؟ ناقش.'],
+  ['عودة الروح','توفيق الحكيم','رواية عن مصر وروحها قبل ثورة 1919.','ما الذي يوحّد الناس في مجتمع واحد؟'],
+  ['أغاني الحياة','أبو القاسم الشابي','ديوان شعري يفيض أملًا وحبًا للحياة.','ما الذي يمنحك الأمل حين تتعب؟'],
+  ['رجال في الشمس','غسان كنفاني','رواية قصيرة عن الغربة والبحث عن حياة أفضل.','ما قيمة الصوت حين لا يسمعه أحد؟'],
+  ['الشيخ والبحر (ترجمة)','إرنست همنغواي','قصة صياد عجوز يخوض معركة مع سمكة عملاقة.','متى يكون الإصرار انتصارًا وإن لم نربح؟']],
+ [['المقدمة','ابن خلدون','تأسيس علم العمران والتاريخ وتحليل قيام الدول وسقوطها.','هل ما زالت فكرة العصبية تفسّر شيئًا في زماننا؟'],
+  ['البيان والتبيين','الجاحظ','كتاب جامع في الخطابة والبلاغة والأدب والنقد.','ما العلاقة بين وضوح البيان وصدق الفكرة؟'],
+  ['رسالة الغفران','أبو العلاء المعري','رحلة خيالية ساخرة في الجنة والنار ومحاورة الشعراء.','كيف استخدم الأدب الخيال ليبدي نقدًا؟'],
+  ['الإمتاع والمؤانسة','أبو حيان التوحيدي','ليالٍ من الحوار الفلسفي والأدبي مع الوزير.','ما فائدة الحوار الطويل بين المثقفين؟'],
+  ['طوق الحمامة','ابن حزم','كتاب أندلسي رفيع في الحب وأحواله.','كيف عالج ابن حزم عاطفة إنسانية بمنهج علمي؟'],
+  ['في الشعر الجاهلي','طه حسين','كتاب نقدي أثار جدلًا كبيرًا حول منهج دراسة الأدب.','ما حدود الشك المنهجي في دراسة التراث؟'],
+  ['موسم الهجرة إلى الشمال','الطيب صالح','رواية عن اللقاء بين الشرق والغرب والهوية.','كيف تؤثر الغربة في الهوية؟'],
+  ['ثلاثية غرناطة','رضوى عاشور','رواية تاريخية عن سقوط الأندلس وأسرة تقاوم المحو.','كيف يحفظ الأدب ذاكرة الشعوب؟']]
+];
+const STORIES=[
+ {l:0,t:'الأرنب الصغير والنجمة',q:'ماذا فعل وثّاب ليصل إلى النجمة؟ وماذا تتعلم أنت من ذلك؟',text:[
+  'في غابةٍ خضراءَ جميلةٍ، عاشَ أرنبٌ صغيرٌ اسمُهُ «وثّابٌ». كانَ وثّابٌ يحبُّ اللعبَ والقفزَ، لكنّهُ كانَ يحبُّ شيئًا آخرَ أكثرَ: أن ينظرَ إلى السماءِ كلَّ مساءٍ.',
+  'وفي ليلةٍ هادئةٍ خرجَ من جُحرِهِ ورفعَ رأسَهُ، فرأى نجمةً لامعةً تبتسمُ له. قالَ: «يا نجمةُ، ما أجملَكِ! هل أستطيعُ أن ألمسَكِ؟»',
+  'ضحكتِ النجمةُ بصوتٍ ناعمٍ وقالتْ: «أنا بعيدةٌ جدًّا يا وثّابُ، ولا تصلُ إليَّ قفزاتُكَ. لكنَّ هناكَ طريقًا آخرَ للوصولِ إلى ما تحبُّ.» سألَها: «وما هو؟» قالتْ: «العلمُ والصبرُ.»',
+  'عادَ وثّابٌ إلى بيتِهِ حزينًا، ثم تذكّرَ كلامَ النجمةِ. ذهبَ إلى جدِّهِ الأرنبِ العجوزِ، فأعطاهُ كتابًا قديمًا عن النجومِ. فتحَ وثّابٌ الكتابَ وقرأَ صفحةً، ثم صفحةً أخرى، وكلَّ ليلةٍ كانَ يقرأُ ثم يشاهدُ السماءَ.',
+  'ومرّتِ الأيامُ، فعرفَ وثّابٌ أسماءَ النجومِ والكواكبِ، وصارَ يحكي لأصدقائِهِ في الغابةِ ما تعلّمَ. وفي ليلةٍ جميلةٍ همستِ النجمةُ: «ها أنتَ قد وصلتَ إليَّ يا وثّابُ، وصلتَ بعقلِكَ وقلبِكَ.» ففرحَ الأرنبُ، وفهمَ أنَّ القراءةَ بابٌ إلى كلِّ شيءٍ جميلٍ.']},
+ {l:1,t:'سرّ الخريطة القديمة',q:'ما الكنز الحقيقي في هذه القصة؟ وما الكتاب الذي تودّ أن تهديه لصديقك؟',text:[
+  'كانتْ «ليلى» تقضي العطلةَ في بيتِ جدِّها القديمِ، وكانَ في البيتِ غرفةٌ كبيرةٌ مملوءةٌ بالكتبِ من الأرضِ إلى السقفِ. قالَ لها جدُّها يومًا: «كلُّ كتابٍ هنا بابٌ، فاختاري بابًا واطرقيهِ.»',
+  'وبينما كانتْ ليلى تقلّبُ الكتبَ، سقطتْ من بينِ صفحاتِ معجمٍ ضخمٍ ورقةٌ صفراءُ قديمةٌ. كانتْ خريطةً صغيرةً رُسمَ عليها سهمٌ يشيرُ إلى زاويةِ الغرفةِ، وكُتبَ تحتَهُ بيتٌ من الشعرِ بخطٍّ دقيقٍ لم تفهمْ كلَّ كلماتِهِ.',
+  'أخذتْ ليلى المعجمَ وبحثتْ عن معنى كلماتِ البيتِ واحدةً واحدةً، ففهمتْ أنَّهُ يقولُ إنَّ الكنزَ لا يُرى بالعينِ بل يُفتحُ بالعقلِ. ازدادَ فضولُها، وتتبّعتِ السهمَ حتى وقفتْ أمامَ رفٍّ خشبيٍّ في الزاويةِ.',
+  'خلفَ الرفِّ وجدتْ صندوقًا صغيرًا. فتحتْهُ بقلبٍ يخفقُ، فلم تجدْ ذهبًا ولا جواهرَ، بل دفترًا بخطِّ جدِّها كتبَ فيهِ أجملَ ما قرأَ في حياتِهِ من الحِكَمِ والأشعارِ، وعلى غلافِهِ عبارةٌ: «إلى حفيدتي التي ستجدُني».',
+  'ركضتْ ليلى إلى جدِّها والدفترُ في يدِها، فابتسمَ وقالَ: «الكنزُ الحقيقيُّ كتابٌ يُقرأُ ثم يُهدى.» وفي تلكَ الليلةِ بدأتْ ليلى دفترَها الخاصَّ، وكتبتْ في أولِ صفحةٍ منهُ: «إلى من سيجدُني بعدَ سنواتٍ.»']},
+ {l:2,t:'آخر قراء الحي',q:'ما الفرق بين ما يعطيه الهاتف وما يعطيه الكتاب؟ وهل تتفق مع قول سالم؟',text:[
+  'في حيٍّ قديمٍ تحيطُ بهِ المقاهي ومحلّاتُ الهواتفِ، كانتْ مكتبةٌ صغيرةٌ توشكُ أن تُغلقَ. وكانَ العمُّ «سالمٌ» أمينَها، يجلسُ كلَّ مساءٍ على مقعدٍ خشبيٍّ أمامَ بابِها يقرأُ بصوتٍ مسموعٍ، ولا يكادُ يقفُ عندَهُ أحدٌ.',
+  'كانَ «ياسينٌ»، شابٌّ في السابعةَ عشرةَ، يمرُّ بهِ كلَّ يومٍ مسرعًا وعيناهُ في شاشةِ هاتفِهِ. وفي مساءٍ ما توقّفَ وقالَ ساخرًا: «ما فائدةُ الكتبِ يا عمُّ في زمنِ السرعةِ؟ كلُّ شيءٍ على الهاتفِ.»',
+  'لم يغضبْ سالمٌ، بل أغلقَ كتابَهُ وقالَ: «الهاتفُ يعطيكَ ما تريدُ بسرعةٍ، أما الكتابُ فيعلّمُكَ كيفَ تريدُ. الأولُ يملأُ وقتَكَ، والثاني يبني عقلَكَ.» ثم ناولَهُ كتابًا صغيرًا وقالَ: «اقرأْ فصلًا واحدًا، فإنْ لم يعجبْكَ فلا تعدْ.»',
+  'جلسَ ياسينٌ مترددًا وقرأَ الفصلَ الأولَ. شعرَ أنَّ الكلماتِ تأخذُهُ إلى عالمٍ بعيدٍ، وأنَّ الكاتبَ يحدّثُهُ هو بالذاتِ. ولم ينتبهْ إلى أنَّ الليلَ نزلَ إلا حينَ أضاءَ سالمٌ مصباحَ المكتبةِ.',
+  'عادَ ياسينٌ في اليومِ التالي، ثم الذي بعدَهُ. لم يتغيّرِ العالمُ من حولِهِ، لكنَّ ياسينًا بدأَ يرى الأشياءَ على نحوٍ آخرَ: صارَ يسألُ لماذا، ويقارنُ، ويشكُّ قبلَ أن يصدّقَ. وبعدَ شهرٍ جاءَ ومعهُ خمسةُ أصدقاءَ، وصارَ المقعدُ الخشبيُّ يتّسعُ لهم جميعًا.']},
+ {l:3,t:'حوار في ظل الزيتونة',q:'اكتب أطروحة من فقرة واحدة: كيف نقرأ التراث قراءة ناقدة؟ ثم قارنها بنص آخر تعرفه.',text:[
+  'جلسَ أستاذٌ مسنٌّ وتلميذُهُ الشابُّ تحتَ زيتونةٍ عتيقةٍ في ساحةِ الجامعةِ. كانَ التلميذُ يحملُ كتابًا من كتبِ التراثِ، ويبدو على وجهِهِ الضيقُ. قالَ: «أرى أنَّ التراثَ عبءٌ يُثقلُنا، فلنتركْهُ ونمضِ إلى المستقبلِ.»',
+  'ابتسمَ الأستاذُ ونظرَ إلى جذعِ الشجرةِ وقالَ: «أتقطعُ الجذرَ وتطلبُ الثمرَ؟» ثم أضافَ: «هذهِ الزيتونةُ عمرُها أكثرُ من مئةِ عامٍ، ومع ذلكَ تُخرجُ كلَّ عامٍ ثمرًا جديدًا.»',
+  'قالَ التلميذُ: «لكنَّ الزمنَ تغيّرَ يا أستاذُ، وأسئلتُنا ليستْ أسئلتَهم.» فأجابَ الأستاذُ: «صدقتَ. والجذرُ لا يمنعُ الغصنَ من أن يمتدَّ، إنما يمنعُهُ من أن يسقطَ. فالنقدُ غيرُ القطيعةِ، والوفاءُ غيرُ التقليدِ.»',
+  'سألَ التلميذُ: «وكيفَ أقرأُ نصًّا قديمًا قراءةً صحيحةً؟» قالَ الأستاذُ: «تضعُهُ في زمانِهِ لتفهمَ ما أرادَ، ثم تضعُهُ في زمانِكَ لتعرفَ ما يعني لكَ. وقارنْهُ دائمًا بنصٍّ آخرَ، فالمقارنةُ تكشفُ ما يخفيهِ النصُّ الواحدُ.»',
+  'فكّرَ التلميذُ مليًّا وقالَ: «إذن أقرأُ التراثَ قراءةً ناقدةً، لا قراءةَ تقديسٍ ولا قراءةَ إنكارٍ.» فقالَ الأستاذُ: «هذهِ بدايةُ الأطروحةِ يا بنيَّ، فاكتبْها قبلَ أن تنساها.»']}
+];
+let lbL=1;
+function openSheet(html){lastFocus=document.activeElement;quiz.hidden=false;sheet.innerHTML=html;$('#qx').onclick=closeQuiz}
+function openStory(i){
+  const st=STORIES[i];lastFocus=document.activeElement;quiz.hidden=false;
+  const words=st.text.join(' ').split(/\s+/).length,pg=Math.max(1,Math.round(words/120));
+  sheet.innerHTML=`<div class="top"><h3 id="qTitle">${esc(st.t)}</h3><button class="btn ghost sm" id="qx">إغلاق</button></div>
+    <div class="row"><span class="tag">${LV[st.l]}</span><span class="tag">${n(words)} كلمة</span></div>
+    ${st.text.map(t=>`<p class="story">${esc(t)}</p>`).join('')}
+    <div class="card"><b>سؤال للنقاش</b><p>${esc(st.q)}</p></div>
+    <div class="row"><button class="btn" id="sn">أنهيتُ القراءة</button></div>`;
+  sheet.scrollTop=0;$('#qx').onclick=closeQuiz;
+  $('#sn').onclick=()=>{
+    S.log.unshift({b:'قصة: '+st.t,p:pg,d:today()});save();renderLog();
+    sheet.innerHTML=`<div class="top"><h3 id="qTitle">أحسنتَ!</h3><button class="btn ghost sm" id="qx">إغلاق</button></div><p class="qtext">أنهيتَ قصة «${esc(st.t)}»، وسُجّلت ${n(pg)} من الصفحات في سجل قراءتك.</p><div class="row"><button class="btn" id="qc">رائع</button></div>`;
+    $('#qx').onclick=closeQuiz;$('#qc').onclick=closeQuiz;
+  };
+}
+async function openBook(li,bi){
+  const b=BOOKS[li][bi],core=b[0].split(/\s[(—]/)[0],q=encodeURIComponent(core);
+  if(window.__ab)window.__ab.abort();
+  lastFocus=document.activeElement;quiz.hidden=false;sheet.style.maxWidth='760px';
+  sheet.innerHTML=`<div class="top"><h3 id="qTitle"></h3><button class="btn ghost sm" id="qx">إغلاق</button></div>
+    <div class="row"><span class="tag" id="bA"></span><span class="tag g">${LV[li]}</span></div>
+    <p class="muted small" id="bN">حكاية مبسّطة كتبها المساعد بكلماته، وليست نص الكتاب الأصلي، وقد تخطئ في التفاصيل.</p>
+    <div class="rd" id="bT">أكتب لك الحكاية…</div>
+    <p class="small muted" id="bS" role="status"></p>
+    <div class="card"><b>سؤال قبل أن تقرأ</b><p id="bQ"></p></div>
+    <div class="row"><button class="btn" id="bDone" type="button" hidden>أنهيتُ القراءة</button><button class="btn ghost" id="bSum" type="button">لخّص الكتاب</button><button class="btn ghost" id="bk" type="button">أضف إلى قائمتي</button></div>
+    <div class="row"><a class="btn ghost sm" href="https://ar.wikisource.org/w/index.php?search=${q}" target="_blank" rel="noopener">النص الكامل في ويكي مصدر</a><a class="btn ghost sm" href="https://ar.wikipedia.org/w/index.php?search=${q}" target="_blank" rel="noopener">عن الكتاب في ويكيبيديا</a><button class="btn ghost sm" id="bk2" type="button">حمّل نصه الكامل في القارئ</button></div>`;
+  $('#qTitle').textContent=b[0];$('#bA').textContent=b[1];$('#bQ').textContent=b[3];
+  const T=$('#bT'),S2=$('#bS');
+  $('#qx').onclick=closeQuiz;
+  $('#bk2').onclick=()=>{closeQuiz();$('#rdName').value=core;$('#reader').scrollIntoView({block:'center'});$('#rdFile').focus()};
+  $('#bk').onclick=()=>{if(!S.shelf.includes(b[0])){S.shelf.push(b[0]);save();renderShelf();refresh()}S2.textContent='أُضيف الكتاب إلى قائمتك.'};
+  $('#bSum').onclick=()=>{closeQuiz();$('#sTitle').value=core;$('#sAuthor').value=b[1];$('#sLevel').value=String(li);buildSummary();location.hash='#summary'};
+  const done=()=>{const w=T.textContent.split(/\s+/).filter(Boolean).length;const d=$('#bDone');d.hidden=false;d.onclick=()=>{S.log.unshift({b:'حكاية: '+core,p:Math.max(1,Math.round(w/250)),d:today()});save();renderLog();refresh();d.disabled=true;S2.textContent='سُجّلت قراءتك. أحسنتَ!'}};
+  if(!smp){T.textContent=b[2]+'\n\nلعرض الحكاية افتح البرنامج داخل Claude، أو حمّل نص الكتاب في القارئ.';return}
+  const ctl3=new AbortController();window.__ab=ctl3;
+  const kind=/المقدمة|البيان|الإمتاع|طوق|الشعر الجاهلي|المعلقات|أغاني|النبي/.test(core)?'عرضًا مبسطًا لأفكاره الرئيسة بأسلوب قصصي ممتع':'إعادة سرد لأحداثه الرئيسة بأسلوب قصصي ممتع';
+  const prompt=`اكتب لطالب من فئة «${LV[li]}» ${kind} لكتاب «${core}» لـ${b[1]}.
+الطول من 350 إلى 450 كلمة، بالعربية الفصحى المبسطة المناسبة لعمره، في فقرات قصيرة، بلا عناوين ولا رموز Markdown ولا رموز تعبيرية.
+اكتب بكلماتك أنت ولا تنقل جملًا من الكتاب. ابدأ مباشرة بالحكاية دون مقدمة عن نفسك.
+إن لم تكن متأكدًا من تفاصيل الكتاب فاكتب سطرًا أول واحدًا تقول فيه ذلك، ثم اكتب ما تعرفه فقط ولا تختلق أحداثًا أو اقتباسات.
+اختم بسؤال واحد للتأمل.`;
+  try{
+    const r=await smp(prompt,{signal:ctl3.signal,cache:{gcTime:86400000},onText:({text})=>{T.textContent=text}});
+    T.textContent=r.text;if(r.truncated)S2.textContent='انقطعت الحكاية، أغلق وافتح الكتاب مرة أخرى.';done();
+  }catch(e){
+    if(e&&e.code==='cancelled')return;
+    if(e&&e.text){T.textContent=e.text;done()}else T.textContent=b[2]+'\n\n'+(ERR[e&&e.code]||'تعذّر كتابة الحكاية، أغلق وافتح الكتاب مرة أخرى.');
+  }finally{if(window.__ab===ctl3)window.__ab=null}
+}
+function renderLib(){
+  $('#lbLvl').innerHTML=LV.map((p,i)=>`<button class="tab" aria-pressed="${i===lbL}" data-i="${i}">${p}</button>`).join('');
+  $$('#lbLvl .tab').forEach(b=>b.onclick=()=>{lbL=+b.dataset.i;renderLib()});
+  const si=STORIES.findIndex(s=>s.l===lbL),st=STORIES[si];
+  $('#lbOut').innerHTML=`<div class="card" style="grid-column:1/-1;border-color:var(--accent)"><span class="tag g">اقرأ الآن داخل البرنامج</span><h3>${esc(st.t)}</h3><p class="small muted">قصة كاملة من تأليفنا لفئة «${LV[lbL]}»، تُسجَّل صفحاتها في سجل قراءتك.</p><div><button class="btn" id="rdGo">ابدأ القراءة</button></div></div>`
+   +BOOKS[lbL].map((b,i)=>`<button class="game" data-b="${i}"><span class="tag">${esc(b[1])}</span><h3>${esc(b[0])}</h3><span class="small muted">${esc(b[2])}</span></button>`).join('');
+  $('#rdGo').onclick=()=>openStory(si);
+  $$('#lbOut [data-b]').forEach(b=>b.onclick=()=>openBook(lbL,+b.dataset.b));
+}
+function renderShelf(){
+  $('#shList').innerHTML=S.shelf.map((t,i)=>`<div class="item"><span class="t">${esc(t)}</span><button class="btn ghost sm" data-s="${i}">احذف</button></div>`).join('')||'<p class="muted small">قائمتك فارغة.</p>';
+  $$('#shList [data-s]').forEach(b=>b.onclick=()=>{S.shelf.splice(+b.dataset.s,1);save();renderShelf();refresh()});
+}
+$('#shForm').onsubmit=e=>{e.preventDefault();const t=$('#shT').value.trim();if(t&&!S.shelf.includes(t)){S.shelf.push(t);save();renderShelf();refresh()}$('#shT').value=''};
+
+/* ===== تشغيل ===== */
+renderChallenge();buildSummary();renderSums();renderDiscuss();renderHW();renderLog();renderLib();renderShelf();renderBadges();renderGames();
+/* ===== المساعد ===== */
+const RULES='أنت «فارس الضاد»، مساعد داخل برنامج عربي لكل الأعمار من عمل وإعداد البطلتين رهف وفريدة محمد. تجيب بالعربية الفصحى المبسطة فقط، بذكاء ودفء وإيجاز. لا تعِد سؤال المستخدم ولا تكرره، بل أجب عنه مباشرة وأضف فائدة أو مثالًا إن أفاد. مجالك: القراءة وتحدي القراءة العربي والتلخيص والمناقشة والنحو والصرف والإملاء والشعر والعروض والبلاغة والأدب والمعاجم والثقافة العربية. إن سُئلت عن شيء خارج ذلك فاعتذر بلطف في سطر واحد وأرجع الحديث إلى اللغة العربية. إن لم تكن متأكدًا فقل ذلك، ولا تختلق عناوين كتب أو اقتباسات. لا تنقل نصوصًا محمية بحقوق النشر. اجعل الجواب في حدود مئة وعشرين كلمة ما لم يُطلب التفصيل، وبلا رموز تعبيرية.';
+const SUG=['كيف ألخّص كتابًا في دقائق؟','أعرب: كتبَ الطالبُ الدرسَ','اقترح لي كتابًا ممتعًا للناشئة','ما الفرق بين الاستعارة والتشبيه؟'];
+let turns=[],busy=false,ctl=null,smp=null;
+const chat=$('#chat');
+function bub(k,t){const d=document.createElement('div');d.className='bub '+k;d.textContent=t;chat.append(d);chat.scrollTop=chat.scrollHeight;return d}
+bub('bot','مرحبًا! أنا فارس الضاد. اسألني عن أي شيء في القراءة واللغة العربية.');
+$('#askChips').innerHTML=SUG.map(s=>`<button class="tab" type="button">${esc(s)}</button>`).join('');
+$$('#askChips .tab').forEach(b=>b.onclick=()=>{$('#askQ').value=b.textContent;$('#askForm').requestSubmit()});
+const ERR={not_granted:'لم تسمح بتشغيل المساعد، يمكنك السماح به عند سؤالك التالي.',rate_limited:'أسئلة كثيرة في وقت قصير، جرّب بعد قليل.',sampling_disabled:'المساعد غير متاح لحسابك.',session_expired:'انتهت جلستك، سجّل الدخول من جديد.'};
+$('#askForm').onsubmit=async e=>{
+  e.preventDefault();const q=$('#askQ').value.trim();
+  if(!q||busy)return;
+  if(!smp){$('#askNote').textContent='المساعد غير متاح في هذا العرض.';return}
+  busy=true;$('#askQ').value='';$('#askNote').textContent='';
+  bub('me',q);const bot=bub('bot','أفكّر…');turns.push({role:'user',content:q});
+  ctl=new AbortController();$('#askStop').hidden=false;$('#askGo').disabled=true;
+  try{
+    const r=await smp([{role:'user',content:RULES},...turns.slice(-10)],{cache:false,signal:ctl.signal,onText:({text})=>{bot.textContent=text;chat.scrollTop=chat.scrollHeight}});
+    bot.textContent=r.text;turns.push({role:'assistant',content:r.text});
+    if(r.truncated)$('#askNote').textContent='انقطعت الإجابة، اطلب مني الاختصار.';
+  }catch(err){
+    if(err&&err.text){bot.textContent=err.text;turns.push({role:'assistant',content:err.text})}
+    else{bot.textContent=err&&err.code==='cancelled'?'أوقفتُ الإجابة.':(ERR[err&&err.code]||'تعذّرت الإجابة، حاول مرة أخرى.')}
+  }finally{busy=false;$('#askStop').hidden=true;$('#askGo').disabled=false;$('#askQ').focus()}
+};
+$('#askStop').onclick=()=>{if(ctl)ctl.abort()};
+(window.claude&&window.claude.use?window.claude.use('sample'):Promise.resolve(null)).then(s=>{smp=s;if(!s)$('#askNote').textContent='المساعد يعمل عند فتح البرنامج داخل Claude.'}).catch(()=>{});
+
+/* ===== الميكروفون العام ===== */
+const SRC=window.SpeechRecognition||window.webkitSpeechRecognition;
+const MIC={cur:null,heard:'',dic:null};
+function setBtn(m,on){m.on=on;m.btn.setAttribute('aria-pressed',on);m.t.textContent=on?'أستمع… اضغط للإيقاف':'تحدّث'}
+const micMsg=c=>(c==='not_granted'||c==='not-allowed')?'لم يُسمح بالميكروفون. يمكنك الكتابة بدلًا من ذلك.':(c==='audio-capture'||c==='NotFoundError')?'لم أجد ميكروفونًا في جهازك.':'تعذّر التسجيل، حاول مرة أخرى أو اكتب.';
+MIC.ready=(async()=>{
+  try{if(window.claude&&window.claude.use)MIC.dic=await window.claude.use('dictation')}catch(e){MIC.dic=null}
+  if(MIC.dic){
+    MIC.dic.onPartial(({text})=>{if(MIC.cur)MIC.cur.input.value=(MIC.heard+' '+text).trim()});
+    MIC.dic.onFinal(({text})=>{MIC.heard=(MIC.heard+' '+text).trim();if(MIC.cur)MIC.cur.input.value=MIC.heard});
+    MIC.dic.onState(({state})=>{const m=MIC.cur;if(!m)return;if(state==='listening')setBtn(m,true);else if(m.on){setBtn(m,false);if(m.done)m.done()}});
+  }
+  return !!(MIC.dic||SRC);
+})();
+function attachMic(btn,input,o){
+  const m={btn,input,done:o.done,on:false,t:btn.querySelector('span'),sr:null,stopReq:false};
+  m.stop=()=>{m.stopReq=true;if(m.on){if(MIC.dic)MIC.dic.stop().catch(()=>{});else if(m.sr)m.sr.stop()}};
+  const runSR=prefix=>{
+    const sr=new SRC();m.sr=sr;sr.lang='ar-EG';sr.interimResults=true;sr.continuous=!!o.long;
+    sr.onstart=()=>setBtn(m,true);
+    sr.onresult=ev=>{let t='';for(const r of ev.results)t+=r[0].transcript+' ';input.value=(prefix+' '+t).trim()};
+    sr.onerror=ev=>{if(ev.error==='no-speech'&&o.long&&!m.stopReq)return;m.stopReq=true;setBtn(m,false);o.note&&o.note(micMsg(ev.error))};
+    sr.onend=()=>{
+      if(o.long&&m.on&&!m.stopReq){setTimeout(()=>{try{runSR(input.value.trim())}catch(e){setBtn(m,false);if(m.done)m.done()}},200);return}
+      const was=m.on;setBtn(m,false);if(was&&m.done)m.done()};
+    try{sr.start()}catch(e){o.note&&o.note(micMsg(e&&e.name))}
+  };
+  MIC.ready.then(ok=>{if(!ok)return;btn.hidden=false;
+    btn.onclick=()=>{
+      if(m.on){m.stop();return}
+      const prefix=o.append?input.value.trim():'';
+      m.stopReq=false;MIC.cur=m;MIC.heard=prefix;if(!o.append)input.value='';
+      if(MIC.dic){MIC.dic.start().catch(e=>o.note&&o.note(micMsg(e&&e.code)))}
+      else runSR(prefix);
+    };
+  });
+  return m;
+}
+function sendHeard(){setTimeout(()=>{if($('#askQ').value.trim()&&!busy)$('#askForm').requestSubmit()},0)}
+attachMic($('#askMic'),$('#askQ'),{done:sendHeard,note:t=>{$('#askNote').textContent=t}});
+
+/* ===== التحكيم ===== */
+const gradeOf=t=>t>=90?'ممتاز':t>=75?'جيد جدًا':t>=60?'جيد':t>=40?'مقبول':'يحتاج إلى تدريب';
+function renderEval(el,ev,crit,title){
+  const sc=crit.map(c=>Math.max(0,Math.min(10,Math.round(Number(ev&&ev.scores&&ev.scores[c.k])||0))));
+  const tot=Math.round(sc.reduce((a,b)=>a+b,0)/(crit.length*10)*100);
+  const list=(hd,a)=>Array.isArray(a)&&a.length?`<div><h4>${hd}</h4><ul>${a.slice(0,4).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:'';
+  el.innerHTML=`<div class="card evalbox"><div class="row" style="justify-content:space-between"><h3>${title}</h3><span class="tag g">${n(tot)}٪ — ${gradeOf(tot)}</span></div>
+    <span class="tag" style="justify-self:start">شدّة التحكيم: ${STRN[S.strict||'mid']}</span>
+    ${ev&&ev.about?`<p><b>${esc(ev.about)}</b></p>`:''}
+    <div style="display:grid;gap:8px">${crit.map((c,i)=>`<div><div class="row" style="justify-content:space-between"><span>${esc(c.label)}</span><span class="tag">${n(sc[i])} / ${n(10)}</span></div><div class="bar-track"><div class="bar-fill" style="width:${sc[i]*10}%"></div></div></div>`).join('')}</div>
+    ${list('ما أحسنتَ فيه',ev&&ev.strengths)}${list('كيف تتحسّن',ev&&ev.improve)}
+    ${ev&&ev.rewrite?`<div><h4>جملة بعد التحسين</h4><p class="verse" style="text-align:start;font-size:1.25rem">${esc(ev.rewrite)}</p></div>`:''}
+    ${ev&&ev.followup?`<div><h4>سؤال من لجنة التحكيم</h4><p>${esc(ev.followup)}</p></div>`:''}
+    <p class="muted small">تقييم تدريبي من المساعد وقد يخطئ، وليس تحكيمًا رسميًا.</p></div>`;
+  S.judged=(S.judged||0)+1;save();refresh();
+}
+const jsonNote=()=>JSON_NOTE+'\n'+STR[S.strict||'mid'];
+async function runJudge(btn,out,prompt,crit,title){
+  if(!smp){out.textContent='التحكيم يعمل عند فتح البرنامج داخل Claude.';return}
+  btn.disabled=true;out.innerHTML='<p class="muted">لجنة التحكيم تقرأ عملك…</p>';
+  try{renderEval(out,await smp.json(prompt,{cache:false}),crit,title)}
+  catch(e){out.textContent=e&&e.code==='invalid_json'?'لم أستطع ترتيب التقييم، اضغط مرة أخرى.':(ERR[e&&e.code]||'تعذّر التقييم، حاول مرة أخرى.')}
+  finally{btn.disabled=false}
+}
+const STR={soft:'شدّة التحكيم لطيفة: أعطِ 6 أو أكثر لأي محاولة جادة، و8 فأكثر لما أُحسن فعلًا، ولا تنزل عن ذلك إلا إن غاب المعيار تمامًا. اذكر الأخطاء برفق.',mid:'شدّة التحكيم متوازنة: الدرجة 5 تعني أداءً مقبولًا، و7 جيدًا، و9 فأكثر متميزًا لا يُعطى إلا نادرًا. اذكر الأخطاء بوضوح مع ما أُحسن.',hard:'شدّة التحكيم صارمة كمحكّم مسابقة وطنية: الدرجة 5 تعني متوسطًا، ولا تتجاوز 8 إلا لعمل متميز فعلًا بلا أخطاء ظاهرة، وانقص الدرجة عن كل خطأ لغوي أو نقص في الدليل. اذكر الأخطاء بدقة وبلا مجاملة، لكن بأدب.'};
+const STRN={soft:'لطيف',mid:'متوازن',hard:'صارم'};
+const JSON_NOTE='أجب بكائن JSON واحد فقط بلا أي نص آخر. كل درجة عدد صحيح من 0 إلى 10. اكتب الملاحظات بالعربية الفصحى المبسطة، موجّهة للطالب مباشرة، بلطف وتشجيع وبلا مجاملة كاذبة. كل قائمة من بندين إلى أربعة بنود قصيرة. لا تختلق معلومات عن الكتاب أو الشاعر.';
+
+/* تقييم الملخص */
+$('#sJudge').onclick=()=>{
+  const v=id=>$('#'+id).value.trim(),L=+$('#sLevel').value,out=$('#sEval'),text=buildSummary();
+  if(!v('sCore')&&!v('sP1')){out.innerHTML='<p class="muted">املأ الفكرة المركزية وركيزة واحدة على الأقل، ثم اطلب التقييم.</p>';return}
+  const w=text.split(/\s+/).filter(Boolean).length,src=+v('sSrc');
+  const prompt=`أنت عضو لجنة تحكيم ودودة في برنامج «فرسان الضاد» لتحدي القراءة العربي. حكّم ملخص طالب من فئة «${LV[L]}».
+الكتاب: ${v('sTitle')||'غير مذكور'} — المؤلف: ${v('sAuthor')||'غير مذكور'}.
+عدد كلمات الملخص: ${w}${src>0?`، وعدد كلمات الأصل: ${src} (الحد المطلوب ثلث الأصل)`:''}.
+معيار الفئة الخاص: ${FOCUS[L]}.
+لا يمكنك الاطلاع على الكتاب، فحكّم تماسك الملخص ووضوحه وسلامة لغته لا مطابقته للأصل.
+المعايير: fusha سلامة الفصحى والإملاء، idea وضوح الفكرة المركزية، spine العمود الفقري (فكرة مركزية تسندها ثلاث ركائز)، quote فصل الاقتباس عن التعليق الشخصي، level معيار الفئة.
+نص الملخص:
+"""
+${text.slice(0,6000)}
+"""
+${jsonNote()}
+الشكل: {"scores":{"fusha":0,"idea":0,"spine":0,"quote":0,"level":0},"strengths":["..."],"improve":["..."],"rewrite":"جملة واحدة من الملخص أعدتَ صياغتها بفصحى أفضل"}`;
+  runJudge($('#sJudge'),out,prompt,[{k:'fusha',label:'سلامة الفصحى والإملاء'},{k:'idea',label:'وضوح الفكرة المركزية'},{k:'spine',label:'العمود الفقري: ثلاث ركائز'},{k:'quote',label:'فصل الاقتباس عن التعليق'},{k:'level',label:'معيار الفئة: '+FLBL[L]}],'تقييم ملخصك');
+};
+
+/* قاعة التدريب */
+attachMic($('#rcMic'),$('#rcText'),{append:true,long:true,note:t=>{$('#rcNote').textContent=t}});
+let rcMode='rec',topic='';
+const TOPICS=['الوطن','القراءة','الأم','المعلم','اللغة العربية','الصداقة'];
+$('#rcTopics').innerHTML='<span class="muted small">اختر موضوعًا أو اكتب في أي موضوع:</span>'+TOPICS.map(x=>`<button class="tab" type="button">${x}</button>`).join('');
+$$('#rcTopics .tab').forEach(b=>b.onclick=()=>{topic=b.textContent;$$('#rcTopics .tab').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#rcNote').textContent='موضوعك: '+topic});
+function rcSet(m){
+  rcMode=m;$$('#rcTabs .tab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
+  const mem=m==='mem';$('#rcMem').hidden=!mem;$('#rcIO').hidden=mem;
+  $('#rcHintL').hidden=m!=='rec';$('#rcVerseInL').hidden=m!=='ana';$('#rcTopics').hidden=m!=='cmp';
+  $('#rcHelp').textContent={mem:'أخفِ بعض الكلمات تدريجيًا وحاول تذكرها، واضغط على المكان الفارغ لتتأكد.',rec:'ألقِ أي قصيدة تحبها، حتى لو لم تكن المعروضة. يتعرف البرنامج عليها من كلامك، وإن كانت من خارج مكتبته حكّمتها اللجنة نصًّا أدبيًا ولا تُعطيك صفرًا.',ana:'حلّل القصيدة المعروضة، أو ألصق بيتًا آخر من اختيارك في الخانة الأولى.',cmp:'ألّف بيتًا أو أكثر من عندك، وستحكّمه اللجنة. أعمالك لك وحدك.'}[m];
+  $('#rcText').placeholder={rec:'ألقِ بصوتك بعد الضغط على «تحدّث»، أو اكتب ما حفظته…',ana:'اكتب تحليلك أو تحدّث: المعنى، الصورة البيانية، المحسن البديعي، الإيقاع…',cmp:'اكتب بيتًا أو أكثر من تأليفك، أو تحدّث بما تنظمه…',mem:''}[m];
+  $('#rcJudge').textContent={rec:'حكّم إلقائي',ana:'حكّم تحليلي',cmp:'حكّم شعري',mem:''}[m];
+  $('#rcOut').innerHTML='';$('#rcNote').textContent='';
+}
+$$('#rcTabs .tab').forEach(b=>b.onclick=()=>rcSet(b.dataset.m));
+$('#rcClear').onclick=()=>{$('#rcText').value='';$('#rcOut').innerHTML='';$('#rcNote').textContent=''};
+function norm(s){return s.replace(/<br\s*\/?>/g,' ').replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[إأآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\u0621-\u064A\s]/g,' ').replace(/\s+/g,' ').trim()}
+function lcsHits(a,b){
+  const m=a.length,k=b.length,d=Array.from({length:m+1},()=>new Array(k+1).fill(0));
+  for(let i=m-1;i>=0;i--)for(let j=k-1;j>=0;j--)d[i][j]=a[i]===b[j]?d[i+1][j+1]+1:Math.max(d[i+1][j],d[i][j+1]);
+  const ha=new Set(),hb=new Set();let i=0,j=0;
+  while(i<m&&j<k){if(a[i]===b[j]){ha.add(i);hb.add(j);i++;j++}else if(d[i+1][j]>=d[i][j+1])i++;else j++}
+  return{ha,hb};
+}
+/* تعرّف على القصيدة من كلام الطالب */
+function matchPoem(got){
+  let best=null;
+  const pool=POEMS.concat(cur&&cur.custom?[cur]:[]);
+  for(const x of pool){
+    const P=parseLines(x),ref=P.flat(2).filter(t=>t.i>=0).map(t=>t.n);
+    const {ha,hb}=lcsHits(ref,got),prec=hb.size/got.length;
+    if(ha.size>=5&&prec>=.6){const sc=prec+ha.size/ref.length*.2+(cur&&x.id===cur.id?.15:0);if(!best||sc>best.sc)best={x,sc,P,ha,hb}}
+  }
+  return best;
+}
+const levelNow=()=>+$('#rcLvl').value;
+async function judgeRecite(){
+  const out=$('#rcOut'),L=levelNow(),got=norm($('#rcText').value).split(' ').filter(Boolean);
+  if(!got.length){out.innerHTML='<p class="muted">لم أسمع شيئًا بعد. اضغط «تحدّث» وألقِ ما تحب، أو اكتب ما حفظته.</p>';return}
+  const m=got.length>=4?matchPoem(got):null;
+  if(!m){judgeFree(got);return}
+  const {x,P,ha,hb}=m;
+  const rows=P.map(v=>{const toks=v.flat().filter(t=>t.i>=0);const hit=toks.filter(t=>ha.has(t.i)).length;return{v,toks,ok:toks.length>0&&hit/toks.length>=.4}});
+  let use=rows.filter(r=>r.ok);if(!use.length)use=rows;
+  const toks=use.flatMap(r=>r.toks),hits=toks.filter(t=>ha.has(t.i)).length,pct=Math.round(hits/toks.length*100);
+  const TH=({soft:[85,60,30],mid:[90,70,40],hard:[95,85,60]})[S.strict||'mid'],st=pct>=TH[0]?3:pct>=TH[1]?2:pct>=TH[2]?1:0;
+  const miss=toks.filter(t=>!ha.has(t.i)).map(t=>t.w),extra=got.filter((w,i)=>!hb.has(i));
+  const switched=!cur||x.id!==cur.id;
+  if(switched)selectPoem(x,true);
+  const passage=use.map(r=>r.v.map(hm=>hm.map(t=>t.w).join(' ')).join(' / '));
+  out.innerHTML=`<div class="card evalbox"><div class="row" style="justify-content:space-between"><h3>تحكيم الإلقاء</h3><span class="tag g">${n(pct)}٪ تطابق</span></div>
+    <p class="muted small">${switched?'ألقيتَ «'+esc(x.t)+'» من اختيارك، فحكّمتُ إلقاءك على أساسها.':'القصيدة: «'+esc(x.t)+'».'}${use.length<rows.length?' حكّمتُ الأبيات التي ألقيتَها فقط.':''}</p>
+    <p class="stars" style="font-size:1.6rem">${'★'.repeat(st)}${'☆'.repeat(3-st)}</p>
+    <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+    <div>${vrHTML(use.map(r=>r.v),t=>t.i<0?esc(t.w):`<span class="${ha.has(t.i)?'w-ok':'w-miss'}">${esc(t.w)}</span>`)}</div>
+    <p class="muted small">الأخضر كلمات سمعتُها، والأحمر كلمات لم أسمعها.${extra.length?' كلمات زائدة أو مختلفة: '+esc(extra.slice(0,12).join('، ')):''}</p>
+    <div><h4>تعليق المعلّم</h4><p id="rcSay" class="muted">أفكّر…</p></div>
+    <p class="muted small">التعرّف الآلي قد يخطئ في الشعر. إن ظننتَ أن الخطأ منه فأعد المحاولة بصوت أوضح وببطء. وهذا الحكم على الكلمات فقط، لا على نبرة الصوت.</p></div>`;
+  S.judged=(S.judged||0)+1;if(st>0)S.plays++;save();refresh();
+  const say=$('#rcSay');
+  if(!smp){say.textContent='يظهر تعليق المعلّم عند فتح البرنامج داخل Claude.';return}
+  $('#rcJudge').disabled=true;
+  try{
+    await smp(`أنت معلّم إلقاء شعري لطيف في برنامج «فرسان الضاد». ألقى طالب من فئة «${LV[L]}» من قصيدة «${x.t}» لـ${x.p||'شاعر غير معروف'}${x.b?' من بحر '+x.b:''}:
+${passage.join(' // ')}
+نسبة تطابق ما التقطه التعرّف الآلي مع النص: ${pct}٪. الكلمات الناقصة: ${miss.join('، ')||'لا شيء'}. كلمات زائدة: ${extra.join('، ')||'لا شيء'}.
+درجة الشدّة المطلوبة في نبرتك: ${STRN[S.strict||'mid']}. اكتب بالعربية الفصحى المبسطة في ثلاثة أسطر قصيرة بلا رموز تعبيرية: تشجيع صادق، ثم أهم ملاحظة على الحفظ أو الكلمات، ثم نصيحة إلقاء واحدة (كالوقوف عند نهاية الشطر أو تلوين الصوت حسب المعنى). لا تدّعِ أنك سمعت صوته أو حكمت على نطقه، فأنت ترى النص الذي التقطه التعرّف الآلي فقط.`,{cache:false,onText:({text})=>{say.textContent=text}});
+  }catch(e){say.textContent=e&&e.text?e.text:(ERR[e&&e.code]||'تعذّر التعليق، لكن نتيجة الكلمات أعلاه صحيحة.')}
+  finally{$('#rcJudge').disabled=false}
+}
+/* إلقاء حر: نص لا يوجد في المكتبة */
+function judgeFree(got){
+  const out=$('#rcOut'),L=levelNow(),hint=$('#rcHint').value.trim(),text=$('#rcText').value.trim();
+  if(got.length<6){out.innerHTML='<p class="muted">لم أسمع ما يكفي لأحكّم عليه. ألقِ بيتًا كاملًا على الأقل، أو اكتبه.</p>';return}
+  const prompt=`أنت عضو لجنة تحكيم ودودة في برنامج «فرسان الضاد». ألقى طالب من فئة «${LV[L]}» نصًّا قال إنه شعر، وهو من اختياره الحر، ولا يطابق قصائد البرنامج. ${hint?'قال إن اسم القصيدة أو شاعرها: '+hint+'.':''}
+نصه كما التقطه التعرّف الآلي (قد فيه أخطاء ناتجة عن التسجيل، فلا تحاسبه على الإملاء أو التشكيل):
+"""
+${text.slice(0,3000)}
+"""
+مهم: لا تحكم عليه بالخطأ لمجرد أنه مختلف عن قصائد البرنامج، فالطالب حرّ في اختيار شعره. إن عرفتَ القصيدة معرفة أكيدة فاكتب في about جملة «تبدو من شعر فلان، من قصيدة كذا». وإن لم تعرفها فاكتب في about أنك لا تعرف مصدرها، ولا تخمّن اسم شاعر. ثم حكّمه نصًّا أدبيًا بالمعايير: fusha سلامة اللغة والتركيب، meaning وضوح المعنى وعمقه، image جمال الصورة الشعرية، music الإيقاع والقافية الظاهرة، choice حسن اختيار النص وأثره. لا يمكنك التحقق من حفظه لكلمات الأصل إن لم تعرف القصيدة، فاذكر ذلك في improve بجملة واحدة.
+${jsonNote()}
+الشكل: {"about":"...","scores":{"fusha":0,"meaning":0,"image":0,"music":0,"choice":0},"strengths":["..."],"improve":["..."],"rewrite":""}`;
+  runJudge($('#rcJudge'),out,prompt,[{k:'fusha',label:'سلامة اللغة والتركيب'},{k:'meaning',label:'وضوح المعنى وعمقه'},{k:'image',label:'جمال الصورة الشعرية'},{k:'music',label:'الإيقاع والقافية'},{k:'choice',label:'حسن اختيار النص'}],'تحكيم إلقاء حر');
+}
+$('#rcJudge').onclick=()=>{
+  const out=$('#rcOut'),L=levelNow(),t=$('#rcText').value.trim();
+  if(rcMode==='rec'){judgeRecite();return}
+  if(t.split(/\s+/).filter(Boolean).length<6){out.innerHTML='<p class="muted">اكتب أو قل ست كلمات على الأقل.</p>';return}
+  if(rcMode==='ana'){
+    const own=$('#rcVerseIn').value.trim();
+    const passage=own||cur.lines.map(l=>l.replace('|',' / ')).join(' // ');
+    const info=own?'نص اختاره الطالب بنفسه ولا تعرف صاحبه إلا إن كنت متأكدًا':`لـ${cur.p||'شاعر غير معروف'}${cur.b?' من بحر '+cur.b:''}`;
+    const prompt=`أنت عضو لجنة تحكيم ودودة في برنامج «فرسان الضاد». حكّم تحليل طالب من فئة «${LV[L]}» لهذا الشعر (${info}):
+${passage}
+معيار الفئة: ${FOCUS[L]}.
+المعايير: meaning فهم المعنى، image الصورة البيانية (تشبيه أو استعارة أو كناية)، badi المحسن البديعي (طباق أو جناس أو سجع…)، rhythm الإيقاع والبحر، fusha سلامة الفصحى.
+إن قال الطالب شيئًا خاطئًا فصحّحه بلطف، وإن لم يتطرق لمعيار فأعطه درجة منخفضة وقل له ما ينقصه. لا تختلق معلومات عن الشاعر.
+تحليل الطالب:
+"""
+${t.slice(0,4000)}
+"""
+${jsonNote()}
+الشكل: {"scores":{"meaning":0,"image":0,"badi":0,"rhythm":0,"fusha":0},"strengths":["..."],"improve":["..."],"rewrite":"جملة من تحليله أعدتَ صياغتها بأفضل"}`;
+    runJudge($('#rcJudge'),out,prompt,[{k:'meaning',label:'فهم المعنى'},{k:'image',label:'الصورة البيانية'},{k:'badi',label:'المحسن البديعي'},{k:'rhythm',label:'الإيقاع والبحر'},{k:'fusha',label:'سلامة الفصحى'}],'تحكيم التحليل');
+    return;
+  }
+  const prompt=`أنت عضو لجنة تحكيم ودودة في برنامج «فرسان الضاد». ألّف طالب من فئة «${LV[L]}» هذا الشعر بنفسه${topic?'، وموضوعه الذي اختاره: '+topic:''}:
+"""
+${t.slice(0,3000)}
+"""
+حكّمه على أنه عمل أصيل له، المعايير: idea الفكرة وعمقها، image الصورة الشعرية، music الإيقاع والقافية، fusha سلامة اللغة، fresh الجِدّة والابتكار.
+لا تحكم على الوزن العروضي حكمًا قاطعًا لأنك لا تقيسه بدقة؛ لاحظ القافية ووحدة الحرف الأخير والإيقاع العام فقط، وقل ذلك في improve إن لزم. وإن بدا النص منقولًا من شعر معروف فاذكر ذلك بأدب. شجّع الموهبة بصدق وحدّد خطوة واحدة واضحة للتحسين.
+${jsonNote()}
+الشكل: {"scores":{"idea":0,"image":0,"music":0,"fusha":0,"fresh":0},"strengths":["..."],"improve":["..."],"rewrite":"بيت أو شطر أعدتَ صياغته بأفضل"}`;
+  runJudge($('#rcJudge'),out,prompt,[{k:'idea',label:'الفكرة وعمقها'},{k:'image',label:'الصورة الشعرية'},{k:'music',label:'الإيقاع والقافية'},{k:'fusha',label:'سلامة اللغة'},{k:'fresh',label:'الجِدّة والابتكار'}],'تحكيم شعرك');
+};
+
+/* ===== المعرِب ===== */
+const GMS=['كتبَ الطالبُ الدرسَ','إنَّ العلمَ نورٌ','جاء المعلمون إلى المدرسةِ'];
+$('#gmChips').innerHTML=GMS.map(s=>`<button class="tab" type="button">${esc(s)}</button>`).join('');
+$$('#gmChips .tab').forEach(b=>b.onclick=()=>{$('#gmText').value=b.textContent;runParse()});
+let gmCtl=null;
+async function runParse(){
+  const t=$('#gmText').value.trim(),out=$('#gmOut'),L=+$('#gmLvl').value;
+  if(!t){return}
+  out.style.display='block';
+  if(!smp){out.textContent='الإعراب يعمل عند فتح البرنامج داخل Claude.';return}
+  if(gmCtl)return;
+  gmCtl=new AbortController();out.textContent='أُعرب الجملة…';$('#gmGo').disabled=true;$('#gmStop').hidden=false;
+  const prompt=`أنت معلّم نحو لطيف في برنامج «فرسان الضاد». أعرب الجملة التالية لطالب من فئة «${LV[L]}»، بالعربية الفصحى المبسطة.
+الجملة قد كُتبت من تسجيل صوتي بلا تشكيل، فاعتمد أرجح معنى لها، وإن احتملت إعرابين فاذكر الأرجح ونبّه على الآخر في سطر.
+إن كانت العبارة ناقصة أو غير مفهومة فاطلب من الطالب أن يعيد التسجيل ولا تُعرب.
+الشكل: في السطر الأول نوع الجملة (اسمية أو فعلية). ثم لكل كلمة سطر جديد بهذه الصيغة: الكلمة: نوعها، موقعها الإعرابي، علامة الإعراب وسببها. وفي الأخير سطر واحد يبدأ بـ«قاعدة اليوم:» يلخّص قاعدة نحوية استعملتها.
+لا تستخدم رموز Markdown ولا رموزًا تعبيرية.
+الجملة: ${t.slice(0,300)}`;
+  try{await smp(prompt,{cache:false,signal:gmCtl.signal,onText:({text})=>{out.textContent=text}});S.plays++;save();refresh()}
+  catch(e){if(e&&e.text)out.textContent=e.text;else out.textContent=e&&e.code==='cancelled'?'أوقفتُ الإعراب.':(ERR[e&&e.code]||'تعذّر الإعراب، حاول مرة أخرى.')}
+  finally{gmCtl=null;$('#gmGo').disabled=false;$('#gmStop').hidden=true}
+}
+$('#gmGo').onclick=runParse;
+$('#gmStop').onclick=()=>{if(gmCtl)gmCtl.abort()};
+$('#gmClear').onclick=()=>{$('#gmText').value='';$('#gmOut').style.display='none';$('#gmNote').textContent=''};
+attachMic($('#gmMic'),$('#gmText'),{done:()=>setTimeout(runParse,0),note:t=>{$('#gmNote').textContent=t}});
+
+/* ===== قارئ الكتب ===== */
+function paginate(txt){
+  const paras=txt.replace(/\r/g,'').split(/\n+/).map(s=>s.trim()).filter(Boolean),pages=[];let cur='';
+  const push=()=>{if(cur){pages.push(cur);cur=''}};
+  for(const p of paras){
+    const parts=p.length>1400?p.split(/(?<=[.؟!؛۔])\s+/):[p];
+    for(let s of parts){
+      while(s.length>1400){let k=s.lastIndexOf(' ',1400);if(k<400)k=1400;if(cur.length+k>1400)push();cur+=(cur?'\n\n':'')+s.slice(0,k);push();s=s.slice(k).trim()}
+      if(!s)continue;if(cur.length+s.length>1400)push();cur+=(cur?'\n\n':'')+s;
+    }
+  }
+  push();return pages;
+}
+function openReader(title,text){
+  const pages=paginate(text);if(!pages.length)return false;
+  const key='fd-pos-'+title;let p=0,fs=1.35;
+  try{p=Math.min(pages.length-1,Math.max(0,+localStorage.getItem(key)||0))}catch(e){}
+  let far=p;lastFocus=document.activeElement;quiz.hidden=false;sheet.style.maxWidth='760px';
+  const draw=()=>{
+    far=Math.max(far,p);const last=p===pages.length-1;
+    try{localStorage.setItem(key,String(p))}catch(e){}
+    sheet.innerHTML=`<div class="top"><h3 id="qTitle"></h3><button class="btn ghost sm" id="qx">إغلاق</button></div>
+      <div class="row"><span class="tag">صفحة ${n(p+1)} من ${n(pages.length)}</span><button class="btn ghost sm" id="fm" type="button" aria-label="تصغير الخط">أ-</button><button class="btn ghost sm" id="fp" type="button" aria-label="تكبير الخط">أ+</button></div>
+      <div class="bar-track"><div class="bar-fill" style="width:${(p+1)/pages.length*100}%"></div></div>
+      <div class="rd" id="rdT"></div>
+      <div class="row"><button class="btn ghost" id="rp" ${p===0?'disabled':''}>السابقة</button><button class="btn" id="rn">${last?'أنهيتُ القراءة':'التالية'}</button></div>`;
+    $('#qTitle').textContent=title;const t=$('#rdT');t.textContent=pages[p];t.style.fontSize=fs+'rem';
+    sheet.scrollTop=0;$('#qx').onclick=closeQuiz;
+    $('#fm').onclick=()=>{fs=Math.max(1,fs-.15);t.style.fontSize=fs+'rem'};
+    $('#fp').onclick=()=>{fs=Math.min(2.2,fs+.15);t.style.fontSize=fs+'rem'};
+    $('#rp').onclick=()=>{p--;draw()};
+    $('#rn').onclick=()=>{
+      if(!last){p++;draw();return}
+      const chars=pages.slice(0,far+1).reduce((a,x)=>a+x.length,0),pg=Math.max(1,Math.round(chars/2000));
+      S.log.unshift({b:'كتاب: '+title,p:pg,d:today()});save();renderLog();refresh();
+      try{localStorage.setItem(key,'0')}catch(e){}
+      sheet.innerHTML=`<div class="top"><h3 id="qTitle">أحسنتَ!</h3><button class="btn ghost sm" id="qx">إغلاق</button></div><p class="qtext" id="dn"></p><p class="muted">سُجّلت ${n(pg)} صفحة في سجل قراءتك. هل تلخّصه الآن ليقيّمك المساعد؟</p><div class="row"><button class="btn" id="go">لخّص الكتاب</button><button class="btn ghost" id="qc">لاحقًا</button></div>`;
+      $('#dn').textContent='أنهيتَ «'+title+'»';
+      $('#qx').onclick=closeQuiz;$('#qc').onclick=closeQuiz;
+      $('#go').onclick=()=>{closeQuiz();$('#sTitle').value=title;buildSummary();location.hash='#summary'};
+    };
+    $('#rn').focus();
+  };
+  draw();return true;
+}
+const MUALLAQA=`قِفا نَبكِ مِن ذِكرى حَبيبٍ وَمَنزِلِ  ***  بِسِقطِ اللِّوى بَينَ الدَّخولِ فَحَومَلِ
+فَتوضِحَ فَالمِقراةِ لَم يَعفُ رَسمُها  ***  لِما نَسَجَتها مِن جَنوبٍ وَشَمأَلِ
+تَرى بَعَرَ الآرامِ في عَرَصاتِها  ***  وَقيعانِها كَأَنَّهُ حَبُّ فُلفُلِ
+كَأَنّي غَداةَ البَينِ يَومَ تَحَمَّلوا  ***  لَدى سَمُراتِ الحَيِّ ناقِفُ حَنظَلِ
+وُقوفًا بِها صَحبي عَلَيَّ مَطِيَّهُم  ***  يَقولونَ لا تَهلِك أَسًى وَتَجَمَّلِ
+وَإِنَّ شِفائي عَبرَةٌ مُهراقَةٌ  ***  فَهَل عِندَ رَسمٍ دارِسٍ مِن مُعَوَّلِ`;
+$('#rdMu').onclick=()=>openReader('أبيات من معلقة امرئ القيس',MUALLAQA);
+function readTxt(file,enc){return new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(String(r.result));r.onerror=()=>no(r.error);r.readAsText(file,enc)})}
+$('#rdOpen').onclick=async()=>{
+  const msg=$('#rdMsg'),name=$('#rdName').value.trim()||'كتابي',f=$('#rdFile').files[0],pasted=$('#rdPaste').value.trim();
+  msg.textContent='';
+  try{
+    let txt='';
+    if(f){
+      if(f.size>8*1024*1024){msg.textContent='الملف كبير جدًا، اختر ملفًا أقل من ثمانية ميغابايت.';return}
+      txt=await readTxt(f,'utf-8');
+      if((txt.match(/\uFFFD/g)||[]).length>20)txt=await readTxt(f,'windows-1256');
+    }else txt=pasted;
+    if(txt.trim().length<30){msg.textContent='اختر ملفًا نصيًا أو الصق نصًا أطول.';return}
+    if(!openReader(name,txt))msg.textContent='لم أجد نصًا يمكن عرضه.';
+  }catch(e){msg.textContent='تعذّرت قراءة الملف. جرّب ملف txt أو الصق النص.'}
+};
+
+initPoetry();
+initChallenge();
+route();
+const wel=$('#welcome');const closeWel=()=>{wel.hidden=true};
+$('#wGo').onclick=closeWel;document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!wel.hidden)closeWel()});$('#wGo').focus();
+</script>
+
+</body></html>
